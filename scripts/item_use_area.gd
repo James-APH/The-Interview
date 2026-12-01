@@ -1,21 +1,12 @@
 extends Node3D
 
 @export var required_items: Array[String] = ["gas","Engine Oil Can","Spark Plug"]
-var used_items: Array[String] = []
 @export var hold_time: float = 3.5
+
+var used_items: Array[String] = []
 signal used_item(item_name: String)
 signal all_items_used
 
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
 
 
 func _next_usable_item(player) -> String:
@@ -38,7 +29,6 @@ func get_prompt(player) -> String:
 	# list what's still missing
 	var missing = required_items.filter(func(i): return not used_items.has(i))
 	return "Requires " + ", ".join(missing)
-
 
 
 func interaction(player) -> void:

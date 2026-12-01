@@ -1,19 +1,14 @@
 [gd_scene format=3 uid="uid://fm0l86ubjcul"]
 
 [ext_resource type="Script" uid="uid://chb31k35t5n6t" path="res://player/player.gd" id="1_3c3w1"]
-
-
-[ext_resource type="PackedScene" uid="uid://3e0tcmygfx3u" path="res://player/rifle/rifle.tscn" id="2_83hs8"]
-[ext_resource type="Shader" uid="uid://c26ksspguy2ch" path="res://player/overlay.gdshader" id="3_83hs8"]
-[ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/rifle/reticle.png" id="3_wnvi2"]
+[ext_resource type="PackedScene" uid="uid://3e0tcmygfx3u" path="res://player/components/rifle/rifle.tscn" id="2_83hs8"]
+[ext_resource type="Shader" uid="uid://d0q8u8lpkifkr" path="res://player/overlay.gdshader" id="3_83hs8"]
+[ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/components/rifle/reticle.png" id="3_wnvi2"]
 [ext_resource type="PackedScene" uid="uid://cey8dba2jkitc" path="res://assets/items/spark_plug.glb" id="5_aqcbf"]
-[ext_resource type="PackedScene" uid="uid://luda0s6td22d" path="res://assets/items/rusty_jerry_can.glb" id="5_x8kxw"]
-[ext_resource type="PackedScene" uid="uid://cg72fst6roel6" path="res://assets/items/motor_oil_can.glb" id="7_gskgj"]
-
 [ext_resource type="Script" uid="uid://d2dwvqyleptwh" path="res://scripts/components/input_component.gd" id="5_x8kxw"]
 [ext_resource type="Script" uid="uid://0tgqi7ko7yfg" path="res://scripts/components/movement_component.gd" id="6_gskgj"]
 [ext_resource type="Script" uid="uid://82p6mj54rn7l" path="res://scripts/components/camera_controller_component.gd" id="7_06mnu"]
-[ext_resource type="Script" uid="uid://djwgeeb3042nt" path="res://scripts/components/interact_component.gd" id="8_06mnu"]
+[ext_resource type="PackedScene" uid="uid://cg72fst6roel6" path="res://assets/items/motor_oil_can.glb" id="7_gskgj"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -61,9 +56,6 @@ extra_cull_margin = 500.0
 mesh = SubResource("QuadMesh_mf1r7")
 
 [node name="HeldItems" type="Node3D" parent="Camera3D" unique_id=1337392994]
-
-[node name="gas" parent="Camera3D/HeldItems" unique_id=1508877666]
-transform = Transform3D(-8.424325e-11, -2.3362725e-11, 0.002, -0.00053447677, 0.001927261, 1.6716323e-18, -0.001927261, -0.00053447677, -8.742278e-11, 0.16845644, -0.5287831, -0.49298397)
 
 [node name="Spark Plug" type="Node3D" parent="Camera3D/HeldItems" unique_id=1114785828]
 transform = Transform3D(1, 0, 0, 0, 0.4862941, -0.8737952, 0, 0.8737952, 0.4862941, 0.24004644, -0.24348903, -0.54820025)
