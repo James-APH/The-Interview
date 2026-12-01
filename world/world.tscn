@@ -165,6 +165,7 @@
 [ext_resource type="PackedScene" uid="uid://dxoiys7pgiljv" path="res://scenes/oil_can.tscn" id="163_2pokq"]
 [ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="164_38sn5"]
 [ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="165_aqb1p"]
+[ext_resource type="PackedScene" uid="uid://l5srhr1iklxu" path="res://world/geometry_scene/lights/hanging_light2.tscn" id="166_2pokq"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -295,7 +296,7 @@ fog_light_energy = 2.19
 fog_density = 1.0
 volumetric_fog_enabled = true
 volumetric_fog_density = 0.015
-volumetric_fog_albedo = Color(0.7194605, 0.7610086, 0.8029813, 1)
+volumetric_fog_albedo = Color(0.52410525, 0.58199096, 0.639503, 1)
 volumetric_fog_anisotropy = 0.3
 volumetric_fog_length = 25.0
 volumetric_fog_detail_spread = 0.9999995
@@ -4983,15 +4984,6 @@ volumetric = 0.6
 wind_sensitivity = 0.0
 local_turbulence = 0.0
 
-[node name="hanging_light11" parent="." unique_id=54127510 instance=ExtResource("141_h1gya")]
-transform = Transform3D(1, 0, 0, 0, 0.7711478, 0, 0, 0, 1, -4.844736, 7.6147785, -6.575264)
-energy = 6.0
-angle = 40.74
-length = 8.0
-volumetric = 0.6
-wind_sensitivity = 0.0
-local_turbulence = 0.0
-
 [node name="hanging_light12" parent="." unique_id=210511377 instance=ExtResource("141_h1gya")]
 transform = Transform3D(1, 0, 0, 0, 0.7711478, 0, 0, 0, 1, -11.606217, 7.6147785, -6.6162877)
 energy = 6.0
@@ -5182,3 +5174,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.084308, -9.536743e-07, 5.7
 
 [node name="Item_Use_area" parent="." unique_id=1001200757 instance=ExtResource("162_vbmlf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.799479, 2.4489727, 26.049854)
+
+[node name="hanging_light11" parent="." unique_id=2090133829 instance=ExtResource("166_2pokq")]
+transform = Transform3D(-0.72927475, -0.40281582, 0.5530805, 0.63234174, -0.7055416, 0.31993073, 0.261348, 0.58305305, 0.7692505, -6.3120947, 2.7642808, -5.777951)

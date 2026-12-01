@@ -1,5 +1,5 @@
 class_name Flashlight
-extends Node3D # Works on Node3D (pivot/mesh root) or SpotLight3D
+extends Node3D
 
 @export_group("Flicker Settings")
 @export var enable_flicker: bool = true
