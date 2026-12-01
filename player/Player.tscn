@@ -47,9 +47,10 @@ collision_mask = 2
 hit_from_inside = true
 collide_with_areas = true
 
-[node name="Rifle" parent="Camera3D" unique_id=1628218 instance=ExtResource("2_83hs8")]
+[node name="Rifle" parent="Camera3D" unique_id=1628218 node_paths=PackedStringArray("camera") instance=ExtResource("2_83hs8")]
 unique_name_in_owner = true
 transform = Transform3D(0.99869627, -0.009020644, 0.05024611, 0.01278851, 0.99708796, -0.07517907, -0.049421635, 0.07572361, 0.9959033, 0.24384403, -0.2653122, -0.5718763)
+camera = NodePath("..")
 
 [node name="ShaderView" type="MeshInstance3D" parent="Camera3D" unique_id=1043238676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36707819)

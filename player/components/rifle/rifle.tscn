@@ -73,7 +73,7 @@ _data = {
 [node name="rifle" unique_id=1628218 instance=ExtResource("1_385j5")]
 script = ExtResource("2_65n4r")
 
-[node name="Node" parent="." index="0" unique_id=611357684]
+[node name="Node" parent="." index="0" unique_id=670702921]
 cast_shadow = 0
 surface_material_override/0 = SubResource("StandardMaterial3D_mf1r7")
 surface_material_override/1 = SubResource("StandardMaterial3D_irjb3")
@@ -92,3 +92,7 @@ libraries/ = SubResource("AnimationLibrary_8xxtb")
 
 [node name="Timer" type="Timer" parent="." index="2" unique_id=1444752794]
 one_shot = true
+
+[node name="muzzle" type="Marker3D" parent="." index="3" unique_id=599289207]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.43685555)
