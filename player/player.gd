@@ -6,6 +6,8 @@ extends CharacterBody3D
 	= $MovementComponent
 @onready var camera_controller: CameraControllerComponent \
 	= $CameraControllerComponent
+#@onready var interact_component: InteractComponent \
+	#= $Components/InteractComponent
 
 
 func _ready() -> void:

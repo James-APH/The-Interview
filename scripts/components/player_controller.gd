@@ -6,8 +6,7 @@ extends CharacterBody3D
 	= $Components/MovementComponent
 @onready var camera_controller: CameraControllerComponent \
 	= $Components/CameraControllerComponent
-@onready var interact_component: InteractComponent \
-	= $Components/InteractComponent
+
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
