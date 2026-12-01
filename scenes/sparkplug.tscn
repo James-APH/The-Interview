@@ -16,16 +16,18 @@ collision_layer = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69103837, 0)
 shape = SubResource("SphereShape3D_lqyn0")
 
-[node name="Sketchfab_Scene" parent="." unique_id=852283903 instance=ExtResource("2_vmmno")]
+[node name="Node3D" type="Node3D" parent="." unique_id=1568463648]
+
+[node name="Sketchfab_Scene" parent="Node3D" unique_id=852283903 instance=ExtResource("2_vmmno")]
 transform = Transform3D(0.11887103, 0.016421815, 7.178204e-10, 0, -5.2453664e-09, 0.11999999, 0.01642182, -0.11887103, -5.196018e-09, -0.26126993, 0.052449882, -0.02613619)
 
-[node name="Sketchfab_Scene2" parent="." unique_id=1465691263 instance=ExtResource("2_vmmno")]
+[node name="Sketchfab_Scene2" parent="Node3D" unique_id=1465691263 instance=ExtResource("2_vmmno")]
 transform = Transform3D(0.11835111, -0.019824544, -8.665583e-10, 0, -5.2453664e-09, 0.11999999, -0.019824546, -0.11835111, -5.1732916e-09, -0.10527754, 0.052449882, -0.02613619)
 
-[node name="Sketchfab_Scene3" parent="." unique_id=1056067511 instance=ExtResource("2_vmmno")]
+[node name="Sketchfab_Scene3" parent="Node3D" unique_id=1056067511 instance=ExtResource("2_vmmno")]
 transform = Transform3D(0.119028695, 0.015236944, 6.6602796e-10, -4.167246e-17, -5.245366e-09, 0.119999975, 0.015236941, -0.119028695, -5.20291e-09, 0.02723217, 0.052449882, -0.02613619)
 
-[node name="Sketchfab_Scene4" parent="." unique_id=1876600211 instance=ExtResource("2_vmmno")]
+[node name="Sketchfab_Scene4" parent="Node3D" unique_id=1876600211 instance=ExtResource("2_vmmno")]
 transform = Transform3D(0.11806789, 0.02144692, 9.374747e-10, 0, -5.2453664e-09, 0.11999999, 0.021446921, -0.11806789, -5.1609117e-09, 0.16980577, 0.052449882, -0.02613619)
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

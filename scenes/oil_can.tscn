@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dxoiys7pgiljv"]
+
+[ext_resource type="Script" uid="uid://cgawmrs4tmkdg" path="res://scripts/oil_can.gd" id="1_hadl6"]
+[ext_resource type="PackedScene" uid="uid://cg72fst6roel6" path="res://assets/items/motor_oil_can.glb" id="2_to7aq"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
+radius = 0.8086232
+
+[node name="OilCan" type="Node3D" unique_id=1800446058]
+script = ExtResource("1_hadl6")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=810649336]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=376810534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69103837, 0)
+shape = SubResource("SphereShape3D_lqyn0")
+
+[node name="Sketchfab_Scene" parent="." unique_id=600241914 instance=ExtResource("2_to7aq")]
+transform = Transform3D(0.0018994814, 0.0003868381, -0.0004922659, -0.00039911648, 0.0019597716, 4.4408923e-19, 0.0004823644, 9.823572e-05, 0.0019384722, 0.006405115, 0.38127637, 0.0018729866)
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

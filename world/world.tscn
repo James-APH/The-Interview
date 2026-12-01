@@ -168,6 +168,7 @@
 [ext_resource type="PackedScene" uid="uid://c6rvjq5ah5nx6" path="res://world/geometry_scene/hooks/hook_03.tscn" id="159_hd6or"]
 [ext_resource type="PackedScene" uid="uid://b6gcdw8ksghpq" path="res://scenes/item_use_area.tscn" id="74_lnsl1"]
 [ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="75_1u5dl"]
+[ext_resource type="PackedScene" uid="uid://dxoiys7pgiljv" path="res://scenes/oil_can.tscn" id="77_v15xm"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -5183,3 +5184,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.740263, 1.756614, 25.39705
 
 [node name="item1" parent="." unique_id=1256952990 instance=ExtResource("75_1u5dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.888222, 9.536743e-07, 5.5120125)
+
+[node name="OilCan" parent="." unique_id=713586052 instance=ExtResource("77_v15xm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8320103, 0, 5.4546328)

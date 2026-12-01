@@ -95,14 +95,6 @@ func _physics_process(delta) :
 		move_and_slide()
 		_handle_interact(delta)
 
-		if $%RayCast3D.is_colliding():
-			var target = ray.get_collider()
-			if is_instance_valid(target):
-				if (target.has_method("interaction") or target.get_parent().has_method("interaction")):
-					$Label.show()
-				else:
-					hide_label()
-		else: hide_label()
 
 # increases speed in a direction up to a cap
 # because you are sped up in one direction but others are unaffected
@@ -143,7 +135,6 @@ func _apply_friction(delta: float) -> void:
 var inventory: Array[String] = []
 @onready var ray: RayCast3D = %RayCast3D
 @onready var held_items: Node3D = $Camera3D/HeldItems
-const HOLD_TIME = 5.0
 var hold_progress = 0.0
 var hold_target = null
 var hold_locked = false
@@ -186,9 +177,9 @@ func _handle_interact(delta: float) -> void:
 		hold_target = target
 
 	hold_progress += delta
-	$Label.text += "  %.1f" % max(HOLD_TIME - hold_progress, 0.0)
+	$Label.text += "  %.1f" % max(target.hold_time - hold_progress, 0.0)
 
-	if hold_progress >= HOLD_TIME:
+	if hold_progress >= target.hold_time:
 		target.interaction(self)
 		hold_progress = 0.0
 		hold_target = null

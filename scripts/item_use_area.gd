@@ -1,7 +1,8 @@
 extends Node3D
 
-@export var required_items: Array[String] = ["gas","oil","Spark Plug"]
+@export var required_items: Array[String] = ["gas","Engine Oil Can","Spark Plug"]
 var used_items: Array[String] = []
+@export var hold_time: float = 3.5
 signal used_item(item_name: String)
 signal all_items_used
 
@@ -30,7 +31,7 @@ func can_interact(player) -> bool:
 
 func get_prompt(player) -> String:
 	if used_items.size() == required_items.size():
-		return ""                                  # finished, no prompt
+		return "Press E to interact"                            # finished, no prompt
 	var item = _next_usable_item(player)
 	if item != "":
 		return "Hold E to use " + item
