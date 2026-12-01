@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://b3n1xjad2pspv"]
-
-[ext_resource type="PackedScene" uid="uid://dn5yy8e14ixw7" path="res://world/geometry_src/dock_props/lanterns/Lantern03.fbx" id="1_f8qea"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_w00gv"]
-
-[node name="Lantern03" unique_id=2032163149 instance=ExtResource("1_f8qea")]
-
-[node name="Lantern03" parent="." index="0" unique_id=1744398332]
-surface_material_override/0 = ExtResource("2_w00gv")
