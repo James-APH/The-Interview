@@ -10,6 +10,7 @@ points = PackedVector3Array(2.2924702, -1.4803944, 2.2298276, 0, -0.024122238, 1
 [node name="roof_corner01" unique_id=691990501 instance=ExtResource("1_inw2o")]
 
 [node name="roof_corner01" parent="." index="0" unique_id=1752265131]
+cast_shadow = 2
 surface_material_override/0 = ExtResource("2_dd0ox")
 surface_material_override/1 = ExtResource("3_ji5d0")
 

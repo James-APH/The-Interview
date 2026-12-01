@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dpv22hjcwe1iw"]
+
+[ext_resource type="PackedScene" uid="uid://dkfgo1la52y6" path="res://world/geometry_src/dock_props/lanterns/Lantern01.fbx" id="1_x8xga"]
+[ext_resource type="Script" uid="uid://c3hnvv6x7jmem" path="res://world/geometry_scene/lights/lantern_01.gd" id="2_umfa4"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="3_umfa4"]
+
+[node name="Lantern01" unique_id=1725660231 instance=ExtResource("1_x8xga")]
+script = ExtResource("2_umfa4")
+
+[node name="Lantern01" parent="." index="0" unique_id=2145389181]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+cast_shadow = 0
+surface_material_override/0 = ExtResource("3_umfa4")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=329654943]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17169279, 0)
+light_color = Color(1, 0.9764706, 0.8784314, 1)
+light_energy = 3.222
+light_volumetric_fog_energy = 0.5
+light_specular = 0.01
+light_bake_mode = 1
+shadow_enabled = true
+shadow_reverse_cull_face = true
+omni_range = 12.775

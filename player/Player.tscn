@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://3e0tcmygfx3u" path="res://player/rifle/rifle.tscn" id="2_83hs8"]
 [ext_resource type="Shader" uid="uid://c26ksspguy2ch" path="res://player/overlay.gdshader" id="3_83hs8"]
 [ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/rifle/reticle.png" id="3_wnvi2"]
+[ext_resource type="PackedScene" uid="uid://dqkj3plh0n38o" path="res://world/Weather/rain_controller.tscn" id="5_x8kxw"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -85,3 +86,6 @@ one_shot = true
 [node name="DropOff_timer" type="Timer" parent="." unique_id=1331557782]
 wait_time = 10.0
 one_shot = true
+
+[node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("5_x8kxw")]
+top_level = true

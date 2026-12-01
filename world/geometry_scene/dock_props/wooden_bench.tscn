@@ -1,9 +1,17 @@
 [gd_scene format=3 uid="uid://dyqllj6etw5ok"]
 
-[ext_resource type="PackedScene" uid="uid://dacyhj4we5a2n" path="res://environment/geometry_src/dock_props/wooden_Bench.fbx" id="1_qivsd"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_3eps0"]
+[ext_resource type="PackedScene" uid="uid://dacyhj4we5a2n" path="res://world/geometry_src/dock_props/wooden_Bench.fbx" id="1_qivsd"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_3eps0"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_g6lw7"]
+points = PackedVector3Array(0.67986447, 0.2657786, 0.088399455, 0.67986447, 0.2657786, -0.0884241, 0.64073366, 0.2657786, 0.12741089, 0.67986447, 0.21699874, 0.088399455, 0.67986447, 0.21699874, -0.0884241, 0.64073366, 0.2657786, -0.12741059, 0.64073366, 0.21699874, 0.12741089, -0.6408671, 0.2657786, 0.12741089, 0.5836347, -1.4305114e-08, 0.105909705, 0.64073366, 0.21699874, -0.12741059, 0.5836347, -1.4305114e-08, -0.10593435, -0.6408671, 0.2657786, -0.12741059, 0.5836347, 0.04453923, 0.11446528, 0.5836347, 0.022347657, 0.11109792, -0.6408671, 0.21699874, 0.12741089, -0.6798648, 0.2657786, 0.088399455, -0.58376807, -1.4305114e-08, 0.105909705, 0.5836347, 0.022347657, -0.11112257, 0.5836347, 0.04453923, -0.11448993, -0.6408671, 0.21699874, -0.12741059, -0.58376807, -1.4305114e-08, -0.10593435, -0.6798648, 0.2657786, -0.0884241, -0.58376807, 0.04453923, 0.11446528, -0.58376807, 0.022347657, 0.11109792, -0.6798648, 0.21699874, 0.088399455, -0.58376807, 0.022347657, -0.11112257, -0.58376807, 0.04453923, -0.11448993, -0.6798648, 0.21699874, -0.0884241)
 
 [node name="wooden_Bench" unique_id=804544751 instance=ExtResource("1_qivsd")]
 
-[node name="wooden_Bench" parent="." index="0" unique_id=1261062557]
+[node name="wooden_Bench" parent="." index="0" unique_id=2018053220]
 surface_material_override/0 = ExtResource("2_3eps0")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wooden_Bench" index="0" unique_id=1406261067]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wooden_Bench/StaticBody3D" index="0" unique_id=476223414]
+shape = SubResource("ConvexPolygonShape3D_g6lw7")

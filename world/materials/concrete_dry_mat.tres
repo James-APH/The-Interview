@@ -1,0 +1,19 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://fnejlrtk4yl8"]
+
+[ext_resource type="Texture2D" uid="uid://2er2lwkalcy0" path="res://world/textures/concrete/col.png" id="1_4itg1"]
+[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://world/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="2_6fy1s"]
+[ext_resource type="Texture2D" uid="uid://dduk4ofnvb0qn" path="res://world/textures/concrete/normal.png" id="4_b3fmd"]
+[ext_resource type="Texture2D" uid="uid://cgeitmtjpv44y" path="res://world/textures/concrete/ORM.png" id="5_n4lfd"]
+
+[resource]
+albedo_color = Color(0.66492164, 0.66492164, 0.6649216, 1)
+albedo_texture = ExtResource("1_4itg1")
+orm_texture = ExtResource("5_n4lfd")
+emission_energy_multiplier = 5.63
+emission_texture = ExtResource("2_6fy1s")
+normal_enabled = true
+normal_scale = 2.65
+normal_texture = ExtResource("4_b3fmd")
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true
+uv1_world_triplanar = true

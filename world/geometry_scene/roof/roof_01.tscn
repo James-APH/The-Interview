@@ -8,8 +8,9 @@ points = PackedVector3Array(-1.1689055e-21, 0, 0, -1.1689055e-21, -1.4436718, 2.
 
 [node name="roof01" unique_id=1257847529 instance=ExtResource("1_734ik")]
 
-[node name="roof01" parent="." index="0" unique_id=271361077]
+[node name="roof01" parent="." index="0" unique_id=989707135]
 material_override = ExtResource("2_yqugs")
+cast_shadow = 2
 surface_material_override/0 = ExtResource("2_yqugs")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="roof01" index="0" unique_id=1796057071]

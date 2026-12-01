@@ -9,6 +9,7 @@ points = PackedVector3Array(-0.00019621849, 1.3298298, 0, -2.004475, 0, 0, -0.00
 [node name="triangle03" unique_id=2122712437 instance=ExtResource("1_lpgmx")]
 
 [node name="triangle03" parent="." index="0" unique_id=1169161602]
+cast_shadow = 2
 surface_material_override/0 = ExtResource("2_lit3e")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="triangle03" index="0" unique_id=1741252512]

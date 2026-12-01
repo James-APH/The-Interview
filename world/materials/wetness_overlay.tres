@@ -1,0 +1,49 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ddua85gdjqwou"]
+
+[ext_resource type="Shader" uid="uid://bcccljknv5pjg" path="res://world/materials/wetness_overlay.gdshader" id="1_hvehu"]
+[ext_resource type="Texture2D" uid="uid://dljnp74o6gy8y" path="res://world/Weather/PuddleRipples_atlas.PNG" id="2_rrkok"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hy20q"]
+seed = 1
+frequency = 0.0013
+fractal_gain = 0.745
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hvehu"]
+width = 1024
+height = 1024
+noise = SubResource("FastNoiseLite_hy20q")
+seamless = true
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hov3f"]
+noise = SubResource("FastNoiseLite_hy20q")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_hvehu")
+shader_parameter/wall_wetness = 0.6770000321575
+shader_parameter/wall_roughness = 0.18
+shader_parameter/wetness = 0.85
+shader_parameter/puddle_scale = 0.8
+shader_parameter/macro_scale = 0.5
+shader_parameter/macro_strength = 0.2170000103075
+shader_parameter/puddle_softness = 0.13000000547648
+shader_parameter/rim_sharpness = 0.02
+shader_parameter/puddle_rim_depth = 2.0
+shader_parameter/damp_roughness = 0.29100001056262004
+shader_parameter/water_roughness = 0.08
+shader_parameter/water_specular = 0.05000000167648
+shader_parameter/ripple_atlas = ExtResource("2_rrkok")
+shader_parameter/atlas_grid = Vector2i(8, 4)
+shader_parameter/ripple_fps = 24.0
+shader_parameter/ripple_scale = 0.23
+shader_parameter/ripple_strength = 0.1310000062225
+shader_parameter/ripple_visibility = 0.8800000418
+shader_parameter/building_1 = Vector4(15, 10, 33, 38)
+shader_parameter/building_2 = Vector4(18, 0, 31, 10)
+shader_parameter/building_3 = Vector4(-24.6, -14, 31, 0)
+shader_parameter/building_4 = Vector4(-42, 8, -25, 42)
+shader_parameter/doorway_fade = 0.8
+shader_parameter/roof_cutoff_y = 2.5
+shader_parameter/noise_tex = SubResource("NoiseTexture2D_hov3f")
+shader_parameter/macro_noise_tex = SubResource("NoiseTexture2D_hvehu")

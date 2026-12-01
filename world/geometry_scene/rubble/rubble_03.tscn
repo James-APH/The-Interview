@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://chclcxcnnuw2c"]
+
+[ext_resource type="PackedScene" uid="uid://dna5c5vbcqcbv" path="res://world/geometry_src/Rubble/rubble03/rubble03.fbx" id="1_r5ksk"]
+[ext_resource type="Material" uid="uid://ddua85gdjqwou" path="res://world/materials/wetness_overlay.tres" id="2_fbxby"]
+[ext_resource type="Shader" uid="uid://dywwrg62f8j8p" path="res://world/materials/rubble_shader.gdshader" id="2_fe3c3"]
+[ext_resource type="Texture2D" uid="uid://km1l2i38nej0" path="res://world/textures/Rubble/rubble03/col.jpg" id="3_tr7ll"]
+[ext_resource type="Texture2D" uid="uid://215ifnw57jyg" path="res://world/textures/Rubble/rubble03/ao.jpg" id="4_fbxby"]
+[ext_resource type="Texture2D" uid="uid://ddriawmwh25s2" path="res://world/textures/Rubble/rubble03/Normal.jpg" id="5_layui"]
+[ext_resource type="Texture2D" uid="uid://bt4hb84wxejrd" path="res://world/textures/Rubble/rubble03/roughness.jpg" id="6_m1ci3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6j2lp"]
+render_priority = 0
+next_pass = ExtResource("2_fbxby")
+shader = ExtResource("2_fe3c3")
+shader_parameter/albedo_tint = Color(0.5866753, 0.58667475, 0.5866753, 1)
+shader_parameter/albedo_texture = ExtResource("3_tr7ll")
+shader_parameter/saturation = 0.878000041705
+shader_parameter/ao_texture = ExtResource("4_fbxby")
+shader_parameter/ao_light_affect = 1.0
+shader_parameter/roughness_texture = ExtResource("6_m1ci3")
+shader_parameter/roughness = 1.0
+shader_parameter/metallic = 0.0
+shader_parameter/normal_texture = ExtResource("5_layui")
+shader_parameter/normal_scale = 1.0
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/uv_offset = Vector2(0, 0)
+
+[node name="rubble03" unique_id=1129661191 instance=ExtResource("1_r5ksk")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="xepleilga_LOD0_TIER3_000" parent="world_root" parent_id_path=PackedInt32Array(1782386983) index="0" unique_id=1332420431]
+surface_material_override/0 = SubResource("ShaderMaterial_6j2lp")

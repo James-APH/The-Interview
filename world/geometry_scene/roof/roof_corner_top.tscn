@@ -9,6 +9,7 @@ points = PackedVector3Array(1.504983, 0, 1.932383, -0.08324127, 0, 1.932383, 1.5
 [node name="roof_corner_top" unique_id=1459611765 instance=ExtResource("1_ox7ql")]
 
 [node name="roof_corner_top" parent="." index="0" unique_id=851266785]
+cast_shadow = 2
 surface_material_override/0 = ExtResource("2_6cyfw")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="roof_corner_top" index="0" unique_id=933150181]

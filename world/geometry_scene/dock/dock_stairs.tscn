@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://tof7uvhm08fa"]
 
-[ext_resource type="PackedScene" uid="uid://bqqd8y0rsratj" path="res://environment/geometry_src/dock/dock_stairs.fbx" id="1_4r58t"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_m4ubc"]
+[ext_resource type="PackedScene" uid="uid://bqqd8y0rsratj" path="res://world/geometry_src/dock/dock_stairs.fbx" id="1_4r58t"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_m4ubc"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m4ubc"]
 size = Vector3(0.215, 1.8298782, 3.84)

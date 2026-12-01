@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ome5vjsyc84w"]
+
+[ext_resource type="Script" uid="uid://clxjvcibc4g60" path="res://world/Weather/Weather_Manager.gd" id="1_80ajl"]
+
+[node name="Weather_Manager" type="Node3D" unique_id=1533360494]
+script = ExtResource("1_80ajl")
