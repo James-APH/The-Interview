@@ -161,6 +161,10 @@
 [ext_resource type="PackedScene" uid="uid://csx4u5sxradoo" path="res://world/geometry_scene/Bloodborne/graves_01.tscn" id="155_c2sp2"]
 [ext_resource type="PackedScene" uid="uid://bqfislc43kb7u" path="res://world/geometry_scene/Bloodborne/graves_02.tscn" id="156_jvhww"]
 [ext_resource type="PackedScene" uid="uid://c6rvjq5ah5nx6" path="res://world/geometry_scene/hooks/hook_03.tscn" id="159_hd6or"]
+[ext_resource type="PackedScene" uid="uid://b6gcdw8ksghpq" path="res://scenes/item_use_area.tscn" id="162_vbmlf"]
+[ext_resource type="PackedScene" uid="uid://dxoiys7pgiljv" path="res://scenes/oil_can.tscn" id="163_2pokq"]
+[ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="164_38sn5"]
+[ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="165_aqb1p"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -5166,3 +5170,15 @@ transform = Transform3D(-0.28126755, 0.42520723, 1.1413096, 0.15952873, 1.174118
 
 [node name="Hook13" parent="." unique_id=2101028082 instance=ExtResource("126_pq1x0")]
 transform = Transform3D(-0.37307206, 0.51588994, -0.77115154, -0.29259926, 0.7233247, 0.6254497, 0.8804561, 0.4589762, -0.118903145, 10.454249, -0.19501, 31.821922)
+
+[node name="item1" parent="." unique_id=1800446058 instance=ExtResource("165_aqb1p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.953271, 0.010236547, 5.906953)
+
+[node name="OilCan" parent="." unique_id=964292141 instance=ExtResource("163_2pokq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.389575, -9.536743e-07, 3.4260216)
+
+[node name="sparkplug" parent="." unique_id=567230 instance=ExtResource("164_38sn5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.084308, -9.536743e-07, 5.754118)
+
+[node name="Item_Use_area" parent="." unique_id=1001200757 instance=ExtResource("162_vbmlf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.799479, 2.4489727, 26.049854)
