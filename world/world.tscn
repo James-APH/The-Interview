@@ -2756,7 +2756,7 @@ transform = Transform3D(1.0498441, 0.1735106, 0.08692022, -0.20791349, 0.9165841
 transform = Transform3D(-0.021443078, -0.13181144, 1.301397, 0.08910653, 0.8124903, 0.21169397, -1.2156192, 0.061881736, -0.0074386178, -23.897524, -5.9510856, 14.729389)
 
 [node name="rock09" parent="World/Rocks" unique_id=1419246696 instance=ExtResource("9_m5jkx")]
-transform = Transform3D(0.03255549, -0.05602899, -0.77745545, 0.0021129693, 0.86326444, -0.050459675, 0.7919033, -4.120995e-10, 0.03209618, -18.618269, -10.274295, 12.639881)
+transform = Transform3D(0.03255411, -0.05513718, -0.77825797, 0.0021128794, 0.8495239, -0.050511762, 0.79186964, -4.0554013e-10, 0.03212931, -18.618269, -10.274295, 12.639881)
 
 [node name="rock18" parent="World/Rocks" unique_id=111832370 instance=ExtResource("9_m5jkx")]
 transform = Transform3D(0.1554088, 0.028598402, -0.7680295, -0.0010433898, 0.98379064, 0.022839155, 0.89930886, -0.003800659, 0.13274904, -42.860126, -0.28450447, -15.151622)
@@ -3195,11 +3195,11 @@ mesh = SubResource("BoxMesh_wrgyb")
 [node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/dock_concrete" unique_id=1048645093]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/dock_concrete/StaticBody3D" unique_id=1961550410]
-transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0.17072934)
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999998, 0, 0, 0.01633346)
 shape = SubResource("ConvexPolygonShape3D_sf4n2")
 
 [node name="storage_concrete" type="MeshInstance3D" parent="World/Concrete" unique_id=881614645]
-transform = Transform3D(58, 0, 0, 0, 32, 0, 0, 0, 14, 4.536127, -16, -9.075781)
+transform = Transform3D(58, 0, 0, 0, 32, 0, 0, 0, 14, 4.536127, -16, -8.867979)
 material_override = ExtResource("48_hy20q")
 mesh = SubResource("BoxMesh_sf4n2")
 
@@ -3226,7 +3226,7 @@ transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.3311057, 0, 0, -0.0125
 shape = SubResource("ConvexPolygonShape3D_wpdqf")
 
 [node name="storage_concrete6" type="MeshInstance3D" parent="World/Concrete" unique_id=1564533744]
-transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 24.157255, -16, 15.30357)
+transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 23.974792, -16, 14.989637)
 material_override = ExtResource("48_hy20q")
 mesh = SubResource("BoxMesh_sf4n2")
 
@@ -3533,7 +3533,7 @@ transform = Transform3D(0.0757657, 0, 0.9971256, 0, 1, 0, -0.9971256, 0, 0.07576
 transform = Transform3D(-4.3701913e-08, 0.02082198, 0.9997832, 9.101576e-10, 0.9997832, -0.02082198, -1, 0, -4.371139e-08, 9.447975, -4.3057647, 30.811495)
 
 [node name="dock_stairs" parent="World/Dock" unique_id=863793928 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, 9.90569, -0.8587761, 10.994451)
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, 9.90569, -0.94916254, 10.994451)
 
 [node name="dock_main06" parent="World/Dock" unique_id=800784310 instance=ExtResource("12_pdpkf")]
 transform = Transform3D(-4.87545e-08, -0.10523839, 0.9938975, 0.08110923, 0.9871309, 0.105405726, -1.1187243, 0.07156853, 0.0076420354, -5.3855033, -4.71367, 33.38726)
@@ -3551,7 +3551,7 @@ transform = Transform3D(0.043360624, -0.019055942, 0.996547, 0.0008264276, 0.999
 transform = Transform3D(-0.056754593, -0.08421361, 0.89554626, 0.015255594, 1.000155, 0.076189965, -1.1262219, 0.017791755, -0.04409791, -5.1769414, -4.6265883, 28.319656)
 
 [node name="dock_stairs2" parent="World/Dock" unique_id=2007327574 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -4.7192264, -0.8751055, 10.994451)
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -4.7192264, -0.95521235, 10.994451)
 
 [node name="dock_main11" parent="World/Dock" unique_id=354248177 instance=ExtResource("12_pdpkf")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.697645, -4.228898, 35.223682)
@@ -3572,7 +3572,7 @@ transform = Transform3D(-4.3702737e-08, 0.01989731, 0.99980205, 8.6973906e-10, 0
 transform = Transform3D(-4.3661377e-08, -0.048073098, 0.8885713, -2.0902926e-09, 1.0041358, 0.04254044, -1, 4.5215467e-18, -3.8885172e-08, -20.387615, -4.281558, 30.811495)
 
 [node name="dock_stairs3" parent="World/Dock" unique_id=1276505050 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -19.815407, -0.82728124, 10.994451)
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -19.815407, -0.94741535, 10.897172)
 
 [node name="dock_stairs4" parent="World/Dock" unique_id=1092686173 instance=ExtResource("13_5pvp5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1933012, -23.070734, -0.780175, 31.75819)
@@ -4108,6 +4108,7 @@ update_mode = 1
 
 [node name="Editor_Light" type="OmniLight3D" parent="." unique_id=1203828851]
 transform = Transform3D(0.7514624, 0, -0.6597759, 0, 1, 0, 0.6597759, 0, 0.7514624, -34.02417, 4.309917, 21.406912)
+visible = false
 light_energy = 16.0
 light_volumetric_fog_energy = 0.0
 omni_range = 4096.0

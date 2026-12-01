@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://0tgqi7ko7yfg" path="res://scripts/components/movement_component.gd" id="6_gskgj"]
 [ext_resource type="Script" uid="uid://82p6mj54rn7l" path="res://scripts/components/camera_controller_component.gd" id="7_06mnu"]
 [ext_resource type="PackedScene" uid="uid://cg72fst6roel6" path="res://assets/items/motor_oil_can.glb" id="7_gskgj"]
+[ext_resource type="PackedScene" uid="uid://dqkj3plh0n38o" path="res://world/Weather/rain_controller.tscn" id="10_ndjxb"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -123,3 +124,5 @@ script = ExtResource("7_06mnu")
 camera = NodePath("../Camera3D")
 body = NodePath("..")
 metadata/_custom_type_script = "uid://82p6mj54rn7l"
+
+[node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("10_ndjxb")]
