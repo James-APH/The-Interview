@@ -89,7 +89,11 @@
 [ext_resource type="PackedScene" uid="uid://cosh5cdujncma" path="res://world/geometry_scene/objects/scaffold_tri.tscn" id="60_c5bhp"]
 [ext_resource type="PackedScene" uid="uid://35us3rse4gm1" path="res://world/geometry_scene/objects/scaffold_02.tscn" id="60_yl46b"]
 [ext_resource type="PackedScene" uid="uid://di6a6rt6h6jc5" path="res://world/geometry_scene/door/open_door.tscn" id="62_5bxc6"]
+<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://v1jgwt5373e1" path="res://world/geometry_scene/dock/large_circular_poles.tscn" id="66_esk05"]
+=======
+[ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="68_1u5dl"]
+>>>>>>> f384ff1 (added Spark Plug model. Added Spark Plug scene, Added item logic for spark plug)
 [ext_resource type="PackedScene" uid="uid://dokgbxjxt8nue" path="res://world/geometry_scene/dock_props/boat.tscn" id="70_di6k3"]
 [ext_resource type="PackedScene" uid="uid://8vxvx48ceuwk" path="res://world/geometry_scene/dock_props/Boat_Crane/boat_crane_main.tscn" id="71_vg7cy"]
 [ext_resource type="PackedScene" uid="uid://18xuvqegxwgg" path="res://world/geometry_scene/dock/dock_lower_01.tscn" id="72_7kwc2"]
@@ -4057,6 +4061,9 @@ transform = Transform3D(-0.27079678, 0, 0.96263653, 0, 1.0662748, 0, -0.96263653
 [node name="Metal_Barrel03" parent="World/Decorations" unique_id=1292058761 instance=ExtResource("104_cc7u2")]
 transform = Transform3D(-0.8874494, 0.44042492, 0.20450729, -0.1145747, 0.24745835, -0.965926, -0.4464372, -0.939006, -0.15863192, -34.64163, -0.103218265, -2.9195025)
 
+[node name="sparkplug" parent="World/Decorations" unique_id=1800446058 instance=ExtResource("68_1u5dl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 7)
+
 [node name="Stairs&Scaffolds" type="Node3D" parent="World" unique_id=1788783718]
 
 [node name="staircase" parent="World/Stairs&Scaffolds" unique_id=1300752296 instance=ExtResource("49_civ51")]
@@ -5174,5 +5181,5 @@ transform = Transform3D(-0.37307206, 0.51588994, -0.77115154, -0.29259926, 0.723
 [node name="Item_Use_area" parent="." unique_id=1001200757 instance=ExtResource("74_lnsl1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.740263, 1.756614, 25.397055)
 
-[node name="item1" parent="." unique_id=1800446058 instance=ExtResource("75_1u5dl")]
+[node name="item1" parent="." unique_id=1256952990 instance=ExtResource("75_1u5dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.888222, 9.536743e-07, 5.5120125)

@@ -1,6 +1,6 @@
 extends Node3D
 
-@export var required_items: Array[String] = ["gas","oil","sparkPlug"]
+@export var required_items: Array[String] = ["gas","oil","Spark Plug"]
 var used_items: Array[String] = []
 signal used_item(item_name: String)
 signal all_items_used
