@@ -14,14 +14,14 @@
 radius = 0.4981079
 height = 1.9929276
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_irjb3"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mhpjh"]
 render_priority = 0
 shader = ExtResource("3_83hs8")
 shader_parameter/pixel_size = 1.0
-shader_parameter/levels = 24.0
+shader_parameter/levels = 50.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_mf1r7"]
-material = SubResource("ShaderMaterial_irjb3")
+material = SubResource("ShaderMaterial_mhpjh")
 size = Vector2(2, 2)
 
 [sub_resource type="LabelSettings" id="LabelSettings_lqyn0"]
@@ -51,6 +51,7 @@ transform = Transform3D(0.99869627, -0.009020644, 0.05024611, 0.01278851, 0.9970
 
 [node name="ShaderView" type="MeshInstance3D" parent="Camera3D" unique_id=1043238676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36707819)
+visible = false
 cast_shadow = 0
 extra_cull_margin = 500.0
 mesh = SubResource("QuadMesh_mf1r7")
@@ -108,10 +109,6 @@ one_shot = true
 wait_time = 10.0
 one_shot = true
 
-<<<<<<< HEAD
-[node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("5_x8kxw")]
-top_level = true
-=======
 [node name="InputComponent" type="Node" parent="." unique_id=817559238]
 script = ExtResource("5_x8kxw")
 metadata/_custom_type_script = "uid://d2dwvqyleptwh"
@@ -126,11 +123,3 @@ script = ExtResource("7_06mnu")
 camera = NodePath("../Camera3D")
 body = NodePath("..")
 metadata/_custom_type_script = "uid://82p6mj54rn7l"
-<<<<<<< HEAD
-
-[node name="InteractComponent" type="Node" parent="." unique_id=1983296067]
-script = ExtResource("8_06mnu")
-metadata/_custom_type_script = "uid://djwgeeb3042nt"
->>>>>>> 5157bff (rebase continued)
-=======
->>>>>>> f21e52a (rebase continued)
