@@ -62,7 +62,7 @@ mesh = SubResource("QuadMesh_mf1r7")
 
 [node name="HeldItems" type="Node3D" parent="Camera3D" unique_id=1337392994]
 
-[node name="gas" parent="Camera3D/HeldItems" unique_id=1508877666 instance=ExtResource("5_x8kxw")]
+[node name="gas" parent="Camera3D/HeldItems" unique_id=1508877666]
 transform = Transform3D(-8.424325e-11, -2.3362725e-11, 0.002, -0.00053447677, 0.001927261, 1.6716323e-18, -0.001927261, -0.00053447677, -8.742278e-11, 0.16845644, -0.5287831, -0.49298397)
 
 [node name="Spark Plug" type="Node3D" parent="Camera3D/HeldItems" unique_id=1114785828]
@@ -124,26 +124,21 @@ top_level = true
 script = ExtResource("5_x8kxw")
 metadata/_custom_type_script = "uid://d2dwvqyleptwh"
 
-[node name="MovementComponent" type="Node" parent="." unique_id=564387566]
+[node name="MovementComponent" type="Node" parent="." unique_id=564387566 node_paths=PackedStringArray("body")]
 script = ExtResource("6_gskgj")
-max_walk_speed = null
-max_sneak_speed = null
-jump_velocity = null
-ground_acceleration = null
-ground_friction = null
-mouse_sensitivity = null
-friction_speed_floor = null
-jump_buffer_time = null
-friction_grace_time = null
-air_acceleration_speed_cap = null
-air_acceleration = null
+body = NodePath("..")
 metadata/_custom_type_script = "uid://0tgqi7ko7yfg"
 
-[node name="CameraControllerComponent" type="Node" parent="." unique_id=1419562279]
+[node name="CameraControllerComponent" type="Node" parent="." unique_id=1419562279 node_paths=PackedStringArray("camera", "body")]
 script = ExtResource("7_06mnu")
+camera = NodePath("../Camera3D")
+body = NodePath("..")
 metadata/_custom_type_script = "uid://82p6mj54rn7l"
+<<<<<<< HEAD
 
 [node name="InteractComponent" type="Node" parent="." unique_id=1983296067]
 script = ExtResource("8_06mnu")
 metadata/_custom_type_script = "uid://djwgeeb3042nt"
 >>>>>>> 5157bff (rebase continued)
+=======
+>>>>>>> f21e52a (rebase continued)

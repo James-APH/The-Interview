@@ -1,25 +1,19 @@
 class_name InteractComponent extends Node
 
-@export var hold_time: float = 5.0
+
+@export_range(0.0, 10.0, 0.1) var interaction_hold_time: float = 5.0
 @export var ray: RayCast3D
 @export var label: Label
 
+var inventory: Array[String] = []
 
 var interaction_target = null
-# HOLD_TIME -> interaction_hold_time
-@export_range(0.0, 10.0, 0.1) var interaction_hold_time: float = 5.0
 # HOLD_PROGRESS -> interaction_hold_progress
 var interaction_hold_progress := 0.0
 # HOLD_TARGET -> interaction_hold_target
 var interaction_hold_target = null
 # HOLD_LOCKED -> interaction_hold_locked
 var interaction_hold_locked := false
-
-
-var inventory: Array[String] = []
-var hold_progress: float = 0.0
-var hold_target: Node = null
-var hold_locked: bool = false
 
 
 func get_item() -> Node:
@@ -34,13 +28,6 @@ func get_item() -> Node:
 	for candidate: Object in [target, target.get_parent()]:
 		if candidate.has_method("interaction"):
 			return candidate
-	return null
-
-
-	for candidate in [target, target.get_parent()]:
-		if candidate.has_method("interaction"):
-			return candidate
-
 	return null
 
 
