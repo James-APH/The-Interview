@@ -16,8 +16,7 @@ height = 1.9929276
 render_priority = 0
 shader = ExtResource("3_83hs8")
 shader_parameter/pixel_size = 1.0
-shader_parameter/levels = 15.0
-shader_parameter/gamma = Vector2(0.15, 8.75)
+shader_parameter/levels = 24.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_mf1r7"]
 material = SubResource("ShaderMaterial_irjb3")
@@ -53,7 +52,6 @@ transform = Transform3D(-0.3646927, 1.3464792e-10, 0.01497595, -1.06229e-10, 0.3
 
 [node name="ShaderView" type="MeshInstance3D" parent="Camera3D" unique_id=1043238676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36707819)
-visible = false
 cast_shadow = 0
 extra_cull_margin = 500.0
 mesh = SubResource("QuadMesh_mf1r7")

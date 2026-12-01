@@ -21,11 +21,15 @@ WeatherManager="*uid://ome5vjsyc84w"
 
 [display]
 
-window/size/viewport_width=1920
-window/size/viewport_height=1080
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/mode=3
 window/stretch/mode="viewport"
+<<<<<<< HEAD
 window/stretch/aspect="expand"
 window/vsync/vsync_mode=0
+=======
+>>>>>>> 4d8b954 (fixed shader performance)
 
 [file_customization]
 
