@@ -22,7 +22,7 @@ func _physics_process(_delta: float) -> void:
 
 	# 2. Slow, heavy rocking wave/gust oscillation
 	var t: float = Time.get_ticks_msec() * 0.001
-	var slow_sway = Vector3(
+	var slow_sway: Vector3 = Vector3(
 		sin(t * 0.85 + _phase),
 		0.0,
 		cos(t * 0.65 + _phase)
