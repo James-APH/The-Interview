@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://chgtnnh678vov"]
+
+[ext_resource type="Script" uid="uid://ckul4jt1tmp0y" path="res://player/components/rifle/projectile.gd" id="1_rwj2n"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_twfsx"]
+shading_mode = 2
+albedo_color = Color(0.30077532, 0.30077532, 0.30077532, 1)
+metallic = 1.0
+metallic_specular = 1.0
+roughness = 0.0
+
+[sub_resource type="PrismMesh" id="PrismMesh_irjb3"]
+material = SubResource("StandardMaterial3D_twfsx")
+size = Vector3(0.05, 0.25, 0.05)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_t5q1l"]
+direction = Vector3(1, 0, 1)
+spread = 90.0
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_irjb3"]
+albedo_color = Color(0.8146064, 0.3162796, 0, 1)
+emission_enabled = true
+emission = Color(0.72889954, 0.2563851, 0, 1)
+emission_energy_multiplier = 3.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_mf1r7"]
+material = SubResource("StandardMaterial3D_irjb3")
+size = Vector3(0.02, 0.02, 0.02)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_twfsx"]
+direction = Vector3(1, 0, 1)
+spread = 90.0
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dry5y"]
+albedo_color = Color(0.80422884, 0.5047513, 0.007516868, 1)
+metallic = 1.0
+metallic_specular = 1.0
+roughness = 0.1
+emission_enabled = true
+emission = Color(0.7167538, 0.45896262, 0, 1)
+emission_energy_multiplier = 4.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_16fuj"]
+material = SubResource("StandardMaterial3D_dry5y")
+size = Vector3(0.02, 0.02, 0.02)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mf1r7"]
+direction = Vector3(1, 0, 1)
+spread = 90.0
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t5q1l"]
+albedo_color = Color(0.718739, 0.0049792463, 3.85046e-07, 1)
+metallic = 0.35
+metallic_specular = 0.0
+emission_enabled = true
+emission = Color(0.71042085, 0.12661979, 0.010504344, 1)
+emission_energy_multiplier = 2.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_irjb3"]
+material = SubResource("StandardMaterial3D_t5q1l")
+size = Vector3(0.02, 0.02, 0.02)
+
+[node name="Projectile" type="RayCast3D" unique_id=1566343744]
+top_level = true
+target_position = Vector3(0, 0, -0.15)
+script = ExtResource("1_rwj2n")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1989223150]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+cast_shadow = 0
+mesh = SubResource("PrismMesh_irjb3")
+
+[node name="ORANGE" type="GPUParticles3D" parent="." unique_id=1395556570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00028532743)
+cast_shadow = 0
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_t5q1l")
+draw_pass_1 = SubResource("BoxMesh_mf1r7")
+
+[node name="YELLOW" type="GPUParticles3D" parent="." unique_id=109871410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00028532743)
+cast_shadow = 0
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_twfsx")
+draw_pass_1 = SubResource("BoxMesh_16fuj")
+
+[node name="RED" type="GPUParticles3D" parent="." unique_id=1067888753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00028532743)
+cast_shadow = 0
+emitting = false
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_mf1r7")
+draw_pass_1 = SubResource("BoxMesh_irjb3")
+
+[node name="Timer" type="Timer" parent="." unique_id=1906632359]
+wait_time = 10.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

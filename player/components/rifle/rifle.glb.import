@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bnpskioeo46ji"
-path="res://.godot/imported/rifle.glb-5e5af9a96e44b5cc73edd4bf400ce37e.scn"
+path="res://.godot/imported/rifle.glb-74e50adbfcb81340c512b4545a33161b.scn"
 
 [deps]
 
-source_file="res://player/rifle/rifle.glb"
-dest_files=["res://.godot/imported/rifle.glb-5e5af9a96e44b5cc73edd4bf400ce37e.scn"]
+source_file="res://player/components/rifle/rifle.glb"
+dest_files=["res://.godot/imported/rifle.glb-74e50adbfcb81340c512b4545a33161b.scn"]
 
 [params]
 

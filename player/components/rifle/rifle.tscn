@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://3e0tcmygfx3u"]
 
-[ext_resource type="PackedScene" uid="uid://bnpskioeo46ji" path="res://player/rifle/rifle.glb" id="1_385j5"]
+[ext_resource type="PackedScene" uid="uid://bnpskioeo46ji" path="res://player/components/rifle/rifle.glb" id="1_385j5"]
+[ext_resource type="Script" uid="uid://d1r3t5xce8dq0" path="res://player/components/rifle/rifle.gd" id="2_65n4r"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mf1r7"]
 albedo_color = Color(0.09493858, 0.09493864, 0.09493861, 1)
@@ -34,9 +35,22 @@ albedo_color = Color(0.4, 0.12156863, 0.12156863, 1)
 
 [sub_resource type="Animation" id="Animation_dbb7s"]
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_4yb7j"]
 resource_name = "shoot"
+length = 0.1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -57,8 +71,10 @@ _data = {
 }
 
 [node name="rifle" unique_id=1628218 instance=ExtResource("1_385j5")]
+script = ExtResource("2_65n4r")
 
-[node name="Node" parent="." index="0" unique_id=188156932]
+[node name="Node" parent="." index="0" unique_id=611357684]
+cast_shadow = 0
 surface_material_override/0 = SubResource("StandardMaterial3D_mf1r7")
 surface_material_override/1 = SubResource("StandardMaterial3D_irjb3")
 surface_material_override/2 = SubResource("StandardMaterial3D_twfsx")
@@ -73,3 +89,6 @@ surface_material_override/9 = SubResource("StandardMaterial3D_rby2e")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." index="1" unique_id=1031957705]
 root_node = NodePath("../Node")
 libraries/ = SubResource("AnimationLibrary_8xxtb")
+
+[node name="Timer" type="Timer" parent="." index="2" unique_id=1444752794]
+one_shot = true

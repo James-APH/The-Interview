@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://fm0l86ubjcul"]
 
 [ext_resource type="Script" uid="uid://chb31k35t5n6t" path="res://player/player.gd" id="1_3c3w1"]
+
+
 [ext_resource type="PackedScene" uid="uid://3e0tcmygfx3u" path="res://player/rifle/rifle.tscn" id="2_83hs8"]
 [ext_resource type="Shader" uid="uid://c26ksspguy2ch" path="res://player/overlay.gdshader" id="3_83hs8"]
 [ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/rifle/reticle.png" id="3_wnvi2"]
@@ -35,20 +37,17 @@ shape = SubResource("CapsuleShape3D_lqyn0")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=41399791]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4104261, -0.084365994)
 
-[node name="rifle" parent="Camera3D" unique_id=1628218 instance=ExtResource("2_83hs8")]
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1969933872]
 unique_name_in_owner = true
 transform = Transform3D(0.99869627, -0.009020647, 0.050246127, 0.012788511, 0.997088, -0.07517905, -0.04942164, 0.07572362, 0.9959034, 0.24384403, -0.2653122, -0.5718763)
-
-[node name="RayCast3D" type="RayCast3D" parent="Camera3D/rifle" unique_id=1969933872]
-unique_name_in_owner = true
-transform = Transform3D(0.98583835, 0, -0.16769837, 0, 1, 0, 0.16769837, 0, 0.98583835, -0.25972396, 0.15300322, 0.07276058)
 target_position = Vector3(0, 0, -1.25)
 collision_mask = 2
 hit_from_inside = true
 collide_with_areas = true
 
-[node name="Marker3D" type="Marker3D" parent="Camera3D/rifle" unique_id=290965532]
-transform = Transform3D(-0.3646927, 1.3969839e-09, 0.014975961, 2.0227162e-09, 0.36500046, 0, -0.014975943, -2.2351742e-08, -0.3646927, 0.00019064546, 0.011732817, -0.4393676)
+[node name="Rifle" parent="Camera3D" unique_id=1628218 instance=ExtResource("2_83hs8")]
+unique_name_in_owner = true
+transform = Transform3D(0.99869627, -0.009020644, 0.05024611, 0.01278851, 0.99708796, -0.07517907, -0.049421635, 0.07572361, 0.9959033, 0.24384403, -0.2653122, -0.5718763)
 
 [node name="ShaderView" type="MeshInstance3D" parent="Camera3D" unique_id=1043238676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36707819)

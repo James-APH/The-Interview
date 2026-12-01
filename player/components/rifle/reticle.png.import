@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fi027yxvk83m"
-path.s3tc="res://.godot/imported/reticle.png-8e79f090aa4190d69af66af41958ab1c.s3tc.ctex"
+path.s3tc="res://.godot/imported/reticle.png-ee064dde1e5055aca500276e0d04dcff.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://player/rifle/reticle.png"
-dest_files=["res://.godot/imported/reticle.png-8e79f090aa4190d69af66af41958ab1c.s3tc.ctex"]
+source_file="res://player/components/rifle/reticle.png"
+dest_files=["res://.godot/imported/reticle.png-ee064dde1e5055aca500276e0d04dcff.s3tc.ctex"]
 
 [params]
 
