@@ -26,7 +26,7 @@ func _next_usable_item(player) -> String:
 
 func can_interact(player) -> bool:
 	return _next_usable_item(player) != ""
-	
+
 
 func get_prompt(player) -> String:
 	if used_items.size() == required_items.size():
@@ -37,14 +37,14 @@ func get_prompt(player) -> String:
 	# list what's still missing
 	var missing = required_items.filter(func(i): return not used_items.has(i))
 	return "Requires " + ", ".join(missing)
-	
+
 
 
 func interaction(player) -> void:
 	var item = _next_usable_item(player)
 	if item == "":
 		return
-	player.inventory.erase(item)
+	player.remove_item(item)
 	used_items.append(item)
 	used_item.emit(item)
 	if used_items.size() == required_items.size():

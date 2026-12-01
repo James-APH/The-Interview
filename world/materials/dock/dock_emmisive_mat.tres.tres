@@ -1,4 +1,4 @@
-[gd_resource type="ORMMaterial3D" format=3 uid="uid://cdvui2io17eku"]
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://cbryitfx7n3t0"]
 
 [ext_resource type="Texture2D" uid="uid://ogtsi314mn0i" path="res://world/textures/dock01/lambert1_COL.1001.jpg" id="1_dm36j"]
 [ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://world/textures/dock01/lambert1_NRM.1001.jpg" id="2_8xqgi"]
