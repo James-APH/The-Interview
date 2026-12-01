@@ -4984,7 +4984,7 @@ wind_sensitivity = 0.0
 local_turbulence = 0.0
 
 [node name="hanging_light11" parent="." unique_id=54127510 instance=ExtResource("141_h1gya")]
-transform = Transform3D(1, 0, 0, 0, 0.7711478, 0, 0, 0, 1, -4.844736, 7.6147785, -6.6162877)
+transform = Transform3D(1, 0, 0, 0, 0.7711478, 0, 0, 0, 1, -4.844736, 7.6147785, -6.575264)
 energy = 6.0
 angle = 40.74
 length = 8.0

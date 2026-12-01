@@ -29,7 +29,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		camera_controller.move(event)
 	if event.is_action_pressed("ui_cancel"):
 		camera_controller.show_mouse()
-
+	if event.is_action_pressed("toggle_flashlight"):
+		%Flashlight.toggle()
 
 func _physics_process(delta: float) -> void:
 	input_component.update()

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://chb31k35t5n6t" path="res://player/player.gd" id="1_3c3w1"]
 [ext_resource type="PackedScene" uid="uid://3e0tcmygfx3u" path="res://player/components/rifle/rifle.tscn" id="2_83hs8"]
+[ext_resource type="PackedScene" uid="uid://d1uv32cx15f4j" path="res://player/components/Flashlight/flashlight.tscn" id="2_b32pr"]
 [ext_resource type="Shader" uid="uid://d0q8u8lpkifkr" path="res://player/overlay.gdshader" id="3_83hs8"]
 [ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/components/rifle/reticle.png" id="3_wnvi2"]
 [ext_resource type="PackedScene" uid="uid://cey8dba2jkitc" path="res://assets/items/spark_plug.glb" id="5_aqcbf"]
@@ -38,6 +39,10 @@ shape = SubResource("CapsuleShape3D_lqyn0")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=41399791]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4104261, -0.084365994)
+
+[node name="Flashlight" parent="Camera3D" unique_id=1520734193 instance=ExtResource("2_b32pr")]
+unique_name_in_owner = true
+transform = Transform3D(0.00014693564, 0, -1, 0, 1, 0, 1, 0, 0.00014693564, -0.35057986, -0.265, -0.42241678)
 
 [node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1969933872]
 unique_name_in_owner = true

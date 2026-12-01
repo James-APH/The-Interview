@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://d1uv32cx15f4j"]
+
+[ext_resource type="PackedScene" uid="uid://2objhahobfw1" path="res://player/components/Flashlight/Flashlight.fbx" id="1_6o2fm"]
+[ext_resource type="Script" uid="uid://c8207fyvwswtr" path="res://player/components/Flashlight/flashlight.gd" id="2_cctrn"]
+[ext_resource type="Material" uid="uid://dll3m77d67gxj" path="res://world/materials/warehouse02_darker_mat.tres" id="2_okayo"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="3_cctrn"]
+
+[sub_resource type="Gradient" id="Gradient_5qrx2"]
+offsets = PackedFloat32Array(0, 0.18181819, 0.36363637, 0.45454547, 0.77272725, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8627451, 0.8627451, 0.8627451, 1, 0.58431375, 0.58431375, 0.58431375, 1, 0.65882355, 0.65882355, 0.65882355, 1, 0.16470589, 0.16470589, 0.16470589, 1, 0, 0, 0, 1)
+metadata/_snap_enabled = true
+metadata/_snap_count = 22
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6o2fm"]
+gradient = SubResource("Gradient_5qrx2")
+width = 512
+height = 512
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Flashlight" unique_id=1520734193 instance=ExtResource("1_6o2fm")]
+script = ExtResource("2_cctrn")
+min_time_between_flickers = 6.0
+max_time_between_flickers = 10.0
+
+[node name="Flashlight" parent="." index="0" unique_id=540146604]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -0.0056098625, 0, -2.842171e-16)
+surface_material_override/0 = ExtResource("2_okayo")
+surface_material_override/1 = ExtResource("3_cctrn")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." index="1" unique_id=441302754]
+unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.32905555, 0, 0)
+light_color = Color(0.9019608, 0.9490196, 1, 1)
+light_energy = 7.0
+light_projector = SubResource("GradientTexture2D_6o2fm")
+shadow_enabled = true
+shadow_bias = 0.05
+spot_range = 20.0
+spot_attenuation = 1.5
+spot_angle = 33.57
+spot_angle_attenuation = 1.6245052
