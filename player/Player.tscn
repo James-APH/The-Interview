@@ -10,6 +10,11 @@
 [ext_resource type="PackedScene" uid="uid://luda0s6td22d" path="res://assets/items/rusty_jerry_can.glb" id="5_x8kxw"]
 [ext_resource type="PackedScene" uid="uid://cg72fst6roel6" path="res://assets/items/motor_oil_can.glb" id="7_gskgj"]
 
+[ext_resource type="Script" uid="uid://d2dwvqyleptwh" path="res://scripts/components/input_component.gd" id="5_x8kxw"]
+[ext_resource type="Script" uid="uid://0tgqi7ko7yfg" path="res://scripts/components/movement_component.gd" id="6_gskgj"]
+[ext_resource type="Script" uid="uid://82p6mj54rn7l" path="res://scripts/components/camera_controller_component.gd" id="7_06mnu"]
+[ext_resource type="Script" uid="uid://djwgeeb3042nt" path="res://scripts/components/interact_component.gd" id="8_06mnu"]
+
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
 height = 1.9929276
@@ -111,5 +116,34 @@ one_shot = true
 wait_time = 10.0
 one_shot = true
 
+<<<<<<< HEAD
 [node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("5_x8kxw")]
 top_level = true
+=======
+[node name="InputComponent" type="Node" parent="." unique_id=817559238]
+script = ExtResource("5_x8kxw")
+metadata/_custom_type_script = "uid://d2dwvqyleptwh"
+
+[node name="MovementComponent" type="Node" parent="." unique_id=564387566]
+script = ExtResource("6_gskgj")
+max_walk_speed = null
+max_sneak_speed = null
+jump_velocity = null
+ground_acceleration = null
+ground_friction = null
+mouse_sensitivity = null
+friction_speed_floor = null
+jump_buffer_time = null
+friction_grace_time = null
+air_acceleration_speed_cap = null
+air_acceleration = null
+metadata/_custom_type_script = "uid://0tgqi7ko7yfg"
+
+[node name="CameraControllerComponent" type="Node" parent="." unique_id=1419562279]
+script = ExtResource("7_06mnu")
+metadata/_custom_type_script = "uid://82p6mj54rn7l"
+
+[node name="InteractComponent" type="Node" parent="." unique_id=1983296067]
+script = ExtResource("8_06mnu")
+metadata/_custom_type_script = "uid://djwgeeb3042nt"
+>>>>>>> 5157bff (rebase continued)

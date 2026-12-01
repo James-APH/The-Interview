@@ -3,30 +3,49 @@ extends CharacterBody3D
 # and add one more function
 # feel free to mess with constants, they are pretty self explanatory
 
-const MAX_WALKING_SPEED : float = 6.5  # max walking speed
-const MAX_SNEAK_SPEED : float = 3.0  # max sneak walking speed(hold shift)
-const JUMP_VELOCITY : float = 4.25  # jump velocity (impulse)
-const MOVEMENT_ACCELERATION : float = 60.0  # ground acceleration
-const GROUND_FRICTION : float = 8.0  # ground friction applied after grace period ends
-# determines how quickly you slow down
-const MOUSE_SENSITIVITY = 0.1  # mouse sensitivity - probably shouldn't be a const tbh
-const FRICTION_FLOOR = 1.5  # when below this speed, friction acts as if
-# you're at this speed, helps the player stop smoothly
-# fixes slidy movement
-const JUMP_BUFFER_CONST = 0.1  # buffer for jump input before actually landing
-# allows for player to press jump before landing
-# and still jump upon landing- helps Bunny hopping
-const FRICTION_GRACE = 0.04  # Grace period where friction is not applied after landing
-# after a successful bunnyhop you keep your speed
-const AIR_SPEED_CAP = 1.2  # NOT MAXIMUM AIR SPEED - this is the maximum speed
-# you can gain in a single direction while air strafing
-# (holding A or D and moving mouse left/right respectively)
-const AIR_ACCELERATION = 80  # how fast you reach air speed cap
+@onready var input_component: InputComponent = $InputComponent
+@onready var movement_component: MovementComponent = $MovementComponent
+@onready var camera_controller_component: CameraControllerComponent = $CameraControllerComponent
 
-var ground_time = 0.0  # how long you've spent on the ground
-var jump_buffer_calc = 0.0  # time left on a buffered jump press: 0 = no jump
-var speed_cap = 0.0  # used to set ground speed, walk or sneak
-var target = null
+# MAX_WALKING_SPEED -> max_walk_speed
+@export_range(0.0, 20.0, 0.1) var max_walk_speed: float = 6.5
+# MAX_SNEAK_SPEED -> max_sneak_speed
+@export_range(0.0, 20.0, 0.1) var max_sneak_speed: float = 3.0
+# JUMP_VELOCITY -> jump_velocity
+@export_range(0.0, 20.0, 0.1) var jump_velocity: float = 4.25
+# MOVEMENT_ACCELERATION -> ground_acceleration
+@export_range(0.0, 100.0, 1.0) var ground_acceleration: float = 60.0
+# GROUND_FRICTION -> ground_friction
+@export_range(0.0, 20.0, 0.1) var ground_friction: float = 8.0
+# MOUSE_SENSITIVITY -> mouse_sensitivity
+@export_range(0.0, 1.0, 0.01) var mouse_sensitivity: float = 0.1
+# FRICTION_FLOOR -> friction_speed_floor
+@export_range(0.0, 10.0, 0.1) var friction_speed_floor: float = 1.5
+# JUMP_BUFFER_CONST -> jump_buffer_time
+@export_range(0.0, 1.0, 0.01) var jump_buffer_time: float = 0.1
+# FRICTION_GRACE -> friction_grace_time
+@export_range(0.0, 1.0, 0.01) var friction_grace_time: float = 0.04
+# AIR_SPEED_CAP -> air_acceleration_speed_cap
+@export_range(0.0, 10.0, 0.1) var air_acceleration_speed_cap: float = 1.2
+# AIR_ACCELERATION -> air_acceleration
+@export_range(0.0, 100.0, 1.0) var air_acceleration: float = 80.0
+# GROUND_TIME -> ground_time
+var ground_time := 0.0
+# JUMP_BUFFER_CALC -> jump_buffer_time_remaining
+var jump_buffer_time_remaining := 0.0
+# SPEED_CAP -> movement_speed_cap
+var movement_speed_cap := 0.0
+# TARGET -> interaction_target
+var interaction_target = null
+# HOLD_TIME -> interaction_hold_time
+@export_range(0.0, 10.0, 0.1) var interaction_hold_time: float = 5.0
+# HOLD_PROGRESS -> interaction_hold_progress
+var interaction_hold_progress := 0.0
+# HOLD_TARGET -> interaction_hold_target
+var interaction_hold_target = null
+# HOLD_LOCKED -> interaction_hold_locked
+var interaction_hold_locked := false
+
 
 #@onready var rifle_animation = %Rifle/AnimationPlayer
 #@onready var rifle_barrel = %Rifle/BulletSpawn
@@ -38,21 +57,20 @@ func _ready():
 	$Label.hide()
 	_update_held_item()
 
-func _unhandled_input(event):
+
+func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
-		#horizontal mouse movement
-		self.rotation_degrees.y -= event.relative.x * MOUSE_SENSITIVITY
-		#vertical mouse movement, clamped to 60 degrees up and down
-		$Camera3D.rotation_degrees.x -= event.relative.y * MOUSE_SENSITIVITY
+		self.rotation_degrees.y -= event.relative.x * mouse_sensitivity
+		$Camera3D.rotation_degrees.x -= event.relative.y * mouse_sensitivity
 		$Camera3D.rotation_degrees.x = clamp($Camera3D.rotation_degrees.x, -60.0, 60.0)
-	# release mouse when pressing escape
 	elif event.is_action_pressed("ui_cancel"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
 
 
-func _physics_process(delta):
+func _physics_process(delta: float) -> void:
+	var input_dict = input_component.
 	#Read input keys as 2d vector, turn into 3d vector and rotate to match player direction
 	var input_direction_2D = Input.get_vector("left", "right", "forward", "backward")
 	var input_dirtection_3D = Vector3(input_direction_2D.x, 0.0, input_direction_2D.y)
