@@ -1,9 +1,18 @@
 [gd_scene format=3 uid="uid://bradyom732l2b"]
 
-[ext_resource type="PackedScene" uid="uid://hqnv5317cfr8" path="res://environment/geometry_src/dock_props/crates/Crate01_top.fbx" id="1_p5vd8"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_6wths"]
+[ext_resource type="PackedScene" uid="uid://hqnv5317cfr8" path="res://world/geometry_src/dock_props/crates/Crate01_top.fbx" id="1_p5vd8"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_6wths"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ufjw7"]
+points = PackedVector3Array(-0.4216593, 0.024317993, -0.35117507, -0.5954758, -1.9073486e-08, -0.35110632, -0.4216593, 0.04841799, -0.35117507, 0.421543, 0.024317993, -0.35117507, -0.5954758, -1.9073486e-08, 0.35118216, -0.5954758, 0.024317993, -0.35110632, 0.59547603, -1.9073486e-08, -0.35110632, -0.4216593, 0.04841799, 0.35118216, 0.421543, 0.04841799, -0.35117507, -0.5954758, 0.024317993, 0.35118216, 0.59547603, -1.9073486e-08, 0.35118216, 0.59547603, 0.024317993, -0.35110632, 0.421543, 0.04841799, 0.35118216, 0.59547603, 0.024317993, 0.35118216)
 
 [node name="Crate01_top" unique_id=319918370 instance=ExtResource("1_p5vd8")]
 
-[node name="Crate01_top" parent="." index="0" unique_id=1223412845]
+[node name="Crate01_top" parent="." index="0" unique_id=1987314013]
+cast_shadow = 0
 surface_material_override/0 = ExtResource("2_6wths")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Crate01_top" index="0" unique_id=425664628]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Crate01_top/StaticBody3D" index="0" unique_id=1016214979]
+shape = SubResource("ConvexPolygonShape3D_ufjw7")

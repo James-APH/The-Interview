@@ -1,9 +1,17 @@
 [gd_scene format=3 uid="uid://3173ejth1qs4"]
 
-[ext_resource type="PackedScene" uid="uid://q21x6gklwafg" path="res://environment/geometry_src/dock_props/crates/Crate04.fbx" id="1_hmruc"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_1gbf1"]
+[ext_resource type="PackedScene" uid="uid://q21x6gklwafg" path="res://world/geometry_src/dock_props/crates/Crate04.fbx" id="1_hmruc"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_1gbf1"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gyv1p"]
+points = PackedVector3Array(-0.46863738, 0, -0.4686377, -0.46863738, 0.9371832, -0.4686377, 0.4686372, 0, -0.4686377, -0.46863738, 0, 0.4686377, 0.4686372, 0.9371832, -0.4686377, -0.46863738, 0.9371832, 0.4686377, 0.4686372, 0, 0.4686377, 0.4686372, 0.9371832, 0.4686377)
 
 [node name="Crate04" unique_id=2042158824 instance=ExtResource("1_hmruc")]
 
-[node name="Crate04" parent="." index="0" unique_id=301620210]
+[node name="Crate04" parent="." index="0" unique_id=56868068]
 surface_material_override/0 = ExtResource("2_1gbf1")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Crate04" index="0" unique_id=1928221829]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Crate04/StaticBody3D" index="0" unique_id=1854818728]
+shape = SubResource("ConvexPolygonShape3D_gyv1p")

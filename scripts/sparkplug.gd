@@ -1,0 +1,18 @@
+extends Node3D
+
+@export var item_name: String = "Spark Plug"
+@export var hold_time: float = 1.0
+
+
+func can_interact(player) -> bool:
+	return player.inventory.is_empty()
+
+func get_prompt(player) -> String:
+	if player.inventory.is_empty():
+		return "Hold E to pick up " + item_name
+	else: return " Hands full"
+
+func interaction(player: Node):
+	player.pick_up_item(item_name)
+	player.hide_label()
+	queue_free()

@@ -1,9 +1,17 @@
 [gd_scene format=3 uid="uid://swsc037t3phd"]
 
-[ext_resource type="PackedScene" uid="uid://hvq3ym6h04go" path="res://environment/geometry_src/dock_props/crates/Crate01.fbx" id="1_ggpnr"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_wd3ce"]
+[ext_resource type="PackedScene" uid="uid://hvq3ym6h04go" path="res://world/geometry_src/dock_props/crates/Crate01.fbx" id="1_ggpnr"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_wd3ce"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ffl77"]
+points = PackedVector3Array(-0.42166272, 0, -0.38864076, -0.42166272, 0, 0.3885647, -0.59554815, 0.020570938, -0.35120708, -0.62228036, 0.044872355, -0.35120708, -0.42166272, 0.54443705, -0.38864076, 0.42153656, 0, -0.38864076, -0.42166272, 0.54443705, 0.3885647, -0.62228036, 0.044872355, 0.35113102, -0.59554815, 0.020570938, 0.35113102, 0.42153656, 0, 0.3885647, -0.6440948, 0.05734282, -0.24636233, -0.62228036, 0.4958875, -0.35120708, 0.42153656, 0.54443705, -0.38864076, 0.6221541, 0.044872355, -0.35120708, 0.5954219, 0.020570938, -0.35120708, -0.62228036, 0.4958875, 0.35113102, 0.42153656, 0.54443705, 0.3885647, -0.6440948, 0.05734282, 0.24491674, 0.5954219, 0.020570938, 0.35113102, 0.6221541, 0.044872355, 0.35113102, -0.6440948, 0.48347032, -0.24636233, 0.6221541, 0.4958875, -0.35120708, 0.6440947, 0.05734282, -0.24636233, -0.6440948, 0.48347032, 0.24491674, 0.6221541, 0.4958875, 0.35113102, 0.6440947, 0.05734282, 0.24491674, 0.6440947, 0.48347032, -0.24636233, 0.6440947, 0.48347032, 0.24491674)
 
 [node name="Crate01" unique_id=1602250112 instance=ExtResource("1_ggpnr")]
 
-[node name="Crate01" parent="." index="0" unique_id=1514793440]
+[node name="Crate01" parent="." index="0" unique_id=666326777]
 surface_material_override/0 = ExtResource("2_wd3ce")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Crate01" index="0" unique_id=433747633]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Crate01/StaticBody3D" index="0" unique_id=1237059504]
+shape = SubResource("ConvexPolygonShape3D_ffl77")

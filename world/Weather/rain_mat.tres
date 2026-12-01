@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://hcyunld0bmr3"]
+
+[ext_resource type="Texture2D" uid="uid://cawudjqmx4fxv" path="res://world/Weather/Circle.png" id="1_mgmmx"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.28235295, 0.34901962, 0.3254902, 0.0627451)
+albedo_texture = ExtResource("1_mgmmx")

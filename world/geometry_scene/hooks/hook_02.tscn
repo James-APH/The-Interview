@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bkbkfm6tr1d4j"]
+
+[ext_resource type="PackedScene" uid="uid://iguf0blx1rb8" path="res://world/geometry_src/dock_props/hooks/Hook02.fbx" id="1_vh056"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_4aju1"]
+
+[node name="Hook02" unique_id=1995820432 instance=ExtResource("1_vh056")]
+
+[node name="Hook02" parent="." index="0" unique_id=193800249]
+surface_material_override/0 = ExtResource("2_4aju1")

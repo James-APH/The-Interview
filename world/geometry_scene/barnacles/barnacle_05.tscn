@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://15pwrdygndtm"]
 
-[ext_resource type="PackedScene" uid="uid://cw6nk7vvuvp8h" path="res://environment/geometry_src/barnacles/Barnacle05.fbx" id="1_wv1n0"]
-[ext_resource type="Material" uid="uid://cuttik5lccbeh" path="res://environment/materials/dock/barnacles_mat.tres" id="2_uaqpr"]
+[ext_resource type="PackedScene" uid="uid://cw6nk7vvuvp8h" path="res://world/geometry_src/barnacles/Barnacle05.fbx" id="1_wv1n0"]
+[ext_resource type="Material" uid="uid://cuttik5lccbeh" path="res://world/materials/dock/barnacles_mat.tres" id="2_uaqpr"]
 
 [node name="Barnacle05" unique_id=1801114211 instance=ExtResource("1_wv1n0")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 
-[node name="Barnacle05" parent="." index="0" unique_id=42563786]
+[node name="Barnacle05" parent="." index="0" unique_id=1748685153]
 surface_material_override/0 = ExtResource("2_uaqpr")

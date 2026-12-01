@@ -4,7 +4,6 @@ render_mode unshaded, fog_disabled, cull_disabled;
 uniform sampler2D screen_texture : hint_screen_texture;
 uniform float pixel_size : hint_range(0.0, 10.0, 1.0) = 2.0;
 uniform float levels : hint_range(0.0, 100, 1.0) = 0.0;
-uniform vec2 gamma;
 
 void vertex() {
 	POSITION = vec4(VERTEX.xy, 1.0, 1.0);
@@ -20,8 +19,6 @@ void fragment() {
 
 	vec4 color = texture(screen_texture, pixelated_uv);
 
-	color.rgb = pow(color.rgb, vec3(gamma.x));
-
 	float grayscale = max(color.r, max(color.g, color.b));
 	float lower = floor(grayscale * levels) / levels;
 	float higher = ceil(grayscale * levels) / levels;
@@ -31,7 +28,6 @@ void fragment() {
 	float adjustment = level / grayscale;
 
 	color.rgb *= adjustment;
-	color.rgb = pow(color.rgb, vec3(gamma.y));
 
 	ALBEDO = color.rgb;
 	ALPHA = color.a;

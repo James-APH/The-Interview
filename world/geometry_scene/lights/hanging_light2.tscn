@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://l5srhr1iklxu"]
+
+[ext_resource type="PackedScene" uid="uid://b1gbadaq45dj8" path="res://world/geometry_src/objects/hanging_light.fbx" id="1_36o7k"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_c0kqy"]
+[ext_resource type="Material" uid="uid://dtmr3uwj0f5eo" path="res://world/materials/warehouse_mat.tres" id="3_qktuw"]
+
+[node name="hanging_light" unique_id=2090133829 instance=ExtResource("1_36o7k")]
+
+[node name="hanging_light" parent="." index="0" unique_id=272737406]
+surface_material_override/0 = ExtResource("2_c0kqy")
+surface_material_override/1 = ExtResource("3_qktuw")

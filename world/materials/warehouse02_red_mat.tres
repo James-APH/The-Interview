@@ -1,10 +1,12 @@
 [gd_resource type="ORMMaterial3D" format=3 uid="uid://bkd35irg7723h"]
 
-[ext_resource type="Texture2D" uid="uid://btpq5g8lgdbav" path="res://environment/textures/warehouse02/col.png" id="1_sbbcy"]
-[ext_resource type="Texture2D" uid="uid://b171h440i1cro" path="res://environment/textures/warehouse02/ORM.png" id="2_fwhbb"]
-[ext_resource type="Texture2D" uid="uid://dg6y7mu6jd68w" path="res://environment/textures/warehouse02/normal.png" id="3_texme"]
+[ext_resource type="Texture2D" uid="uid://btpq5g8lgdbav" path="res://world/textures/warehouse02/col.png" id="1_sbbcy"]
+[ext_resource type="Texture2D" uid="uid://b171h440i1cro" path="res://world/textures/warehouse02/ORM.png" id="2_fwhbb"]
+[ext_resource type="Material" uid="uid://ddua85gdjqwou" path="res://world/materials/wetness_overlay.tres" id="3_65ah0"]
+[ext_resource type="Texture2D" uid="uid://dg6y7mu6jd68w" path="res://world/textures/warehouse02/normal.png" id="3_texme"]
 
 [resource]
+next_pass = ExtResource("3_65ah0")
 cull_mode = 2
 albedo_color = Color(0.9980945, 0.51876426, 0.5011847, 1)
 albedo_texture = ExtResource("1_sbbcy")

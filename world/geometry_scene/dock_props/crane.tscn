@@ -1,9 +1,17 @@
 [gd_scene format=3 uid="uid://b4ulx6chbdyug"]
 
-[ext_resource type="PackedScene" uid="uid://cktq1bchtntqb" path="res://environment/geometry_src/dock_props/Crane.fbx" id="1_4l7iw"]
-[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://environment/materials/dock/dock_mat.tres" id="2_5xdvs"]
+[ext_resource type="PackedScene" uid="uid://cktq1bchtntqb" path="res://world/geometry_src/dock_props/Crane.fbx" id="1_4l7iw"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_5xdvs"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ndhop"]
+points = PackedVector3Array(0.10707265, 3.3311281, 1.972877, 0.11998874, 3.3440409, 1.9598789, -0.1106289, 3.3311281, 1.972877, 0.10707265, 3.113357, 1.972877, 0.13365358, 3.3576515, 1.9118419, 0.0965901, 3.3963897, 1.7787509, -0.12354499, 3.3440409, 1.9598789, 0.11998874, 3.1004446, 1.9598789, 0.9561649, -2.2888183e-07, 0.13051546, -0.1106289, 3.113357, 1.972877, 0.12878674, 0.001395739, 0.91380167, 0.1607961, 3.3053029, 1.8177457, 0.15274698, 3.340551, 1.8126595, 0.13589984, 3.3698664, 1.8024869, 0.11849123, 3.565302, 0.120060325, 0.01478821, 3.4072084, 1.7307138, -0.13720983, 3.3576515, 1.9118419, -0.95616454, -2.2888183e-07, 0.13051546, -0.12354499, 3.1004446, 1.9598789, 0.1737122, 2.8446333, 1.8259404, 0.1475057, -2.2888183e-07, 0.83468187, 0.9561649, -2.2888183e-07, -0.1308626, 0.13271767, 3.5509932, 0.13447142, 0.15574199, 3.332873, 1.7974007, -0.1325301, 0.001395739, 0.91380167, -0.122047424, 3.565302, 0.120060325, 0.11849123, 3.565302, -0.12040746, -0.058402956, 3.4019735, 1.6925669, -0.13627386, 3.5509932, 0.13447142, -0.1568647, 3.339853, 1.7547324, -0.95616454, -2.2888183e-07, -0.1308626, -0.15124905, -2.2888183e-07, 0.83468187, 0.1475057, -2.2888183e-07, -0.8347465, 0.12878674, 0.001395739, -0.9138663, 0.11998874, 3.3440409, -0.45723185, 0.13365358, 3.3576515, -0.4182371, 0.13271767, 3.5509932, -0.13453597, -0.122047424, 3.565302, -0.12040746, -0.13627386, 3.5509932, -0.13453597, -0.1325301, 0.001395739, -0.9138663, -0.15124905, -2.2888183e-07, -0.8347465, -0.13720983, 3.3576515, -0.4182371, -0.12354499, 3.3440409, -0.45723185, 0.10707265, 3.3311281, -0.46994755, -0.1106289, 3.3311281, -0.46994755)
 
 [node name="Crane" unique_id=1711428751 instance=ExtResource("1_4l7iw")]
 
-[node name="Crane" parent="." index="0" unique_id=1220930992]
+[node name="Crane" parent="." index="0" unique_id=649641372]
 surface_material_override/0 = ExtResource("2_5xdvs")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Crane" index="0" unique_id=971490900]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Crane/StaticBody3D" index="0" unique_id=240098310]
+shape = SubResource("ConvexPolygonShape3D_ndhop")

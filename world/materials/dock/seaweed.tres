@@ -1,9 +1,9 @@
 [gd_resource type="ORMMaterial3D" format=3 uid="uid://bbxyrm8b4ebg"]
 
-[ext_resource type="Texture2D" uid="uid://dabjqtp6g21ka" path="res://environment/textures/Seaweed/lambert8_COL.1001.png" id="1_nspvk"]
-[ext_resource type="Texture2D" uid="uid://dvrlaflomb3mv" path="res://environment/textures/Seaweed/lambert8_NRM.1001.png" id="2_8ncyb"]
-[ext_resource type="Texture2D" uid="uid://b78b8elqnwp73" path="res://environment/textures/Seaweed/lambert8_Height.1001.png" id="2_xio8h"]
-[ext_resource type="Texture2D" uid="uid://b8yf25iqhv5i4" path="res://environment/textures/Seaweed/lambert8_ORM.1001.png" id="3_xio8h"]
+[ext_resource type="Texture2D" uid="uid://dabjqtp6g21ka" path="res://world/textures/Seaweed/lambert8_COL.1001.png" id="1_nspvk"]
+[ext_resource type="Texture2D" uid="uid://dvrlaflomb3mv" path="res://world/textures/Seaweed/lambert8_NRM.1001.png" id="2_8ncyb"]
+[ext_resource type="Texture2D" uid="uid://b78b8elqnwp73" path="res://world/textures/Seaweed/lambert8_Height.1001.png" id="2_xio8h"]
+[ext_resource type="Texture2D" uid="uid://b8yf25iqhv5i4" path="res://world/textures/Seaweed/lambert8_ORM.1001.png" id="3_xio8h"]
 
 [resource]
 transparency = 1

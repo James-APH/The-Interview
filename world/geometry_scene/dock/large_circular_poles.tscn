@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://v1jgwt5373e1"]
+
+[ext_resource type="PackedScene" uid="uid://cjbv4up7wmre5" path="res://world/geometry_src/dock/large_circular_poles.fbx" id="1_kf5oo"]
+[ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="2_fof23"]
+
+[node name="large_circular_poles" unique_id=1973823086 instance=ExtResource("1_kf5oo")]
+
+[node name="large_circular_poles" parent="." index="0" unique_id=337370484]
+surface_material_override/0 = ExtResource("2_fof23")

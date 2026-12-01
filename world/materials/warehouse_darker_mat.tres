@@ -1,0 +1,18 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://b6xryrd42exjk"]
+
+[ext_resource type="Texture2D" uid="uid://bygxtt8w3rd8v" path="res://world/textures/warehouse/Base_Col.png" id="1_j3lj4"]
+[ext_resource type="Texture2D" uid="uid://lfcmdja0npe4" path="res://world/textures/warehouse/ORM.png" id="2_mnten"]
+[ext_resource type="Texture2D" uid="uid://dwaps7kth8s1h" path="res://world/textures/warehouse/Normal.png" id="3_o5j1i"]
+
+[resource]
+cull_mode = 2
+albedo_texture = ExtResource("1_j3lj4")
+orm_texture = ExtResource("2_mnten")
+normal_enabled = true
+normal_texture = ExtResource("3_o5j1i")
+heightmap_enabled = true
+heightmap_scale = 0.711
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("2_mnten")
