@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dib22yri0e8ph"]
+
+[ext_resource type="PackedScene" uid="uid://c7qlohqv0ebke" path="res://assets/enemies/zombie(1).glb" id="1_njy37"]
+
+[node name="Sketchfab_Scene" unique_id=1168060109 instance=ExtResource("1_njy37")]
+
+[node name="Plane_Material_007_0" parent="Sketchfab_model/zombieji - ������������������_fbx/Object_2/RootNode/Plane" parent_id_path=PackedInt32Array(967374970) index="0" unique_id=1189777850]
+visible = false
