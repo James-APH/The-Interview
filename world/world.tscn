@@ -166,6 +166,7 @@
 [ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="164_38sn5"]
 [ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="165_aqb1p"]
 [ext_resource type="PackedScene" uid="uid://l5srhr1iklxu" path="res://world/geometry_scene/lights/hanging_light2.tscn" id="166_2pokq"]
+[ext_resource type="PackedScene" uid="uid://8b2a58jqp3rc" path="res://assets/enemies/zombie.tscn" id="167_38sn5"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -5177,3 +5178,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.799479, 2.4489727, 26.0498
 
 [node name="hanging_light11" parent="." unique_id=2090133829 instance=ExtResource("166_2pokq")]
 transform = Transform3D(-0.72927475, -0.40281582, 0.5530805, 0.63234174, -0.7055416, 0.31993073, 0.261348, 0.58305305, 0.7692505, -6.3120947, 2.7642808, -5.777951)
+
+[node name="Zombie" parent="." unique_id=1844546912 instance=ExtResource("167_38sn5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.504686, 0.00021341305, 5.3016396)
