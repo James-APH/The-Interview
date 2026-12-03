@@ -50,13 +50,13 @@ func _physics_process(delta: float) -> void:
 func _get_item() -> Node:
 	if not ray.is_colliding():
 		return null
-	var target = ray.get_collider()
-	if not is_instance_valid(target):
-		return null
-	if target.has_method("interaction"):
-		return target
-	if target.get_parent().has_method("interaction"):
-		return target.get_parent()
+	var node = ray.get_collider()
+	var depth := 0
+	while is_instance_valid(node) and depth < 5:
+		if node.has_method("interaction"):
+			return node
+		node = node.get_parent()
+		depth += 1
 	return null
 
 
@@ -85,7 +85,8 @@ func _handle_interact(delta: float) -> void:
 		hold_target = target
 
 	hold_progress += delta
-	label.text += "  %.1f" % max(target.hold_time - hold_progress, 0.0)
+	if target.hold_time > 0:
+		label.text += "  %.1f" % max(target.hold_time - hold_progress, 0.0)
 
 	if hold_progress >= target.hold_time:
 		target.interaction(self)
