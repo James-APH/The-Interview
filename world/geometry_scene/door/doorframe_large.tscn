@@ -18,11 +18,13 @@ points = PackedVector3Array(-2.8770154, -0.0126690315, -0.25763032, -2.8770154, 
 [node name="Doorframe_large" unique_id=1458601019 instance=ExtResource("1_0d46r")]
 script = ExtResource("2_5251w")
 
-[node name="Doorframe_large" parent="." index="0" unique_id=969945959]
+[node name="Doorframe_large" parent="." index="0" unique_id=247473216]
 surface_material_override/0 = ExtResource("2_q1n8a")
 surface_material_override/1 = ExtResource("2_umcdi")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Doorframe_large" index="0" unique_id=742280452]
+collision_layer = 9
+collision_mask = 9
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Doorframe_large/StaticBody3D" index="0" unique_id=1411266513]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.6240097, 0.7962251, 1.9759521, 0.013732612)
@@ -42,8 +44,25 @@ shape = SubResource("ConvexPolygonShape3D_1dbih")
 
 [node name="door_large" parent="." index="1" unique_id=1772705868 instance=ExtResource("3_d5cnx")]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1404214, 0.014058828, 0.08004749)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.14, 0.014058828, 0.08004749)
+
+[node name="door_large" parent="door_large" index="0" unique_id=1113305801]
+layers = 9
+
+[node name="StaticBody3D" parent="door_large/door_large" index="0" unique_id=1758484388]
+collision_layer = 9
+collision_mask = 9
 
 [node name="door_large2" parent="." index="2" unique_id=1007402574 instance=ExtResource("3_d5cnx")]
 unique_name_in_owner = true
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.84196, 0.014058828, 0.08004749)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.842, 0.014058828, 0.08004749)
+
+[node name="door_large" parent="door_large2" index="0" unique_id=1113305801]
+layers = 9
+
+[node name="StaticBody3D" parent="door_large2/door_large" index="0" unique_id=1758484388]
+collision_layer = 9
+collision_mask = 9
+
+[editable path="door_large"]
+[editable path="door_large2"]

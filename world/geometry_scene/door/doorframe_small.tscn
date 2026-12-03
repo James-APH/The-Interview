@@ -13,9 +13,27 @@ script = ExtResource("2_eaatd")
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.039286852, 1.836476, 0.033290252)
 
-[node name="doorframe_small" parent="." index="1" unique_id=913185048]
+[node name="Door_small" parent="Door_small" index="0" unique_id=728463204]
+layers = 9
+
+[node name="StaticBody3D" parent="Door_small/Door_small" index="0" unique_id=1169530575]
+collision_layer = 9
+collision_mask = 9
+
+[node name="doorframe_small" parent="." index="1" unique_id=430179222]
+layers = 9
 surface_material_override/0 = ExtResource("2_3dbko")
 
 [node name="Door_small_R" parent="." index="2" unique_id=1286851223 instance=ExtResource("4_ikgdi")]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0381365, 1.836476, 0.033290252)
+
+[node name="Door_small_R" parent="Door_small_R" index="0" unique_id=1050065596]
+layers = 9
+
+[node name="StaticBody3D" parent="Door_small_R/Door_small_R" index="0" unique_id=2035514910]
+collision_layer = 9
+collision_mask = 9
+
+[editable path="Door_small"]
+[editable path="Door_small_R"]
