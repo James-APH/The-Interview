@@ -23,8 +23,8 @@ enum MovementState {
 @export var body: CharacterBody3D
 
 @export_category("Movement Speeds")
-@export_range(0.0, 20.0, 0.1)  var max_walk_speed             : float = 6.5
-@export_range(0.0, 20.0, 0.1)  var max_sneak_speed            : float = 3.0
+@export_range(0.0, 20.0, 0.1)  var max_walk_speed             : float = 5.0
+@export_range(0.0, 20.0, 0.1)  var max_sneak_speed            : float = 2.25
 @export_range(0.0, 20.0, 0.1)  var jump_velocity              : float = 4.25
 
 @export_category("Acceleration")
@@ -35,10 +35,10 @@ enum MovementState {
 # This is not the MAXIMUM AIR SPEED, this is the maximum speed you can gain in a
 # single direction while air strafing (holding A or D and moving mouse left/
 # right respectively)
-@export_range(0.0, 10.0, 0.1)  var air_acceleration_speed_cap : float = 1.2
+@export_range(0.0, 10.0, 0.1)  var air_acceleration_speed_cap : float = 0.6
 
 # The time it takes to reach the maximum air speed.
-@export_range(0.0, 100.0, 1.0) var air_acceleration           : float = 80.0
+@export_range(0.0, 100.0, 1.0) var air_acceleration           : float = 100.0
 
 @export_category("Friction")
 # Ground friction applied after grace period ends, determines how quickly
