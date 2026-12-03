@@ -59,3 +59,16 @@ func animate_door(left_angle: float, right_angle: float, instant: bool) -> void:
 		right_angle,
 		animation_speed
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	
+	
+	#door open script
+var hold_time: float = 0.0  # how long to how E for the door to open.
+
+func get_prompt(player) -> String:
+	return "Press E to close" if open else "Press E to open"
+
+func can_interact(player) -> bool:
+	return true   
+
+func interaction(player) -> void:
+	open = not open
