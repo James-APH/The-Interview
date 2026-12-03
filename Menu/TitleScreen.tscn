@@ -23,6 +23,8 @@
 [ext_resource type="Texture2D" uid="uid://cgeitmtjpv44y" path="res://world/textures/concrete/ORM.png" id="17_mkxgq"]
 [ext_resource type="PackedScene" uid="uid://cd52burag4wgl" path="res://world/Weather/dust.tscn" id="19_lyjyv"]
 [ext_resource type="PackedScene" uid="uid://bbjeecyfduv0x" path="res://player/components/rifle/gun_title.tscn" id="21_lyjyv"]
+[ext_resource type="Texture2D" uid="uid://d3x25f56oaond" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_BaseColor_alpha.png" id="24_mkxgq"]
+[ext_resource type="Texture2D" uid="uid://cco438178hewg" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_Normal.jpg" id="25_0ohf7"]
 
 [sub_resource type="FontVariation" id="FontVariation_yrd8h"]
 base_font = ExtResource("6_us52x")
@@ -482,6 +484,14 @@ show_editor_bounds = false
 
 [node name="gun2" parent="." unique_id=1664410348 instance=ExtResource("21_lyjyv")]
 transform = Transform3D(0.76733553, -0.6086905, 0.20172362, -0.03744628, 0.27150935, 0.961707, -0.6401516, -0.7455055, 0.18554555, 0.05556487, 0.05308907, -7.5811577)
+
+[node name="Decal" type="Decal" parent="." unique_id=1976492877]
+transform = Transform3D(0.23911476, 0, 0.97099125, 0, 1, 0, -0.97099125, 0, 0.23911476, -0.06014877, -0.08489078, -7.344662)
+size = Vector3(0.3, 0.3, 0.4)
+texture_albedo = ExtResource("24_mkxgq")
+texture_normal = ExtResource("25_0ohf7")
+modulate = Color(0.8696104, 0.43031234, 0.43841633, 1)
+albedo_mix = 0.47
 
 [connection signal="pressed" from="Root/VBoxContainer/StartButton" to="." method="play_game"]
 [connection signal="pressed" from="Root/VBoxContainer/OptionsButton" to="." method="open_options"]
