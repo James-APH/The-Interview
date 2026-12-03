@@ -1,0 +1,1276 @@
+[gd_scene format=3 uid="uid://b82ps5bxtsva7"]
+
+[ext_resource type="Script" uid="uid://dvpujdkecrs28" path="res://Menu/credits.gd" id="1_tkahm"]
+[ext_resource type="Theme" uid="uid://bomtss2pbuax0" path="res://Menu/General_Theme.tres" id="1_yh2v0"]
+[ext_resource type="Texture2D" uid="uid://bk1wpjm6wb7b7" path="res://Menu/Ornate03.png" id="3_6ni7f"]
+[ext_resource type="Theme" uid="uid://c03g6pp5gyb3" path="res://Menu/Header.tres" id="3_8sla6"]
+[ext_resource type="Theme" uid="uid://b021in6eqf4ap" path="res://Menu/SmallText_and_Top.tres" id="3_51u7x"]
+[ext_resource type="Texture2D" uid="uid://dwh46lnvikie5" path="res://Menu/Ornate04.png" id="4_yh2v0"]
+[ext_resource type="Theme" uid="uid://dp4vvh8wm52gb" path="res://Menu/WhiteText.tres" id="5_3r012"]
+[ext_resource type="Texture2D" uid="uid://bgmo3r8vfpjbl" path="res://Menu/clouds2.jpg" id="7_uup6p"]
+[ext_resource type="Texture2D" uid="uid://dx1d8bo8u4nv4" path="res://Menu/clouds1.jpg" id="8_7fvs5"]
+[ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="9_58k6s"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yh2v0"]
+bg_color = Color(0.35906905, 0.35906908, 0.35906896, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j6qo8"]
+bg_color = Color(0.08029235, 0.07293212, 0.06831654, 1)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.8117647)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7olc6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vfnos"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.17, 0.17, 0.17, 0.4)
+corner_radius_top_left = 78
+corner_radius_top_right = 78
+corner_radius_bottom_right = 78
+corner_radius_bottom_left = 78
+expand_margin_left = 2.0
+expand_margin_top = 33.0
+expand_margin_right = 2.0
+expand_margin_bottom = 35.0
+shadow_color = Color(0.17, 0.17, 0.17, 0.43137255)
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f5hb8"]
+bg_color = Color(0.18431373, 0.03529412, 0.019607844, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.21568628, 0.08235294, 0.043137256, 0.32941177)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0.16470589, 0.047058824, 0.05882353, 1)
+shadow_size = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btvm4"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7hqyh"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.07058824, 0.003921569, 0.02745098, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.18431373, 0.03529412, 0.019607844, 0.6666667)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dy7o5"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.11764706, 0.015686275, 0.007843138, 0.78039217)
+corner_radius_top_left = 78
+corner_radius_top_right = 78
+corner_radius_bottom_right = 78
+corner_radius_bottom_left = 78
+expand_margin_top = 6.0
+expand_margin_bottom = 32.0
+shadow_color = Color(0.11764706, 0.015686275, 0.007843138, 0.78039217)
+shadow_size = 3
+
+[sub_resource type="Theme" id="Theme_yh2v0"]
+default_font_size = 36
+Button/colors/font_color = Color(0.9210397, 0.8687282, 0.7766237, 1)
+Button/colors/font_outline_color = Color(0.54552245, 0.47653097, 0.33865416, 1)
+Button/constants/outline_size = 5
+Button/font_sizes/font_size = 36
+Button/styles/normal = SubResource("StyleBoxFlat_f5hb8")
+HBoxContainer/constants/separation = 25
+HSeparator/styles/separator = SubResource("StyleBoxFlat_btvm4")
+Label/colors/font_color = Color(0.7490196, 0.56078434, 0.27450982, 1)
+Label/colors/font_outline_color = Color(0.76044244, 0.6868985, 0.5360965, 1)
+Label/constants/outline_size = 5
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_7hqyh")
+VBoxContainer/constants/separation = 9
+VSeparator/styles/separator = SubResource("StyleBoxFlat_dy7o5")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g6tbr"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.17, 0.17, 0.17, 0.4)
+corner_radius_top_left = 78
+corner_radius_top_right = 78
+corner_radius_bottom_right = 78
+corner_radius_bottom_left = 78
+expand_margin_left = 2.0
+expand_margin_top = 33.0
+expand_margin_right = 2.0
+expand_margin_bottom = 30.0
+shadow_color = Color(0.17, 0.17, 0.17, 0.43137255)
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ni7f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oawr1"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.17, 0.17, 0.17, 0.4)
+corner_radius_top_left = 78
+corner_radius_top_right = 78
+corner_radius_bottom_right = 78
+corner_radius_bottom_left = 78
+expand_margin_left = 14.0
+expand_margin_top = 2.0
+expand_margin_right = 14.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0.17, 0.17, 0.17, 0.43137255)
+shadow_size = 3
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_6ni7f"]
+blend_mode = 2
+
+[node name="Credits" type="CanvasLayer" unique_id=901805405]
+script = ExtResource("1_tkahm")
+
+[node name="Root" type="Control" parent="." unique_id=971046382]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Root" unique_id=892655424]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yh2v0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel" unique_id=162489305]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel5" type="Panel" parent="Root/Panel/VBoxContainer" unique_id=629887572]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_styles/panel = SubResource("StyleBoxFlat_j6qo8")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Panel/VBoxContainer/Panel5" unique_id=602354115]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/Panel5/MarginContainer" unique_id=257231247]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/Panel5/MarginContainer/HBoxContainer" unique_id=1168272359]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("3_6ni7f")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Panel/VBoxContainer/Panel5/MarginContainer/HBoxContainer" unique_id=950093760]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("3_6ni7f")
+expand_mode = 1
+flip_v = true
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Panel/VBoxContainer" unique_id=234889456]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_yh2v0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer" unique_id=43514598]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 8
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1740971565]
+layout_mode = 2
+theme = ExtResource("3_8sla6")
+
+[node name="CreditsTitle" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=2134880760]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(22.13, 0)
+theme = ExtResource("3_8sla6")
+text = "Credits"
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1456035982]
+layout_mode = 2
+theme_override_constants/separation = 10
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=681637985]
+layout_mode = 2
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 200
+theme_override_constants/margin_bottom = 29
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer" unique_id=1394493355]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="VSeparator" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=680186554]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_vfnos")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1106048871]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_constants/separation = 48
+
+[node name="KeyboardControllerContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=74560407]
+layout_mode = 2
+theme = SubResource("Theme_yh2v0")
+theme_override_constants/separation = 60
+
+[node name="KeyboardContainer3" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer" unique_id=728593048]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3" unique_id=1373847937]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/VBoxContainer" unique_id=1302908390]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="UI Design" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/VBoxContainer" unique_id=438592706]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "UI Design"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/VBoxContainer" unique_id=1264380061]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3" unique_id=1280496772]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/KeyboardContainer" unique_id=294511127]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead UI Designer"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/KeyboardContainer" unique_id=13873090]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer4" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer" unique_id=671384023]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4" unique_id=1881964934]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/VBoxContainer" unique_id=1540910857]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="KeyboardLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/VBoxContainer" unique_id=417034561]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Character Art"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/VBoxContainer" unique_id=717211565]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4" unique_id=1619167944]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/KeyboardContainer" unique_id=1537543658]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead Character Artist"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/KeyboardContainer" unique_id=806196585]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Sam Nezic"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer5" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer" unique_id=853588393]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5" unique_id=1001991214]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/VBoxContainer" unique_id=2121582447]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="KeyboardLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/VBoxContainer" unique_id=318506368]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Programming"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/VBoxContainer" unique_id=1983972363]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5" unique_id=1716640563]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/KeyboardContainer" unique_id=530297303]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead Programmer"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/KeyboardContainer" unique_id=1866157416]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer6" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer" unique_id=2039568387]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6" unique_id=576294133]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/VBoxContainer" unique_id=748583146]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="UI Design" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/VBoxContainer" unique_id=1325529017]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "UI Design"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/VBoxContainer" unique_id=1171442296]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6" unique_id=1438818897]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/KeyboardContainer" unique_id=1351062502]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead UI Designer"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/KeyboardContainer" unique_id=1042858971]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardControllerContainer2" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1208594561]
+layout_mode = 2
+theme = SubResource("Theme_yh2v0")
+theme_override_constants/separation = 60
+
+[node name="KeyboardContainer2" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=1090122675]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2" unique_id=339240200]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/VBoxContainer" unique_id=944900461]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="KeyboardLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/VBoxContainer" unique_id=13754333]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Environment Art"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/VBoxContainer" unique_id=782111879]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2" unique_id=52606437]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=849852471]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Tileset Artist "
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=767003170]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Sam Nezic"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=1462337287]
+layout_mode = 2
+theme_override_constants/separation = 9
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MLLabel3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=2144036303]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Backdrop Artist "
+horizontal_alignment = 1
+
+[node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=1151937867]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer3" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=419156095]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3" unique_id=1951381038]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/VBoxContainer" unique_id=1667851316]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="UI Design" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/VBoxContainer" unique_id=43388790]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Sound  Design"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/VBoxContainer" unique_id=176549470]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3" unique_id=219034234]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=1402372660]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead Sound Designer"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=493874557]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Sam Nezic"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=914003550]
+layout_mode = 2
+theme_override_constants/separation = 9
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MLLabel3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=739304293]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Secondary Designer "
+horizontal_alignment = 1
+
+[node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=1686811525]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer5" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=562277182]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5" unique_id=704731314]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/VBoxContainer" unique_id=1058285771]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="KeyboardLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/VBoxContainer" unique_id=617948883]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Level Design"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/VBoxContainer" unique_id=2057275695]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5" unique_id=1110484143]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=345592784]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Lead Level Designer"
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=1408666314]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Sam Nezic"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=1136171080]
+layout_mode = 2
+theme_override_constants/separation = 9
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MLLabel3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=463309260]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Secondary  Designer "
+horizontal_alignment = 1
+
+[node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=1003922014]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="KeyboardContainer4" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=1900911167]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4" unique_id=2000025271]
+layout_mode = 2
+theme_override_constants/separation = -16
+
+[node name="DashIcon3" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/VBoxContainer" unique_id=1768079478]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(168.735, 30)
+custom_maximum_size = Vector2(168.725, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+
+[node name="KeyboardLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/VBoxContainer" unique_id=1261245053]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("5_3r012")
+text = "Environment Art"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/VBoxContainer" unique_id=1459257381]
+self_modulate = Color(0.28, 0.28, 0.28, 0.4745098)
+texture_filter = 2
+custom_minimum_size = Vector2(196.64, 30)
+custom_maximum_size = Vector2(192.23, -1)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_yh2v0")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4" unique_id=2126720414]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = -3
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1791804648]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Tileset Artist "
+horizontal_alignment = 1
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1190927010]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Sam Nezic"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=2000062969]
+layout_mode = 2
+theme_override_constants/separation = 9
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MLLabel3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1909579745]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_font_sizes/font_size = 20
+text = "Backdrop Artist "
+horizontal_alignment = 1
+
+[node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1412243576]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("3_51u7x")
+theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
+theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nicholas Easter"
+horizontal_alignment = 1
+
+[node name="VSeparator2" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=265365524]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_vfnos")
+
+[node name="PanelContainer2" type="PanelContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=350477801]
+layout_mode = 2
+theme = ExtResource("3_8sla6")
+
+[node name="CreditsTitle" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2" unique_id=1313086491]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(22.13, 0)
+theme = ExtResource("3_8sla6")
+text = "Third Party Assets"
+vertical_alignment = 1
+
+[node name="HSeparator4" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=74389587]
+layout_mode = 2
+theme_override_constants/separation = 10
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MarginContainer2" type="MarginContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=849552376]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 200
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2" unique_id=1020348457]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer" unique_id=2031206933]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="VSeparator2" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" unique_id=1085691381]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_g6tbr")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" unique_id=1344909465]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer" unique_id=826662276]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 48
+
+[node name="MLContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer" unique_id=41489966]
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 127
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer" unique_id=2109199145]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 20
+
+[node name="MLLabel" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=654208108]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Large Rocks and Rubble"
+
+[node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=1810641884]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Font"
+
+[node name="MLLabel3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=221130140]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Zombie A"
+
+[node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=1072896906]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Zombie B"
+
+[node name="MLLabel5" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=311629738]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Jerry Can"
+
+[node name="MLLabel6" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=972921942]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Motor Oil Can"
+
+[node name="MLLabel7" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=1324089346]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Spark Plug"
+
+[node name="KeyboardContainer2" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer" unique_id=175431707]
+layout_mode = 2
+size_flags_horizontal = 6
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 20
+
+[node name="MLKey" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=753910976]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Quixel Megascans"
+
+[node name="MLKey2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=409956434]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Crimson Horror"
+
+[node name="MLKey3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=234562850]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Gowo.Stoyanov"
+
+[node name="MLKey4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=1372308327]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Purple.Point"
+
+[node name="MLKey5" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=2085137379]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "MaxZhi"
+
+[node name="MLKey6" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=837560653]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Coozy"
+
+[node name="MLKey7" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=345278618]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "mr.barbados"
+
+[node name="KeyboardContainer3" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer" unique_id=2007770317]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("1_yh2v0")
+theme_override_constants/separation = 20
+
+[node name="MLKey2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=2054102140]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://quixel.com/megascans"
+
+[node name="MLKey3" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=1131522418]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://www.dafont.com/crimson-horror.font"
+
+[node name="MLKey4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=1240720040]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://sketchfab.com/3d-models"
+
+[node name="MLKey5" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=876511216]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://sketchfab.com/3d-models"
+
+[node name="MLKey6" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=35989513]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://sketchfab.com/3d-models"
+
+[node name="MLKey7" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=1250853889]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://sketchfab.com/3d-models"
+
+[node name="MLKey8" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=2003862064]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://sketchfab.com/3d-models"
+
+[node name="VSeparator3" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" unique_id=365355450]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_g6tbr")
+
+[node name="HSeparator5" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1357576705]
+layout_mode = 2
+theme_override_constants/separation = 31
+theme_override_styles/separator = SubResource("StyleBoxFlat_6ni7f")
+
+[node name="HSeparator2" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/HSeparator5" unique_id=1719273974]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -7.5
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+theme_override_styles/separator = SubResource("StyleBoxFlat_oawr1")
+
+[node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1661720727]
+layout_mode = 2
+theme_override_constants/separation = 10
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MainMenuButton" type="Button" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=954221203]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_vertical = 8
+theme = ExtResource("1_yh2v0")
+text = "Return"
+
+[node name="Panel4" type="Panel" parent="Root/Panel/VBoxContainer" unique_id=713711361]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+theme = ExtResource("1_yh2v0")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Panel/VBoxContainer/Panel4" unique_id=1726745133]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Panel/VBoxContainer/Panel4/MarginContainer" unique_id=766274936]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Panel/VBoxContainer/Panel4/MarginContainer/HBoxContainer" unique_id=1320525217]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("3_6ni7f")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Panel/VBoxContainer/Panel4/MarginContainer/HBoxContainer" unique_id=952506871]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("3_6ni7f")
+expand_mode = 1
+flip_v = true
+
+[node name="Control" type="Control" parent="Root" unique_id=944964693]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect3" type="TextureRect" parent="Root/Control" unique_id=1041990586]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.02745098)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = -51.910828
+offset_top = -189.0
+offset_right = 1801.0071
+offset_bottom = 1821.9758
+rotation = 0.02478388
+scale = Vector2(1.2216275, 0.652832)
+mouse_filter = 2
+texture = ExtResource("7_uup6p")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="Root/Control" unique_id=115064254]
+modulate = Color(0.16862746, 0.16862746, 0.16862746, 0.13333334)
+texture_filter = 2
+material = SubResource("CanvasItemMaterial_6ni7f")
+layout_mode = 0
+offset_left = -274.91077
+offset_top = -126.0
+offset_right = 2086.0
+offset_bottom = 1304.0
+mouse_filter = 2
+texture = ExtResource("8_7fvs5")
+expand_mode = 1
+stretch_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="TextureRect" type="TextureRect" parent="Root/Control" unique_id=1825308717]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.03529412)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 466.0
+offset_top = -1228.0
+offset_right = 2899.3745
+offset_bottom = 1297.5073
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("8_7fvs5")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Vignette" type="TextureRect" parent="Root" unique_id=857491473]
+modulate = Color(1, 1, 1, 0.2901961)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("9_58k6s")
+
+[connection signal="pressed" from="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MainMenuButton" to="." method="go_to_main_menu"]

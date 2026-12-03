@@ -1,9 +1,8 @@
 extends RayCast3D
 
 
-@export var ray_velocity : float = 50.0
+@export var ray_velocity : float = 40.0
 
-@onready var mesh: MeshInstance3D = $MeshInstance3D
 @onready var orange_particles: GPUParticles3D = $ORANGE
 @onready var red_particles: GPUParticles3D = $RED
 @onready var yellow_particles: GPUParticles3D = $YELLOW
@@ -19,7 +18,7 @@ func _physics_process(delta: float) -> void:
 	target_position = Vector3.FORWARD * ray_velocity * delta
 	force_raycast_update()
 	if is_colliding():
-		mesh.visible = false
+		%Bullet.visible = false
 		set_physics_process(false)
 		red_particles.emitting = true
 		orange_particles.emitting = true

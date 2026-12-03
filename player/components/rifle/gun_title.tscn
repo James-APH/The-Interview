@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bbjeecyfduv0x"]
+
+[ext_resource type="PackedScene" uid="uid://d0jjx4eduwwah" path="res://player/components/rifle/gun.fbx" id="1_c0qqe"]
+[ext_resource type="Material" uid="uid://2mftbm65irbf" path="res://world/materials/warehouse02_mat.tres" id="3_cfatc"]
+[ext_resource type="Material" uid="uid://dll3m77d67gxj" path="res://world/materials/warehouse02_darker_mat.tres" id="4_jnl4h"]
+[ext_resource type="Material" uid="uid://srwy1wrqf4i" path="res://world/materials/dock/dock_darker_mat.tres" id="5_ua3qq"]
+
+[node name="gun" unique_id=1664410348 instance=ExtResource("1_c0qqe")]
+
+[node name="gun" parent="." index="0" unique_id=1922423382]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035722673, -0.012964599, 0.0125628635)
+surface_material_override/0 = ExtResource("3_cfatc")
+surface_material_override/1 = ExtResource("4_jnl4h")
+surface_material_override/2 = ExtResource("5_ua3qq")
+
+[node name="Timer" type="Timer" parent="." index="1" unique_id=783423126]
+one_shot = true
+
+[node name="muzzle" type="Marker3D" parent="." index="2" unique_id=342222222]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5227998, 0.16592717, 0.012665443)

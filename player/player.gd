@@ -27,8 +27,6 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
 		camera_controller.move(event)
-	if event.is_action_pressed("ui_cancel"):
-		camera_controller.show_mouse()
 	if event.is_action_pressed("toggle_flashlight"):
 		%Flashlight.toggle()
 
@@ -100,9 +98,9 @@ func _update_held_item():
 		else:
 			model.visible = false
 	if current == "":
-		%Rifle.visible = true
+		%gun.visible = true
 	else:
-		%Rifle.visible = false
+		%gun.visible = false
 
 
 func hide_label():

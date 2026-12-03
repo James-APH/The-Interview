@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dv2f5ow2bguub"]
+
+[ext_resource type="Script" uid="uid://wqan5feyjh1r" path="res://Menu/ui.gd" id="1_m6e0p"]
+[ext_resource type="PackedScene" uid="uid://w53guv0h4gww" path="res://Menu/pause_menu.tscn" id="3_27fn8"]
+
+[node name="UI" type="Node2D" unique_id=497283428]
+script = ExtResource("1_m6e0p")
+metadata/_edit_group_ = true
+
+[node name="PauseMenu" parent="." unique_id=901805405 instance=ExtResource("3_27fn8")]

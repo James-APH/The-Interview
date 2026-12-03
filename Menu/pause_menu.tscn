@@ -1,0 +1,306 @@
+[gd_scene format=3 uid="uid://w53guv0h4gww"]
+
+[ext_resource type="Script" uid="uid://ttgj7j0hd0ug" path="res://Menu/pause_menu.gd" id="1_jfm1e"]
+[ext_resource type="Theme" uid="uid://bomtss2pbuax0" path="res://Menu/General_Theme.tres" id="2_03fe5"]
+[ext_resource type="PackedScene" uid="uid://bk3kfx7qpssl1" path="res://Menu/controls.tscn" id="2_mexjk"]
+[ext_resource type="Texture2D" uid="uid://dx1d8bo8u4nv4" path="res://Menu/clouds1.jpg" id="2_pqlge"]
+[ext_resource type="Theme" uid="uid://c03g6pp5gyb3" path="res://Menu/Header.tres" id="3_03fe5"]
+[ext_resource type="PackedScene" uid="uid://c5wygs0lpakuv" path="res://Menu/options.tscn" id="3_fu28r"]
+[ext_resource type="Texture2D" uid="uid://bk1wpjm6wb7b7" path="res://Menu/Ornate03.png" id="3_xv4gp"]
+[ext_resource type="Shader" uid="uid://b7t7t887jmeun" path="res://Menu/pause_menu.gdshader" id="4_mexjk"]
+[ext_resource type="Texture2D" uid="uid://bgmo3r8vfpjbl" path="res://Menu/clouds2.jpg" id="5_nben2"]
+[ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="7_xv4gp"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xtm8h"]
+shader = ExtResource("4_mexjk")
+shader_parameter/blur_amount = 2.50000011875
+shader_parameter/darken_amount = 0.800000038
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xv4gp"]
+bg_color = Color(0.35906905, 0.35906908, 0.35906896, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jfm1e"]
+bg_color = Color(0.08029235, 0.07293212, 0.06831654, 1)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.8117647)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_xv4gp"]
+blend_mode = 2
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=901805405]
+script = ExtResource("1_jfm1e")
+controls_scene = ExtResource("2_mexjk")
+options_scene = ExtResource("3_fu28r")
+
+[node name="Root" type="Control" parent="." unique_id=1056058350]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="Root" unique_id=2043918363]
+material = SubResource("ShaderMaterial_xtm8h")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="Root/Background" unique_id=469969506]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 602.574
+offset_top = 319.0
+offset_right = -602.574
+offset_bottom = -319.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xv4gp")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Background/Panel" unique_id=761786529]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel" type="Panel" parent="Root/Background/Panel/VBoxContainer" unique_id=172321331]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jfm1e")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/Panel" unique_id=1213941614]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/Panel/MarginContainer" unique_id=311133987]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=399712177]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("3_xv4gp")
+expand_mode = 1
+flip_h = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1447613265]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("3_xv4gp")
+expand_mode = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Background/Panel/VBoxContainer" unique_id=234889456]
+layout_mode = 2
+theme = ExtResource("2_03fe5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer" unique_id=43514598]
+layout_mode = 2
+theme = ExtResource("2_03fe5")
+theme_override_constants/separation = 14
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=385677447]
+layout_mode = 2
+theme = ExtResource("3_03fe5")
+
+[node name="Menu" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=1448445999]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(22.13, 0)
+theme = ExtResource("3_03fe5")
+text = "Menu"
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1256884304]
+layout_mode = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_right = 60
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer" unique_id=1142153298]
+layout_mode = 2
+theme = ExtResource("2_03fe5")
+theme_override_constants/separation = 14
+
+[node name="ResumeButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=965400308]
+custom_minimum_size = Vector2(500, 40)
+layout_mode = 2
+theme = ExtResource("2_03fe5")
+text = "Resume"
+
+[node name="ControlsButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1762581668]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Controls"
+
+[node name="OptionsButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=828830454]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Options"
+
+[node name="MainMenuButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=954221203]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Main Menu"
+
+[node name="ExitGameButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1924415738]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Exit Game"
+
+[node name="Panel2" type="Panel" parent="Root/Background/Panel/VBoxContainer" unique_id=523887179]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme = ExtResource("2_03fe5")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/Panel2" unique_id=110648379]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/Panel2/MarginContainer" unique_id=916693791]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel2/MarginContainer/HBoxContainer" unique_id=1959106735]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("3_xv4gp")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel2/MarginContainer/HBoxContainer" unique_id=2016762224]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("3_xv4gp")
+expand_mode = 1
+flip_v = true
+
+[node name="Control" type="Control" parent="Root/Background/Panel" unique_id=1412036150]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect5" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=2017256090]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.02745098)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = -191.0
+offset_top = -46.000004
+offset_right = 654.83386
+offset_bottom = 799.83386
+rotation = 0.02478388
+scale = Vector2(1.2216275, 0.652832)
+mouse_filter = 2
+texture = ExtResource("5_nben2")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=965955606]
+modulate = Color(0.16862746, 0.16862746, 0.16862746, 0.3647059)
+texture_filter = 2
+material = SubResource("CanvasItemMaterial_xv4gp")
+layout_mode = 0
+offset_left = -45.0
+offset_top = -49.0
+offset_right = 769.426
+offset_bottom = 506.0
+mouse_filter = 2
+texture = ExtResource("2_pqlge")
+expand_mode = 1
+stretch_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="TextureRect4" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=1098609331]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.03529412)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 123.00006
+offset_top = -495.0
+offset_right = 1305.1694
+offset_bottom = 687.16943
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("2_pqlge")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Vignette" type="TextureRect" parent="." unique_id=1710621977]
+modulate = Color(1, 1, 1, 0.2901961)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("7_xv4gp")
+
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer/ResumeButton" to="." method="resume_game"]
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer/ControlsButton" to="." method="open_controls"]
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="open_options"]
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer/MainMenuButton" to="." method="go_to_main_menu"]
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/VBoxContainer/ExitGameButton" to="." method="exit_game"]

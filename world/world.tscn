@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://iu6tf03047qt"]
 
+[ext_resource type="Script" uid="uid://bsvvrda5nldbt" path="res://world/world.gd" id="1_aqb1p"]
 [ext_resource type="Material" uid="uid://dnmbarsbdq5no" path="res://world/materials/concrete_mat.tres" id="1_wpdqf"]
 [ext_resource type="PackedScene" uid="uid://cmmtd2bgo0ch3" path="res://world/geometry_scene/basic_wall/basic_wall_4x4.tscn" id="2_lj4vs"]
 [ext_resource type="PackedScene" uid="uid://fm0l86ubjcul" path="res://player/Player.tscn" id="2_wpdqg"]
@@ -166,6 +167,7 @@
 [ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="164_38sn5"]
 [ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="165_aqb1p"]
 [ext_resource type="PackedScene" uid="uid://l5srhr1iklxu" path="res://world/geometry_scene/lights/hanging_light2.tscn" id="166_2pokq"]
+[ext_resource type="PackedScene" uid="uid://dv2f5ow2bguub" path="res://Menu/ui.tscn" id="167_38sn5"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -450,6 +452,7 @@ shader_parameter/wind_velocity = Vector3(0.08, 0.005, 0.02)
 shader_parameter/clear_background_fog = 0.0
 
 [node name="Environment" type="Node3D" unique_id=1205727231]
+script = ExtResource("1_aqb1p")
 
 [node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="." unique_id=775138855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.503376, -16, 29)
@@ -5177,3 +5180,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.799479, 2.4489727, 26.0498
 
 [node name="hanging_light11" parent="." unique_id=2090133829 instance=ExtResource("166_2pokq")]
 transform = Transform3D(-0.72927475, -0.40281582, 0.5530805, 0.63234174, -0.7055416, 0.31993073, 0.261348, 0.58305305, 0.7692505, -6.3120947, 2.7642808, -5.777951)
+
+[node name="UI" parent="." unique_id=497283428 instance=ExtResource("167_38sn5")]
+player_path = NodePath("../Player")

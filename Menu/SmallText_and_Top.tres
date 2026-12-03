@@ -1,0 +1,23 @@
+[gd_resource type="Theme" format=3 uid="uid://b021in6eqf4ap"]
+
+[ext_resource type="FontFile" uid="uid://c7lfvij5j08iu" path="res://Menu/Crimson Horror Three.ttf" id="1_q86kk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f5hb8"]
+bg_color = Color(0.16078432, 0.02745098, 0.02745098, 1)
+border_width_top = 35
+border_width_bottom = 35
+border_color = Color(0.066043705, 0.00684825, 0.0068497006, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ptjp"]
+bg_color = Color(0.78431374, 0.74509805, 0.61960787, 1)
+
+[resource]
+default_font_size = 36
+Label/colors/font_color = Color(0.8089983, 0.8089983, 0.8089982, 1)
+Label/colors/font_outline_color = Color(0.4506483, 0.4506483, 0.45064825, 1)
+Label/constants/outline_size = 2
+Label/constants/shadow_offset_y = 1
+Label/font_sizes/font_size = 24
+Label/fonts/font = ExtResource("1_q86kk")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_f5hb8")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_2ptjp")

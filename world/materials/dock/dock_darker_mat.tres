@@ -1,0 +1,15 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://srwy1wrqf4i"]
+
+[ext_resource type="Texture2D" uid="uid://ogtsi314mn0i" path="res://world/textures/dock01/lambert1_COL.1001.jpg" id="1_k6ljk"]
+[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://world/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="2_ho4mc"]
+[ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://world/textures/dock01/lambert1_NRM.1001.jpg" id="3_xbrt8"]
+[ext_resource type="Texture2D" uid="uid://ca8mopbmng7x5" path="res://world/textures/dock01/lambert1_ORM.1001.jpg" id="4_sfa3f"]
+
+[resource]
+albedo_color = Color(0.62233794, 0.622338, 0.62233794, 1)
+albedo_texture = ExtResource("1_k6ljk")
+orm_texture = ExtResource("4_sfa3f")
+emission_energy_multiplier = 5.63
+emission_texture = ExtResource("2_ho4mc")
+normal_enabled = true
+normal_texture = ExtResource("3_xbrt8")

@@ -1,0 +1,490 @@
+[gd_scene format=3 uid="uid://dmoskjh4h02bl"]
+
+[ext_resource type="Script" uid="uid://cuh1io131dxaf" path="res://Menu/title_screen.gd" id="1_jqtpd"]
+[ext_resource type="Theme" uid="uid://bomtss2pbuax0" path="res://Menu/General_Theme.tres" id="2_6iguo"]
+[ext_resource type="PackedScene" uid="uid://iu6tf03047qt" path="res://world/world.tscn" id="2_svvk2"]
+[ext_resource type="PackedScene" uid="uid://b82ps5bxtsva7" path="res://Menu/credits.tscn" id="3_7rrbj"]
+[ext_resource type="PackedScene" uid="uid://bk3kfx7qpssl1" path="res://Menu/controls.tscn" id="4_ggdw6"]
+[ext_resource type="PackedScene" uid="uid://c5wygs0lpakuv" path="res://Menu/options.tscn" id="5_ggdw6"]
+[ext_resource type="FontFile" uid="uid://fc6ntw7ea2p2" path="res://Menu/Cinzel-VariableFont_wght.ttf" id="6_5trnc"]
+[ext_resource type="Texture2D" uid="uid://dx1d8bo8u4nv4" path="res://Menu/clouds1.jpg" id="6_ianhm"]
+[ext_resource type="FontFile" uid="uid://c177701rena2c" path="res://Menu/I Still Know.ttf" id="6_us52x"]
+[ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="8_g3l3g"]
+[ext_resource type="Texture2D" uid="uid://c2yrwbos8cih8" path="res://Menu/Checkmark.png" id="10_1golr"]
+[ext_resource type="Texture2D" uid="uid://cb1vsw81r4hte" path="res://Menu/Checkmark_box.png" id="11_er8j7"]
+[ext_resource type="Texture2D" uid="uid://bn3smfyous2ff" path="res://Menu/Slider.png" id="12_mkxgq"]
+[ext_resource type="FontFile" uid="uid://c7lfvij5j08iu" path="res://Menu/Crimson Horror Three.ttf" id="13_0ohf7"]
+[ext_resource type="Texture2D" uid="uid://2er2lwkalcy0" path="res://world/textures/concrete/col.png" id="14_us52x"]
+[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://world/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="15_1golr"]
+[ext_resource type="PackedScene" uid="uid://bgp3i78hx53y2" path="res://world/geometry_scene/lights/hanging_light.tscn" id="15_fisgp"]
+[ext_resource type="Shader" uid="uid://r1axw05vbac" path="res://world/smoke.gdshader" id="16_2fi5q"]
+[ext_resource type="Texture2D" uid="uid://dduk4ofnvb0qn" path="res://world/textures/concrete/normal.png" id="16_er8j7"]
+[ext_resource type="PackedScene" uid="uid://xwulk3edsd2j" path="res://player/components/Flashlight/flashlight_title.tscn" id="17_2fi5q"]
+[ext_resource type="Texture2D" uid="uid://cgeitmtjpv44y" path="res://world/textures/concrete/ORM.png" id="17_mkxgq"]
+[ext_resource type="PackedScene" uid="uid://cd52burag4wgl" path="res://world/Weather/dust.tscn" id="19_lyjyv"]
+[ext_resource type="PackedScene" uid="uid://bbjeecyfduv0x" path="res://player/components/rifle/gun_title.tscn" id="21_lyjyv"]
+
+[sub_resource type="FontVariation" id="FontVariation_yrd8h"]
+base_font = ExtResource("6_us52x")
+variation_transform = Transform2D(1, 0, 0, 0.95, 0, 0)
+spacing_glyph = 8
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lyjyv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_id1tf"]
+bg_color = Color(0.14911401, 0.14911404, 0.14911401, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_us52x"]
+bg_color = Color(0.6225, 0.76429164, 0.83, 0.2784314)
+
+[sub_resource type="FontVariation" id="FontVariation_2613y"]
+base_font = ExtResource("6_5trnc")
+variation_opentype = {
+2003265652: 548
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwcfo"]
+bg_color = Color(0.17, 0.17, 0.17, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.1, 0.1, 0.1, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0.093160845, 0.093160845, 0.09316083, 0.5568628)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7olc6"]
+bg_color = Color(0.9843137, 0.8627451, 0.6039216, 0.32941177)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gs81p"]
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b6qiq"]
+bg_color = Color(0.28778395, 0.2877841, 0.28778407, 1)
+border_width_top = 4
+border_width_bottom = 4
+border_color = Color(0.28778395, 0.2877841, 0.28778407, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dlnsy"]
+bg_color = Color(0.08029235, 0.07293212, 0.06831654, 1)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.8117647)
+border_blend = true
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j2q5q"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.07, 0.07, 0.07, 1)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.18, 0.18, 0.18, 0.6666667)
+border_blend = true
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wxei5"]
+bg_color = Color(0.07058824, 0.003921569, 0.02745098, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.18998122, 0.10620008, 0.043319844, 1)
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2613y"]
+bg_color = Color(0.78431374, 0.74509805, 0.61960787, 1)
+
+[sub_resource type="Theme" id="Theme_0g2sm"]
+default_font_size = 36
+Button/colors/font_color = Color(0.86196613, 0.8620684, 0.8439445, 1)
+Button/colors/font_outline_color = Color(0.26, 0.25168, 0.2444, 1)
+Button/constants/outline_size = 3
+Button/font_sizes/font_size = 27
+Button/fonts/font = SubResource("FontVariation_2613y")
+Button/styles/normal = SubResource("StyleBoxFlat_nwcfo")
+CheckBox/icons/checked = ExtResource("10_1golr")
+CheckBox/icons/unchecked = ExtResource("11_er8j7")
+HSeparator/styles/separator = SubResource("StyleBoxFlat_7olc6")
+HSlider/icons/grabber = ExtResource("12_mkxgq")
+HSlider/icons/grabber_highlight = ExtResource("12_mkxgq")
+HSlider/styles/grabber_area = SubResource("StyleBoxFlat_gs81p")
+HSlider/styles/slider = SubResource("StyleBoxFlat_b6qiq")
+Label/colors/font_color = Color(0.8748442, 0.8672511, 0.84623003, 1)
+Label/colors/font_outline_color = Color(0.29, 0.29, 0.29, 0.5921569)
+Label/constants/outline_size = 3
+Label/font_sizes/font_size = 27
+Label/fonts/font = ExtResource("13_0ohf7")
+Panel/styles/panel = SubResource("StyleBoxFlat_dlnsy")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_j2q5q")
+ProgressBar/styles/background = SubResource("StyleBoxFlat_wxei5")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_2613y")
+VBoxContainer/constants/separation = 9
+
+[sub_resource type="ORMMaterial3D" id="ORMMaterial3D_0ohf7"]
+albedo_color = Color(0.51955754, 0.51955765, 0.5195574, 1)
+albedo_texture = ExtResource("14_us52x")
+orm_texture = ExtResource("17_mkxgq")
+emission_energy_multiplier = 5.63
+emission_texture = ExtResource("15_1golr")
+normal_enabled = true
+normal_scale = 0.37
+normal_texture = ExtResource("16_er8j7")
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_fisgp"]
+size = Vector3(1, 1, 1.2943115)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_eaxcw"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7kgwg"]
+sky_top_color = Color(0.09968447, 0.12837967, 0.16660148, 1)
+sky_horizon_color = Color(0, 0, 0, 1)
+sky_curve = 0.487351
+sky_energy_multiplier = 0.25
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Sky" id="Sky_wpdqf"]
+sky_material = SubResource("ProceduralSkyMaterial_7kgwg")
+
+[sub_resource type="Environment" id="Environment_ipypo"]
+background_mode = 2
+sky = SubResource("Sky_wpdqf")
+ambient_light_source = 2
+ambient_light_color = Color(0.07058824, 0.09411765, 0.1254902, 1)
+ambient_light_energy = 1.5
+tonemap_mode = 4
+tonemap_agx_contrast = 1.1
+ssr_max_steps = 128
+ssr_fade_out = 1.5691686
+ssr_depth_tolerance = 0.81
+glow_enabled = true
+glow_bloom = 0.1
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.009464369, 0.012091398, 0.015100639, 1)
+fog_light_energy = 2.19
+fog_density = 1.0
+fog_depth_curve = 0.09807308
+fog_depth_begin = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.015
+volumetric_fog_albedo = Color(0.52410525, 0.58199096, 0.639503, 1)
+volumetric_fog_anisotropy = 0.3
+volumetric_fog_length = 25.0
+volumetric_fog_detail_spread = 0.9999995
+adjustment_enabled = true
+adjustment_saturation = 0.66
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_us52x"]
+noise_type = 2
+frequency = 0.0362
+
+[sub_resource type="NoiseTexture3D" id="NoiseTexture3D_qrplc"]
+noise = SubResource("FastNoiseLite_us52x")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1golr"]
+shader = ExtResource("16_2fi5q")
+shader_parameter/noise_tex = SubResource("NoiseTexture3D_qrplc")
+shader_parameter/opacity = 0.999999977648
+shader_parameter/density = 0.31999999284736
+shader_parameter/albedo = Color(0.15686275, 0.17254902, 0.20392157, 1)
+shader_parameter/emission = Color(0.16825676, 0.1829426, 0.22333556, 1)
+shader_parameter/noise_scale = 0.3
+shader_parameter/noise_contrast = 1.29500005825262
+shader_parameter/curl_strength = 1.0
+shader_parameter/wisp_threshold = 0.6530000310175
+shader_parameter/wisp_sharpness = 0.10600000433648
+shader_parameter/height_falloff = 0.0
+shader_parameter/smoke_velocity = Vector3(0.03, -0.12, 0.02)
+
+[node name="TitleScreen" type="CanvasLayer" unique_id=901805405]
+script = ExtResource("1_jqtpd")
+game_scene = ExtResource("2_svvk2")
+credits_scene = ExtResource("3_7rrbj")
+controls_scene = ExtResource("4_ggdw6")
+options_scene = ExtResource("5_ggdw6")
+
+[node name="Root" type="Control" parent="." unique_id=2068023425]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label3" type="Label" parent="Root" unique_id=1759178753]
+clip_children = 2
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -662.0
+offset_top = 130.0
+offset_right = 662.0
+offset_bottom = 324.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.8865611, 0.89032334, 0.87548685, 0.67058825)
+theme_override_colors/font_outline_color = Color(0.368705, 0.37, 0.3441, 0.5176471)
+theme_override_constants/outline_size = 11
+theme_override_fonts/font = SubResource("FontVariation_yrd8h")
+theme_override_font_sizes/font_size = 146
+text = "THE INTERVIEW"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Root/Label3" unique_id=1532575169]
+modulate = Color(0.7435086, 0.83460474, 0.762606, 0.667)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 376.00003
+offset_top = -1390.0
+offset_right = 2102.6382
+offset_bottom = 1135.5073
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root" unique_id=1142153298]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 158.91
+offset_top = -94.0
+offset_right = 461.91
+offset_bottom = 311.00024
+grow_vertical = 2
+theme = ExtResource("2_6iguo")
+theme_override_constants/separation = 40
+
+[node name="StartButton" type="Button" parent="Root/VBoxContainer" unique_id=965400308]
+clip_children = 2
+custom_minimum_size = Vector2(225, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lyjyv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_id1tf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_us52x")
+text = "Start
+"
+
+[node name="TextureRect" type="TextureRect" parent="Root/VBoxContainer/StartButton" unique_id=866283376]
+modulate = Color(0.7387, 0.83, 0.7584816, 0.58431375)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 78.49722
+offset_top = -648.5932
+offset_right = 1468.4845
+offset_bottom = 1078.0449
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="OptionsButton" type="Button" parent="Root/VBoxContainer" unique_id=828830454]
+clip_children = 2
+custom_minimum_size = Vector2(225, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lyjyv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_id1tf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_us52x")
+text = "Options"
+
+[node name="TextureRect" type="TextureRect" parent="Root/VBoxContainer/OptionsButton" unique_id=460818392]
+modulate = Color(0.7387, 0.83, 0.7584816, 0.58431375)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 78.49722
+offset_top = -648.5932
+offset_right = 1468.4845
+offset_bottom = 1078.0449
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="ControlsButton" type="Button" parent="Root/VBoxContainer" unique_id=213301759]
+clip_children = 2
+custom_minimum_size = Vector2(225, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lyjyv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_id1tf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_us52x")
+text = "Controls"
+
+[node name="TextureRect" type="TextureRect" parent="Root/VBoxContainer/ControlsButton" unique_id=1225642138]
+modulate = Color(0.7387, 0.83, 0.7584816, 0.58431375)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 78.49722
+offset_top = -648.5932
+offset_right = 1468.4845
+offset_bottom = 1078.0449
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="CreditsButton" type="Button" parent="Root/VBoxContainer" unique_id=1762581668]
+clip_children = 2
+custom_minimum_size = Vector2(225, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lyjyv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_id1tf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_us52x")
+text = "Credits"
+
+[node name="TextureRect" type="TextureRect" parent="Root/VBoxContainer/CreditsButton" unique_id=908500754]
+modulate = Color(0.7387, 0.83, 0.7584816, 0.58431375)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 78.49722
+offset_top = -648.5932
+offset_right = 1468.4845
+offset_bottom = 1078.0449
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="ExitButton" type="Button" parent="Root/VBoxContainer" unique_id=954221203]
+clip_children = 2
+custom_minimum_size = Vector2(225, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lyjyv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_id1tf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_us52x")
+text = "Exit"
+
+[node name="TextureRect" type="TextureRect" parent="Root/VBoxContainer/ExitButton" unique_id=1420371026]
+modulate = Color(0.7387, 0.83, 0.7584816, 0.58431375)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 78.49722
+offset_top = -648.5932
+offset_right = 1468.4845
+offset_bottom = 1078.0449
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_ianhm")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Vignette2" type="TextureRect" parent="Root" unique_id=828396735]
+modulate = Color(1, 1, 1, 0.9764706)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+theme = SubResource("Theme_0g2sm")
+texture = ExtResource("8_g3l3g")
+
+[node name="storage_concrete" type="MeshInstance3D" parent="." unique_id=607707813]
+transform = Transform3D(58, 0, 0, 0, 32, 0, 0, 0, 14, 4.536127, -16, -8.867979)
+material_override = SubResource("ORMMaterial3D_0ohf7")
+mesh = SubResource("BoxMesh_fisgp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="storage_concrete" unique_id=496342492]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="storage_concrete/StaticBody3D" unique_id=551280002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0.15660754)
+shape = SubResource("ConvexPolygonShape3D_eaxcw")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="storage_concrete" unique_id=1791316725]
+environment = SubResource("Environment_ipypo")
+
+[node name="hanging_light17" parent="storage_concrete/WorldEnvironment" unique_id=491294678 instance=ExtResource("15_fisgp")]
+transform = Transform3D(-0.8483924, 0, 8.742279e-08, 0, 1, 0, -7.4168824e-08, 0, -1.0000001, 0.28859448, 3.4416723, -7.1123676)
+energy = 0.65
+angle = 24.06
+length = 8.475
+volumetric = 0.6
+wind_sensitivity = 0.001
+
+[node name="indoor_fog3" type="FogVolume" parent="." unique_id=1884896514]
+transform = Transform3D(-0.84839237, 0, 8.742278e-08, 0, 0.99999994, 0, -7.416882e-08, 0, -1, 0.28859448, 1.3015971, -7.1123676)
+size = Vector3(19.019138, 4.0770264, 28.888735)
+material = SubResource("ShaderMaterial_1golr")
+
+[node name="Flashlight2" parent="." unique_id=1520734193 instance=ExtResource("17_2fi5q")]
+transform = Transform3D(-0.56669223, 0.009634592, 0.82387334, -0.03513607, 0.99873924, -0.035847493, -0.82318, -0.049262166, -0.5656394, -0.41291124, 0.058213126, -7.4400945)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=303370347]
+transform = Transform3D(0.62413114, -0.3021449, 0.72053367, 0, 0.9222009, 0.38671103, -0.7813196, -0.2413584, 0.57557434, 0.24095273, 0.34832639, -7.0446615)
+
+[node name="Dust" parent="." unique_id=1361774927 instance=ExtResource("19_lyjyv")]
+transform = Transform3D(0.76733553, -0.6086905, 0.20172362, -0.03744628, 0.27150935, 0.961707, -0.6401516, -0.7455055, 0.18554555, 0.05556487, 0.046987463, -7.5811577)
+box_extents = Vector3(3.175, 2.5, 1.655)
+amount = 2000
+show_editor_bounds = false
+
+[node name="gun2" parent="." unique_id=1664410348 instance=ExtResource("21_lyjyv")]
+transform = Transform3D(0.76733553, -0.6086905, 0.20172362, -0.03744628, 0.27150935, 0.961707, -0.6401516, -0.7455055, 0.18554555, 0.05556487, 0.05308907, -7.5811577)
+
+[connection signal="pressed" from="Root/VBoxContainer/StartButton" to="." method="play_game"]
+[connection signal="pressed" from="Root/VBoxContainer/OptionsButton" to="." method="open_options"]
+[connection signal="pressed" from="Root/VBoxContainer/ControlsButton" to="." method="open_controls"]
+[connection signal="pressed" from="Root/VBoxContainer/CreditsButton" to="." method="open_credits"]
+[connection signal="pressed" from="Root/VBoxContainer/ExitButton" to="." method="exit_game"]

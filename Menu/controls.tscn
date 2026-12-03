@@ -1,0 +1,508 @@
+[gd_scene format=3 uid="uid://bk3kfx7qpssl1"]
+
+[ext_resource type="Script" uid="uid://ds0t0ngy818u6" path="res://Menu/controls.gd" id="1_uxo6x"]
+[ext_resource type="Theme" uid="uid://b021in6eqf4ap" path="res://Menu/SmallText_and_Top.tres" id="2_03eog"]
+[ext_resource type="Shader" uid="uid://b7t7t887jmeun" path="res://Menu/pause_menu.gdshader" id="2_7144x"]
+[ext_resource type="Theme" uid="uid://c03g6pp5gyb3" path="res://Menu/Header.tres" id="2_btvm4"]
+[ext_resource type="Theme" uid="uid://dp4vvh8wm52gb" path="res://Menu/WhiteText.tres" id="2_f5hb8"]
+[ext_resource type="Theme" uid="uid://bomtss2pbuax0" path="res://Menu/General_Theme.tres" id="2_vp3wo"]
+[ext_resource type="Texture2D" uid="uid://bk1wpjm6wb7b7" path="res://Menu/Ornate03.png" id="4_ogrt1"]
+[ext_resource type="Texture2D" uid="uid://dx1d8bo8u4nv4" path="res://Menu/clouds1.jpg" id="6_dy7o5"]
+[ext_resource type="Texture2D" uid="uid://bgmo3r8vfpjbl" path="res://Menu/clouds2.jpg" id="6_w6cwa"]
+[ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="8_w6cwa"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xtm8h"]
+shader = ExtResource("2_7144x")
+shader_parameter/blur_amount = 2.50000011875
+shader_parameter/darken_amount = 0.800000038
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogrt1"]
+bg_color = Color(0.35906905, 0.35906908, 0.35906896, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ike3r"]
+bg_color = Color(0.08029235, 0.07293212, 0.06831654, 1)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.8117647)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxo6x"]
+bg_color = Color(0.18431373, 0.03529412, 0.019607844, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.21568628, 0.08235294, 0.043137256, 0.32941177)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0.16470589, 0.047058824, 0.05882353, 1)
+shadow_size = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7144x"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xtm8h"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.07058824, 0.003921569, 0.02745098, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.18431373, 0.03529412, 0.019607844, 0.6666667)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2oh8b"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.11764706, 0.015686275, 0.007843138, 0.78039217)
+corner_radius_top_left = 78
+corner_radius_top_right = 78
+corner_radius_bottom_right = 78
+corner_radius_bottom_left = 78
+expand_margin_top = 6.0
+expand_margin_bottom = 32.0
+shadow_color = Color(0.11764706, 0.015686275, 0.007843138, 0.78039217)
+shadow_size = 3
+
+[sub_resource type="Theme" id="Theme_03eog"]
+default_font_size = 36
+Button/colors/font_color = Color(0.9210397, 0.8687282, 0.7766237, 1)
+Button/colors/font_outline_color = Color(0.54552245, 0.47653097, 0.33865416, 1)
+Button/constants/outline_size = 5
+Button/font_sizes/font_size = 36
+Button/styles/normal = SubResource("StyleBoxFlat_uxo6x")
+HBoxContainer/constants/separation = 25
+HSeparator/styles/separator = SubResource("StyleBoxFlat_7144x")
+Label/colors/font_color = Color(0.7490196, 0.56078434, 0.27450982, 1)
+Label/colors/font_outline_color = Color(0.76044244, 0.6868985, 0.5360965, 1)
+Label/constants/outline_size = 5
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_xtm8h")
+VBoxContainer/constants/separation = 9
+VSeparator/styles/separator = SubResource("StyleBoxFlat_2oh8b")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7olc6"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_7hqyh"]
+blend_mode = 2
+
+[node name="Controls" type="CanvasLayer" unique_id=901805405]
+script = ExtResource("1_uxo6x")
+
+[node name="Root" type="Control" parent="." unique_id=1655502722]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="Root" unique_id=2043918363]
+material = SubResource("ShaderMaterial_xtm8h")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0, 0, 0, 0.23137255)
+
+[node name="Panel" type="Panel" parent="Root/Background" unique_id=1789566266]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 272.91077
+offset_top = 149.0
+offset_right = -272.91077
+offset_bottom = -149.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ogrt1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Background/Panel" unique_id=162489305]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Panel5" type="Panel" parent="Root/Background/Panel/VBoxContainer" unique_id=1174245381]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+theme = ExtResource("2_vp3wo")
+theme_override_styles/panel = SubResource("StyleBoxFlat_ike3r")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/Panel5" unique_id=1813419353]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/Panel5/MarginContainer" unique_id=2108489205]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel5/MarginContainer/HBoxContainer" unique_id=921510929]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_ogrt1")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel5/MarginContainer/HBoxContainer" unique_id=839687237]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("4_ogrt1")
+expand_mode = 1
+flip_v = true
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Background/Panel/VBoxContainer" unique_id=234889456]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_vp3wo")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer" unique_id=43514598]
+layout_mode = 2
+theme = ExtResource("2_vp3wo")
+theme_override_constants/separation = 8
+
+[node name="PanelContainer" type="PanelContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1931920413]
+layout_mode = 2
+theme = ExtResource("2_btvm4")
+
+[node name="ControlsTitle" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=713773177]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(22.13, 0)
+theme = ExtResource("2_btvm4")
+text = "Controls"
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=508526668]
+layout_mode = 2
+theme_override_constants/margin_left = 45
+theme_override_constants/margin_right = 45
+
+[node name="KeyboardControllerContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer" unique_id=1946265628]
+layout_mode = 2
+theme = SubResource("Theme_03eog")
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer" unique_id=522759954]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_vp3wo")
+
+[node name="KeyboardLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer" unique_id=586081449]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(42, 0)
+theme = ExtResource("2_f5hb8")
+text = "Keyboard"
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer" unique_id=1627486580]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="KeyboardContainer" type="VBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer" unique_id=1171461605]
+layout_mode = 2
+theme = ExtResource("2_vp3wo")
+
+[node name="MLContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=749706283]
+layout_mode = 2
+theme = ExtResource("2_vp3wo")
+theme_override_constants/separation = 252
+
+[node name="MLLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/MLContainer" unique_id=599770816]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Movement"
+
+[node name="MLKey" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/MLContainer" unique_id=1320666199]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "W/A/S/D"
+
+[node name="JumpContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=1358107204]
+layout_mode = 2
+
+[node name="JumpLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/JumpContainer" unique_id=2057137329]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Jump"
+
+[node name="JumpKey" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/JumpContainer" unique_id=421809520]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "Space | Mouse Wheel Down"
+
+[node name="JumpContainer2" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=421763564]
+layout_mode = 2
+
+[node name="JumpLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/JumpContainer2" unique_id=437625042]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Crouch"
+
+[node name="JumpKey" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/JumpContainer2" unique_id=2059536200]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "ctrl"
+
+[node name="DashContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=1727164782]
+layout_mode = 2
+
+[node name="DashLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/DashContainer" unique_id=1220298315]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Sprint"
+
+[node name="DashKey" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/DashContainer" unique_id=1035728829]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "Left Shift"
+
+[node name="ResetContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=120960379]
+layout_mode = 2
+
+[node name="ResetLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer" unique_id=625208220]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Interact"
+
+[node name="ResetControl" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer" unique_id=1143914827]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "E"
+
+[node name="ResetContainer3" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=1495562648]
+layout_mode = 2
+
+[node name="ResetLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer3" unique_id=346960651]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Shoot"
+
+[node name="ResetControl" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer3" unique_id=1960374014]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "Left Mouse Button"
+
+[node name="ResetContainer2" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=338983415]
+layout_mode = 2
+
+[node name="ResetLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer2" unique_id=1737295707]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Flashlight"
+
+[node name="ResetControl" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/ResetContainer2" unique_id=1110383921]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "F"
+
+[node name="PauseContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer" unique_id=1314142967]
+layout_mode = 2
+
+[node name="PauseLabel" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/PauseContainer" unique_id=471212639]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("2_03eog")
+text = "Pause Menu"
+
+[node name="PauseKey" type="Label" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/KeyboardControllerContainer/KeyboardContainer/MarginContainer/KeyboardContainer/PauseContainer" unique_id=796542108]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("2_03eog")
+text = "Esc"
+
+[node name="HSeparator" type="HSeparator" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1661720727]
+layout_mode = 2
+theme_override_constants/separation = 15
+theme_override_styles/separator = SubResource("StyleBoxFlat_7olc6")
+
+[node name="MainMenuButton" type="Button" parent="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer" unique_id=954221203]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+size_flags_vertical = 10
+theme = ExtResource("2_vp3wo")
+text = "Return"
+
+[node name="Panel4" type="Panel" parent="Root/Background/Panel/VBoxContainer" unique_id=1779257440]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_vertical = 8
+theme = ExtResource("2_vp3wo")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Background/Panel/VBoxContainer/Panel4" unique_id=1945318646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_right = 35
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Root/Background/Panel/VBoxContainer/Panel4/MarginContainer" unique_id=422723614]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="DashIcon2" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel4/MarginContainer/HBoxContainer" unique_id=2031485299]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(0.25, 0)
+texture = ExtResource("4_ogrt1")
+expand_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="DashIcon" type="TextureRect" parent="Root/Background/Panel/VBoxContainer/Panel4/MarginContainer/HBoxContainer" unique_id=1242184460]
+self_modulate = Color(0, 0, 0, 0.4745098)
+texture_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(-0.25, 0)
+texture = ExtResource("4_ogrt1")
+expand_mode = 1
+flip_v = true
+
+[node name="Control" type="Control" parent="Root/Background/Panel" unique_id=1578444825]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect3" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=2006293489]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.02745098)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = -51.910828
+offset_top = -189.0
+offset_right = 1213.7988
+offset_bottom = 1696.8292
+rotation = 0.02478388
+scale = Vector2(1.2216275, 0.652832)
+mouse_filter = 2
+texture = ExtResource("6_w6cwa")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=146673756]
+modulate = Color(0.16862746, 0.16862746, 0.16862746, 0.13333334)
+texture_filter = 2
+material = SubResource("CanvasItemMaterial_7hqyh")
+layout_mode = 0
+offset_left = -274.91077
+offset_top = -126.0
+offset_right = 1563.5648
+offset_bottom = 857.0
+mouse_filter = 2
+texture = ExtResource("6_dy7o5")
+expand_mode = 1
+stretch_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="TextureRect" type="TextureRect" parent="Root/Background/Panel/Control" unique_id=1612881257]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.03529412)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 256.08926
+offset_top = -882.00006
+offset_right = 1982.7274
+offset_bottom = 1643.5073
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("6_dy7o5")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Vignette" type="TextureRect" parent="." unique_id=1570261922]
+modulate = Color(1, 1, 1, 0.2901961)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("8_w6cwa")
+
+[connection signal="pressed" from="Root/Background/Panel/VBoxContainer/PanelContainer/VBoxContainer/MainMenuButton" to="." method="_on_back_button_pressed"]
