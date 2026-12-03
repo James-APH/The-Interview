@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://ctq1rmht17vjx"]
+
+[ext_resource type="Script" uid="uid://cqdqd3e77fcke" path="res://enemies/zombie_3d.gd" id="1_faudj"]
+[ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="2_63d84"]
+[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/hitbox_component.gd" id="3_4ap6n"]
+[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="4_6ohbm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_irjb3"]
+albedo_color = Color(0.84150964, 0, 0.17889658, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mf1r7"]
+material = SubResource("StandardMaterial3D_irjb3")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mf1r7"]
+size = Vector3(1, 2, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_irjb3"]
+
+[node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
+script = ExtResource("1_faudj")
+follow_speed = null
+wander_speed = null
+min_time_between_attacks = null
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=83943951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_mf1r7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1120448240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_mf1r7")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=162536756]
+script = ExtResource("2_63d84")
+metadata/_custom_type_script = "uid://dvy25j8e7i04l"
+
+[node name="HitboxComponent" type="Area3D" parent="." unique_id=1241175318]
+script = ExtResource("3_4ap6n")
+damage = 25.0
+metadata/_custom_type_script = "uid://do62hg08jamia"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HitboxComponent" unique_id=578205382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.35888553)
+shape = SubResource("BoxShape3D_mf1r7")
+debug_color = Color(0.9287872, 0, 0.11442549, 0.41960785)
+
+[node name="HurtboxComponent" type="Area3D" parent="." unique_id=778707183 node_paths=PackedStringArray("health_component")]
+script = ExtResource("4_6ohbm")
+health_component = NodePath("../HealthComponent")
+metadata/_custom_type_script = "uid://voopokh27cw"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtboxComponent" unique_id=1662989910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_irjb3")
+debug_color = Color(0, 0.6472521, 0.22433102, 0.41960785)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1036909033]
+avoidance_enabled = true
+
+[node name="post_detect_wander" type="Timer" parent="." unique_id=1638819934]
+wait_time = 5.0
+one_shot = true
+
+[node name="sound_travel_time" type="Timer" parent="." unique_id=1540190212]
+one_shot = true
+
+[connection signal="timeout" from="post_detect_wander" to="." method="_on_post_detect_wander_timeout"]

@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://iu6tf03047qt"]
 
+[ext_resource type="Script" uid="uid://c8yar60j7hjfb" path="res://world/world.gd" id="1_38sn5"]
 [ext_resource type="Material" uid="uid://dnmbarsbdq5no" path="res://world/materials/concrete_mat.tres" id="1_wpdqf"]
 [ext_resource type="PackedScene" uid="uid://cmmtd2bgo0ch3" path="res://world/geometry_scene/basic_wall/basic_wall_4x4.tscn" id="2_lj4vs"]
 [ext_resource type="PackedScene" uid="uid://fm0l86ubjcul" path="res://player/Player.tscn" id="2_wpdqg"]
@@ -450,6 +451,7 @@ shader_parameter/wind_velocity = Vector3(0.08, 0.005, 0.02)
 shader_parameter/clear_background_fog = 0.0
 
 [node name="Environment" type="Node3D" unique_id=1205727231]
+script = ExtResource("1_38sn5")
 
 [node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="." unique_id=775138855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.503376, -16, 29)
