@@ -3379,7 +3379,6 @@ open = true
 
 [node name="Doorframe_large5" parent="World/Doorframes" unique_id=1271615985 instance=ExtResource("5_wpdqf")]
 transform = Transform3D(-0.9999596, 0, 1.5892613e-08, 0, 0.9999596, 0, -1.5892613e-08, 0, -0.9999596, -29.566053, 0, 7.999999)
-open = true
 
 [node name="Doorframe_large3" parent="World/Doorframes" unique_id=1371542321 instance=ExtResource("5_wpdqf")]
 transform = Transform3D(2.7818132e-08, 0, -1, 0, 1, 0, 1, 0, 2.7818132e-08, -24.652538, 0, -10)
