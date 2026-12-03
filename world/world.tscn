@@ -3367,6 +3367,9 @@ transform = Transform3D(-0.13291289, -0.1631194, 1.1814086, -0.028981002, 1.1888
 [node name="Tire" parent="World/Concrete" unique_id=154663956 instance=ExtResource("120_d6vfv")]
 transform = Transform3D(0.68417925, -0.67663735, -1.1506784, -1.4901161e-08, 1.2930154, -0.76033634, 1.3348778, 0.3468042, 0.58976954, -7.411126, -0.6558288, 32.401554)
 
+[node name="sparkplug" parent="World/Concrete" unique_id=1800446058 instance=ExtResource("164_38sn5")]
+transform = Transform3D(0.9680021, 0.25094223, 0, -0.25094223, 0.9680021, 0, 0, 0, 1, -4.4409328, 0.05629565, -1.5857489)
+
 [node name="Doorframes" type="Node3D" parent="World" unique_id=1290739248]
 
 [node name="Doorframe_small3" parent="World/Doorframes" unique_id=2014168716 instance=ExtResource("28_h7qof")]
@@ -5166,15 +5169,6 @@ transform = Transform3D(-0.28126755, 0.42520723, 1.1413096, 0.15952873, 1.174118
 [node name="Hook13" parent="." unique_id=2101028082 instance=ExtResource("126_pq1x0")]
 transform = Transform3D(-0.37307206, 0.51588994, -0.77115154, -0.29259926, 0.7233247, 0.6254497, 0.8804561, 0.4589762, -0.118903145, 10.454249, -0.19501, 31.821922)
 
-[node name="item1" parent="." unique_id=1800446058 instance=ExtResource("165_aqb1p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.953271, 0.010236547, 5.906953)
-
-[node name="OilCan" parent="." unique_id=964292141 instance=ExtResource("163_2pokq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.389575, -9.536743e-07, 3.4260216)
-
-[node name="sparkplug" parent="." unique_id=567230 instance=ExtResource("164_38sn5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.084308, -9.536743e-07, 5.754118)
-
 [node name="Item_Use_area" parent="." unique_id=1001200757 instance=ExtResource("162_vbmlf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.799479, 2.4489727, 26.049854)
 
@@ -5183,3 +5177,9 @@ transform = Transform3D(-0.72927475, -0.40281582, 0.5530805, 0.63234174, -0.7055
 
 [node name="Zombie" parent="." unique_id=1844546912 instance=ExtResource("167_38sn5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.504686, 0.00021341305, 5.3016396)
+
+[node name="item1" parent="." unique_id=305119531 instance=ExtResource("165_aqb1p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.61105, 0.010237024, 15.400845)
+
+[node name="OilCan" parent="." unique_id=987676510 instance=ExtResource("163_2pokq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.092764, 1.1920929e-07, 36.900578)
