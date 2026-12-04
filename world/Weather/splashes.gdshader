@@ -25,7 +25,7 @@ void vertex() {
 		vec4(normalize(cross(vec3(0.0, 1.0, 0.0), INV_VIEW_MATRIX[2].xyz)), 0.0),
 		vec4(0.0, 1.0, 0.0, 0.0),
 		vec4(normalize(cross(INV_VIEW_MATRIX[2].xyz, vec3(0.0, 1.0, 0.0))), 0.0),
-		MODEL_MATRIX[3] + vec4(0.0, 0.55, 0.0, 0.0)
+		MODEL_MATRIX[3] + vec4(0.0, 1.0, 0.0, 0.0)
 	);
 	MODELVIEW_MATRIX = MODELVIEW_MATRIX * mat4(
 		vec4(length(MODEL_MATRIX[0].xyz), 0.0, 0.0, 0.0),

@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ogtsi314mn0i" path="res://world/textures/dock01/lambert1_COL.1001.jpg" id="4_mqvjk"]
 [ext_resource type="Material" uid="uid://ddua85gdjqwou" path="res://world/materials/wetness_overlay.tres" id="6_6i25h"]
 [ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://world/textures/dock01/lambert1_NRM.1001.jpg" id="7_ntcbr"]
+[ext_resource type="Material" uid="uid://46o4yilpk752" path="res://world/materials/glass_mat.tres" id="8_mqvjk"]
 [ext_resource type="Texture2D" uid="uid://ca8mopbmng7x5" path="res://world/textures/dock01/lambert1_ORM.1001.jpg" id="8_omqkc"]
 
 [sub_resource type="Gradient" id="Gradient_nt5gy"]
@@ -49,11 +50,12 @@ fill_to = Vector2(1, 0.5)
 [node name="Flashlight" unique_id=1520734193 instance=ExtResource("1_u7206")]
 script = ExtResource("2_nt5gy")
 
-[node name="Flashlight" parent="." index="0" unique_id=540146604]
+[node name="Flashlight" parent="." index="0" unique_id=634054557]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -0.0056098625, 0, -2.842171e-16)
 cast_shadow = 2
 surface_material_override/0 = ExtResource("3_fgqas")
 surface_material_override/1 = SubResource("ORMMaterial3D_jwlqo")
+surface_material_override/2 = ExtResource("8_mqvjk")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Flashlight" index="0" unique_id=1467597880]
 
@@ -61,7 +63,7 @@ surface_material_override/1 = SubResource("ORMMaterial3D_jwlqo")
 shape = SubResource("ConvexPolygonShape3D_nt5gy")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Flashlight" index="1" unique_id=2006686485]
-transform = Transform3D(-0.20774497, 0, 1.232616, 0, 1.25, 0, -1.232616, 0, -0.20774497, -0.32319328, 0.01287939, 0)
+transform = Transform3D(-0.20774497, 0, 1.232616, 0, 1.25, 0, -1.232616, 0, -0.20774497, -0.32319328, 0.01287939, -0.0011719391)
 light_energy = 2.798
 light_indirect_energy = 0.0
 light_volumetric_fog_energy = 3.0

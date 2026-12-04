@@ -49,7 +49,7 @@ signal back_requested
 func _ready() -> void:
 	setup_volume_control(master_slider, master_percent, master_left, master_right, "Master")
 	setup_volume_control(sound_slider, sound_percent, sound_left, sound_right, "Sound")
-	setup_volume_control(music_slider, music_percent, music_left, music_right, "Music")
+	setup_volume_control(music_slider, music_percent, music_left, music_right, "Background")
 	setup_brightness_control(brightness_slider, brightness_percent, brightness_left, brightness_right)
 
 	setup_button_feedback(master_left)

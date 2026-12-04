@@ -4,6 +4,21 @@
 [ext_resource type="Script" uid="uid://c8207fyvwswtr" path="res://player/components/Flashlight/flashlight.gd" id="2_cctrn"]
 [ext_resource type="Material" uid="uid://dll3m77d67gxj" path="res://world/materials/warehouse02_darker_mat.tres" id="2_okayo"]
 [ext_resource type="Material" uid="uid://cdvui2io17eku" path="res://world/materials/dock/dock_emmisive_mat.tres.tres" id="3_cctrn"]
+[ext_resource type="Texture2D" uid="uid://dsrooqn71hle3" path="res://world/textures/glass/col.png" id="5_irpig"]
+[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://world/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="6_626fh"]
+[ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://world/textures/dock01/lambert1_NRM.1001.jpg" id="7_0iwqm"]
+[ext_resource type="Texture2D" uid="uid://r5nhipri3c57" path="res://world/textures/glass/ORM.png" id="8_op5lh"]
+[ext_resource type="AudioStream" uid="uid://cgi7dpcytvujd" path="res://Audio/Flashlight_off.mp3" id="9_626fh"]
+[ext_resource type="AudioStream" uid="uid://dakpp621ff5tx" path="res://Audio/Flashlight_on.mp3" id="10_0iwqm"]
+
+[sub_resource type="ORMMaterial3D" id="ORMMaterial3D_edmuq"]
+transparency = 1
+cull_mode = 2
+albedo_texture = ExtResource("5_irpig")
+orm_texture = ExtResource("8_op5lh")
+emission_energy_multiplier = 5.63
+emission_texture = ExtResource("6_626fh")
+normal_texture = ExtResource("7_0iwqm")
 
 [sub_resource type="Gradient" id="Gradient_5qrx2"]
 offsets = PackedFloat32Array(0, 0.18181819, 0.36363637, 0.45454547, 0.77272725, 1)
@@ -24,10 +39,11 @@ script = ExtResource("2_cctrn")
 min_time_between_flickers = 6.0
 max_time_between_flickers = 10.0
 
-[node name="Flashlight" parent="." index="0" unique_id=540146604]
+[node name="Flashlight" parent="." index="0" unique_id=634054557]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -0.0056098625, 0, -2.842171e-16)
 surface_material_override/0 = ExtResource("2_okayo")
 surface_material_override/1 = ExtResource("3_cctrn")
+surface_material_override/2 = SubResource("ORMMaterial3D_edmuq")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." index="1" unique_id=441302754]
 unique_name_in_owner = true
@@ -41,3 +57,17 @@ spot_range = 20.0
 spot_attenuation = 1.5
 spot_angle = 33.57
 spot_angle_attenuation = 1.6245052
+
+[node name="Flashlight_off" type="AudioStreamPlayer3D" parent="." index="2" unique_id=653351824]
+unique_name_in_owner = true
+stream = ExtResource("9_626fh")
+attenuation_model = 3
+volume_db = -9.784
+pitch_scale = 0.9
+bus = &"Sound"
+
+[node name="Flashlight_on" type="AudioStreamPlayer3D" parent="." index="3" unique_id=487930020]
+unique_name_in_owner = true
+stream = ExtResource("10_0iwqm")
+attenuation_model = 3
+bus = &"Sound"

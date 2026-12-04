@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://c8ubip83v2xaa" path="res://player/components/rifle/gun.gd" id="2_2d3fx"]
 [ext_resource type="Material" uid="uid://dll3m77d67gxj" path="res://world/materials/warehouse02_darker_mat.tres" id="3_2d3fx"]
 [ext_resource type="Material" uid="uid://srwy1wrqf4i" path="res://world/materials/dock/dock_darker_mat.tres" id="4_ruf1x"]
+[ext_resource type="AudioStream" uid="uid://dfclbt0duabf5" path="res://Audio/Gunshot.mp3" id="6_2d3fx"]
 
 [node name="gun" unique_id=1664410348 instance=ExtResource("1_68cje")]
 script = ExtResource("2_2d3fx")
@@ -24,3 +25,11 @@ one_shot = true
 [node name="muzzle" type="Marker3D" parent="." index="2" unique_id=342222222]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5227998, 0.16592717, 0.012665443)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." index="3" unique_id=1431590689]
+unique_name_in_owner = true
+stream = ExtResource("6_2d3fx")
+attenuation_model = 3
+volume_db = -3.785
+pitch_scale = 0.9
+bus = &"Sound"

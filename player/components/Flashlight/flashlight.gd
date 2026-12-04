@@ -31,8 +31,9 @@ func toggle() -> void:
 
 func set_active(active: bool) -> void:
 	is_on = active
-	visible = is_on
+	#visible = is_on
 	if %SpotLight3D:
+		%Flashlight_on.play()
 		%SpotLight3D.visible = is_on
 		%SpotLight3D.light_energy = _base_energy
 
@@ -47,6 +48,7 @@ func _trigger_flicker() -> void:
 			return
 		# Drop energy sharply
 		%SpotLight3D.light_energy = _base_energy * randf_range(0.05, 0.35)
+		%Flashlight_off.play()
 		await get_tree().create_timer(randf_range(0.03, 0.08)).timeout
 		
 		if not is_on:

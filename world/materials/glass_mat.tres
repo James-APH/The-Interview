@@ -1,9 +1,9 @@
 [gd_resource type="ORMMaterial3D" format=3 uid="uid://46o4yilpk752"]
 
-[ext_resource type="Texture2D" uid="uid://dsrooqn71hle3" path="res://environment/textures/glass/col.png" id="1_ssj43"]
-[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://environment/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="2_s801x"]
-[ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://environment/textures/dock01/lambert1_NRM.1001.jpg" id="3_0qdou"]
-[ext_resource type="Texture2D" uid="uid://r5nhipri3c57" path="res://environment/textures/glass/ORM.png" id="4_s801x"]
+[ext_resource type="Texture2D" uid="uid://dsrooqn71hle3" path="res://world/textures/glass/col.png" id="1_ssj43"]
+[ext_resource type="Texture2D" uid="uid://cd8id3mwv1vur" path="res://world/textures/dock01/trim_low_lambert1_Emissive.1001.jpg" id="2_s801x"]
+[ext_resource type="Texture2D" uid="uid://cdwakhuij7wwg" path="res://world/textures/dock01/lambert1_NRM.1001.jpg" id="3_0qdou"]
+[ext_resource type="Texture2D" uid="uid://r5nhipri3c57" path="res://world/textures/glass/ORM.png" id="4_s801x"]
 
 [resource]
 transparency = 1

@@ -26,11 +26,12 @@ func _ready() -> void:
 func _physics_process(_delta: float) -> void:
 	if timer.is_stopped():
 		if Input.is_action_just_pressed("shoot"):
-			timer.start(0.5)
+			timer.start(0.75)
 			shoot()
 
 func shoot() -> void:
 	apply_recoil()
+	%AudioStreamPlayer3D.play()
 	#get the crosshair raycast
 	var target_point: Vector3 = get_crosshair_target()
 	

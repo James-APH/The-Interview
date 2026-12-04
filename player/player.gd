@@ -10,13 +10,17 @@ extends CharacterBody3D
 @onready var ray: RayCast3D = %RayCast3D
 @onready var held_items: Node3D = $Camera3D/HeldItems
 @onready var label: Label = $Label
+@onready var footstep_player: AudioStreamPlayer3D = %FootstepPlayer
+@onready var wet_footstep_player: AudioStreamPlayer3D = %WetFootstepPlayer
+@export var step_distance := 2.2
+var _distance_traveled := 0.0
 
 var inventory: Array[String] = []
 var hold_progress: float = 0.0
 var hold_locked: bool = false
 var hold_target: Node = null
 var target = null
-
+var is_indoors = false
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -38,7 +42,7 @@ func _physics_process(delta: float) -> void:
 	movement_component.sneak_pressed = input["sneak_pressed"]
 	movement_component.tick(delta)
 	_handle_interact(delta)
-
+	_handle_footsteps(delta)
 
 
 func _get_item() -> Node:
@@ -102,7 +106,25 @@ func _update_held_item():
 	else:
 		%gun.visible = false
 
-
+func _handle_footsteps(delta: float) -> void:
+	# Only count distance when on the ground and moving
+	if is_on_floor():
+		var horizontal_speed := Vector2(velocity.x, velocity.z).length()
+		if horizontal_speed > 0.2:
+			_distance_traveled += horizontal_speed * delta
+			if _distance_traveled >= step_distance:
+				_distance_traveled = 0.0
+				if is_indoors:
+					footstep_player.play()
+				else: 
+					wet_footstep_player.play()
+		else:
+			# Reset slightly so the first step plays quickly when starting to walk again
+			_distance_traveled = step_distance * 0.75
+	else:
+		# Ready a landing step when hitting the floor
+		_distance_traveled = step_distance * 0.85
+		
 func hide_label():
 	label.hide()
 
