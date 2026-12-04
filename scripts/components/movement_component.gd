@@ -1,4 +1,8 @@
 class_name MovementComponent extends Node
+
+signal step
+signal stomp
+
 ##
 ## Author:
 ## 	Maksym Makarov & James Huston
@@ -106,12 +110,14 @@ func tick(delta: float) -> void:
 			update_ground_movement(delta)
 
 		MovementState.WALKING:
+			step.emit()
 			update_ground_movement(delta)
 
 		MovementState.SNEAKING:
 			update_ground_movement(delta)
 
 		MovementState.JUMPING:
+			stomp.emit()
 			update_jump_movement()
 
 		MovementState.FLYING:

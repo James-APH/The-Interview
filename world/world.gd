@@ -2,6 +2,7 @@ extends Node3D
 
 @onready var player = $Player
 
+
 var indoor_zones: Array[Vector4] = [
 	Vector4(15.0, 10.0, 33.0, 34.0),   # building_1
 	Vector4(18.0, 0.0, 31.0, 10.0),    # building_2
@@ -9,8 +10,10 @@ var indoor_zones: Array[Vector4] = [
 	Vector4(-42.0, 8.0, -25.0, 42.0),  # building_4
 ]
 
+
 @onready var rain_bus_idx := AudioServer.get_bus_index("Rain")
 @onready var low_pass: AudioEffectLowPassFilter = AudioServer.get_bus_effect(rain_bus_idx, 0)
+
 var _was_indoors := false
 var _audio_tween: Tween
 
@@ -18,6 +21,7 @@ func _ready() -> void:
 	#low_pass.cutoff_hz = 20500.0
 	$WorldEnvironment.environment.adjustment_enabled = true
 	$WorldEnvironment.environment.adjustment_brightness = GameSettings.brightness / 100.0
+
 
 func _process(_delta: float) -> void:
 	if not player:
@@ -30,11 +34,13 @@ func _process(_delta: float) -> void:
 		_was_indoors = is_indoors
 		_set_indoor_audio(is_indoors)
 
+
 func _is_position_indoors(pos: Vector3) -> bool:
 	for zone in indoor_zones:
 		if pos.x >= zone.x and pos.x <= zone.z and pos.z >= zone.y and pos.z <= zone.w:
 			return true
 	return false
+
 
 func _set_indoor_audio(is_indoors: bool) -> void:
 	if _audio_tween:
@@ -51,7 +57,3 @@ func _set_indoor_audio(is_indoors: bool) -> void:
 		target_db,
 		0.4
 	)
-
-#
-#func _physics_process(delta: float) -> void:
-	#get_tree().call_group("enemies", "update_player_location", player.global_transform.origin)

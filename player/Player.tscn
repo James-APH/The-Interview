@@ -12,7 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="9_hbkom"]
 [ext_resource type="PackedScene" uid="uid://dqkj3plh0n38o" path="res://world/Weather/rain_controller.tscn" id="10_ndjxb"]
 [ext_resource type="PackedScene" uid="uid://luda0s6td22d" path="res://assets/items/rusty_jerry_can.glb" id="11_5qrx2"]
-[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="13_hbkom"]
+[ext_resource type="Script" uid="uid://b8jcymvcq3ix0" path="res://scripts/components/noise_component.gd" id="13_2m0d2"]
+[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/take_damage_component.gd" id="13_hbkom"]
 [ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="14_d4g0h"]
 [ext_resource type="AudioStream" uid="uid://c0slptuohelxq" path="res://Audio/wet_footsteps/Wet_Footstep01.mp3" id="15_mlfor"]
 [ext_resource type="AudioStream" uid="uid://kpno87wlwvq5" path="res://Audio/footsteps/Footstep01.mp3" id="15_y617q"]
@@ -179,12 +180,16 @@ metadata/_custom_type_script = "uid://82p6mj54rn7l"
 script = ExtResource("14_d4g0h")
 metadata/_custom_type_script = "uid://dvy25j8e7i04l"
 
-[node name="HurtboxComponent" type="Area3D" parent="." unique_id=1657430294 node_paths=PackedStringArray("health_component")]
+[node name="NoiseComponent" type="Node" parent="." unique_id=202568292]
+script = ExtResource("13_2m0d2")
+metadata/_custom_type_script = "uid://b8jcymvcq3ix0"
+
+[node name="TakeDamageComponent" type="Area3D" parent="." unique_id=1657430294 node_paths=PackedStringArray("health_component")]
 script = ExtResource("13_hbkom")
 health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="HurtboxComponent" unique_id=2086284690]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="TakeDamageComponent" unique_id=2086284690]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_mf1r7")
 debug_color = Color(0.84705883, 0.2, 0.12941177, 0.41960785)
@@ -205,5 +210,9 @@ volume_db = -21.871
 pitch_scale = 0.8
 bus = &"Sound"
 
+[connection signal="bang" from="Camera3D/gun" to="." method="_on_gun_bang"]
+[connection signal="step" from="MovementComponent" to="." method="_on_movement_component_step"]
+[connection signal="stomp" from="MovementComponent" to="." method="_on_movement_component_stomp"]
 [connection signal="died" from="HealthComponent" to="." method="_on_health_component_died"]
 [connection signal="health_changed" from="HealthComponent" to="." method="_on_health_component_health_changed"]
+[connection signal="hurt" from="TakeDamageComponent" to="." method="_on_take_damage_component_hurt"]
