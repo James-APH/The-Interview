@@ -3,6 +3,13 @@ class_name Zombie extends CharacterBody3D
 const GameEnums: Resource = preload("res://scripts/components/game_enums.gd")
 
 
+#region animation names
+const ANIM_IDLE := "zombro_animations/idle"
+const ANIM_WALK := "zombro_animations/walking"
+const ANIM_BITE := "zombro_animations/neck_bite"
+const ANIM_DEATH := "zombro_animations/soccer_trip"
+#endregion
+
 #region movement types
 enum MovementState {
 	IDLE,
@@ -41,6 +48,10 @@ enum MovementState {
 @export_range(0.5, 10.0, 0.1) var min_walk_speed: float = 2.5
 @export_range(0.5, 10.0, 0.1) var max_walk_speed: float = 5.0
 
+@export_subgroup("Zombie Turning")
+@export_range(1.0, 20.0, 0.5) var turn_speed: float = 8.0
+@export_range(-180.0, 180.0, 90.0) var model_facing_offset_degrees: float = 0.0
+
 @export_subgroup("Wander Speed")
 @export_range(0.1, 5.0, 0.1) var min_wander_speed: float = 0.8
 @export_range(0.1, 5.0, 0.1) var max_wander_speed: float = 1.5
@@ -53,6 +64,11 @@ enum MovementState {
 @export_group("Time Between Attacks")
 @export_range(0.1, 10.0, 0.1) var min_time_between_attacks: float = 1.0
 @export_range(0.1, 10.0, 0.1) var max_time_between_attacks: float = 2.0
+
+@export_group("Zombie animation")
+@export_range(0.1, 5.0, 0.1) var walk_anim_base_speed: float = 1.5
+@export_range(0.0, 1.0, 0.05) var anim_change_time: float = 0.2
+@export_range(0.0, 30.0, 0.5) var corpse_time: float = 3.0
 #endregion
 
 #region onready
@@ -64,6 +80,7 @@ enum MovementState {
 @onready var search_timer: Timer = $SearchTimer
 @onready var attack_wait_time: Timer = $AttackWaitTime
 @onready var detection_area: Area3D = $DetectionArea
+@onready var anim_player: AnimationPlayer = $better_zomba/AnimationPlayer
 #endregion
 
 #region globals
@@ -73,6 +90,7 @@ var can_attack: bool = true
 var walking_speed: float
 var wander_speed: float
 var sight_range: float
+var is_dead: bool = false
 #endregion
 
 func _ready() -> void:
@@ -81,7 +99,6 @@ func _ready() -> void:
 		player_noise.noise_emitted.connect(_on_sound_heard)
 	else:
 		printerr("WARNING: zombie has no player assigned")
-
 	sight_range = randf_range(min_sight_range, max_sight_range)
 	attack_wait_time.wait_time = randf_range(1,10)
 	detection_area.body_entered.connect(_on_detection_area_body_entered)
@@ -91,6 +108,13 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	var speed: float = 0.0
+	if not is_on_floor():
+		velocity.y -= 20.0 * delta
+	if is_dead:
+		velocity.x = 0.0
+		velocity.z = 0.0
+		move_and_slide()
+		return
 	match movement_state:
 		MovementState.IDLE:
 			_on_idle(delta)
@@ -102,10 +126,13 @@ func _physics_process(delta: float) -> void:
 				movement_state = MovementState.IDLE
 		MovementState.WANDER:
 			speed = wander_speed
-	if not is_on_floor():
-		velocity.y -= 20.0 * delta
 	move(speed)
 	move_and_slide()
+	if anim_player.current_animation != "zombro_animations/neck_bite":
+		if speed > 0.0:
+			anim_player.play("zombro_animations/walking")
+		else:
+			anim_player.play("zombro_animations/idle")
 
 func _on_idle(delta: float) -> void:
 	velocity = Vector3.ZERO
@@ -170,6 +197,9 @@ func _on_search_timer_timeout() -> void:
 
 #region well_being
 func _on_health_component_died() -> void:
+	set_physics_process(false) 
+	anim_player.play("zombro_animations/soccer_trip")
+	await anim_player.animation_finished
 	queue_free()
 
 func _on_take_damage_component_hurt() -> void:
@@ -199,7 +229,7 @@ func _on_detection_area_body_exited(body: Node3D) -> void:
 
 #region attacking
 func _on_apply_damage_component_hit_landed(target: Node) -> void:
-	# TODO create annimation for landing a hit
+	anim_player.play("zombro_animations/neck_bite")
 	attack_wait_time.start()
 	can_attack = false
 
@@ -211,3 +241,13 @@ func _on_attack_wait_time_timeout() -> void:
 		movement_state = MovementState.IDLE
 
 #endregion attacking
+
+#region Animation Movement
+func _face_movement_direction(delta: float) -> void:
+	var vel_2d := Vector2(velocity.x, velocity.z)
+	if vel_2d.length() < 0.1:
+		return
+	var target_yaw := atan2(velocity.x, velocity.z) + deg_to_rad(model_facing_offset_degrees)
+	rotation.y = lerp_angle(rotation.y, target_yaw, turn_speed * delta)
+
+#endregion
