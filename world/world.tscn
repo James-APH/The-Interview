@@ -171,6 +171,7 @@
 [ext_resource type="AudioStream" uid="uid://dtrdqc7gjkwoe" path="res://Audio/Rain.mp3" id="169_oxlur"]
 [ext_resource type="AudioStream" uid="uid://capqta1kh1ctf" path="res://Audio/Waves.mp3" id="170_0hr16"]
 [ext_resource type="PackedScene" uid="uid://fm0l86ubjcul" path="res://player/Player.tscn" id="171_805kq"]
+[ext_resource type="PackedScene" uid="uid://dv2f5ow2bguub" path="res://Menu/ui.tscn" id="172_nkjae"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -8838,3 +8839,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.092764, 1.1920929e-07, 36.
 
 [node name="Player" parent="." unique_id=1650951866 instance=ExtResource("171_805kq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.22454, 0.016079664, 12.623289)
+
+[node name="UI" parent="." unique_id=497283428 instance=ExtResource("172_nkjae")]
+player_path = NodePath("../Player")
