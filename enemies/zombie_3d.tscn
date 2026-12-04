@@ -3,34 +3,102 @@
 [ext_resource type="Script" uid="uid://cqdqd3e77fcke" path="res://enemies/zombie_3d.gd" id="1_faudj"]
 [ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="2_63d84"]
 [ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/apply_damage_component.gd" id="3_4ap6n"]
+[ext_resource type="PackedScene" uid="uid://dhrxbk80wf0f0" path="res://assets/enemies/new_zombro/zombro.tscn" id="3_hvrx1"]
 [ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/take_damage_component.gd" id="4_6ohbm"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_irjb3"]
-albedo_color = Color(0.84150964, 0, 0.17889658, 1)
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_mf1r7"]
-material = SubResource("StandardMaterial3D_irjb3")
-
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
-radius = 0.27001953
+radius = 0.234375
+height = 1.2749023
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mf1r7"]
-size = Vector3(1, 2, 1)
+size = Vector3(1.9065552, 2, 2.1633606)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_irjb3"]
+radius = 0.30126953
+height = 1.3649902
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
-radius = 6.0615735
+radius = 10.469771
 
 [node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
+transform = Transform3D(1.395, 0, 0, 0, 1.395, 0, 0, 0, 1.395, 0, 0, 0)
 script = ExtResource("1_faudj")
+medium_noise_search_radius = 5.0
+high_noise_search_radius = 2.0
+low_noise_search_time = 2.0
+medium_noise_search_time = 4.0
+high_noise_search_time = 6.0
+low_noise_wander_time = 2.0
+medium_noise_wander_time = 3.0
+high_noise_wander_time = 5.0
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=83943951]
-transform = Transform3D(0.57, 0, 0, 0, 1, 0, 0, 0, 0.615, 0, 1, 0)
-mesh = SubResource("CapsuleMesh_mf1r7")
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1036909033]
+avoidance_enabled = true
+
+[node name="better_zomba" parent="." unique_id=295828510 instance=ExtResource("3_hvrx1")]
+
+[node name="GeneralSkeleton" parent="better_zomba/Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(295828510, 1656566050) index="0" unique_id=947634286]
+bones/1/position = Vector3(0.100264356, 1.4885272, 0.048172817)
+bones/1/rotation = Quaternion(0.036598396, -0.08823139, 0.0055132858, 0.99541223)
+bones/2/rotation = Quaternion(0.054805495, 0.016877444, -0.043288868, 0.99741554)
+bones/3/rotation = Quaternion(0.12957774, 0.003990893, -0.008699442, 0.9915231)
+bones/4/rotation = Quaternion(0.12950978, 0.0039605536, -0.008780424, 0.9915314)
+bones/5/rotation = Quaternion(0.17081292, 0.0009817937, -0.02338195, 0.9850256)
+bones/6/rotation = Quaternion(0.19888902, 0.012779293, -0.0075327447, 0.9799098)
+bones/8/rotation = Quaternion(0.5427767, 0.4175769, 0.6368268, -0.35422418)
+bones/9/rotation = Quaternion(0.17681892, 0.89340556, -0.41297373, -0.0037956578)
+bones/10/rotation = Quaternion(0.10099083, -0.6998578, 0.10099067, 0.6998578)
+bones/11/rotation = Quaternion(-0.022024116, 0.82048225, -0.011571519, 0.5711306)
+bones/12/rotation = Quaternion(-0.05361141, 0.74307626, 0.24166818, 0.62173957)
+bones/13/rotation = Quaternion(0.0975003, 0.12730356, -0.027429271, 0.98667896)
+bones/14/rotation = Quaternion(-0.17907065, 0.11587906, -0.13351384, 0.9678222)
+bones/16/rotation = Quaternion(0.07961206, -0.0006692742, -0.03325391, 0.99627095)
+bones/17/rotation = Quaternion(0.20015328, -4.348207e-09, -0.020511067, 0.9795499)
+bones/18/rotation = Quaternion(0.12898572, -5.6502284e-08, -0.0132180285, 0.99155843)
+bones/20/rotation = Quaternion(0.11672335, 0.0034886315, -0.07615709, 0.99023414)
+bones/21/rotation = Quaternion(0.18741655, 1.1174129e-08, -0.019205859, 0.98209274)
+bones/22/rotation = Quaternion(0.1818284, 5.7875152e-08, -0.018633183, 0.9831538)
+bones/24/rotation = Quaternion(0.11715298, 0.0033757254, -0.075234815, 0.99025434)
+bones/25/rotation = Quaternion(0.29772902, -5.3399933e-08, -0.030510306, 0.95416284)
+bones/26/rotation = Quaternion(0.15819195, -3.8498747e-08, -0.01621097, 0.98727536)
+bones/28/rotation = Quaternion(0.17776296, -0.0014296023, -0.047303397, 0.9829347)
+bones/29/rotation = Quaternion(0.24192615, -4.8221143e-08, -0.024791857, 0.969978)
+bones/30/rotation = Quaternion(0.1216631, 3.5658097e-08, -0.012467679, 0.99249315)
+bones/32/rotation = Quaternion(0.53986746, -0.43583697, -0.59966797, -0.39873266)
+bones/33/rotation = Quaternion(-0.17862567, 0.82971895, -0.51394486, -0.124579564)
+bones/34/rotation = Quaternion(0.062304668, 0.70435655, -0.062304713, 0.70435655)
+bones/35/rotation = Quaternion(0.021958875, -0.7619752, 0.00947796, 0.6471645)
+bones/36/rotation = Quaternion(-0.12570551, -0.7128463, -0.24598455, 0.6446239)
+bones/37/rotation = Quaternion(0.16058008, -0.03117618, -0.08550767, 0.98281765)
+bones/38/rotation = Quaternion(-0.16821146, 0.0037492162, 0.20255709, 0.964708)
+bones/40/rotation = Quaternion(0.120367855, 0.00814053, -0.024876453, 0.99238425)
+bones/41/rotation = Quaternion(0.25655523, 2.5869394e-08, 0.020899586, 0.96630365)
+bones/42/rotation = Quaternion(0.21306196, -1.6524695e-08, 0.017356487, 0.9768846)
+bones/44/rotation = Quaternion(0.13515174, 0.007256947, -0.0064740046, 0.99077725)
+bones/45/rotation = Quaternion(0.32994273, -9.408331e-09, 0.026877904, 0.94361836)
+bones/46/rotation = Quaternion(0.1863498, 1.5042298e-08, 0.015180487, 0.9823662)
+bones/48/rotation = Quaternion(0.12377976, 0.0025672126, 0.025761, 0.99197197)
+bones/49/rotation = Quaternion(0.3854554, -6.707977e-08, 0.03140011, 0.92219216)
+bones/50/rotation = Quaternion(0.17486025, 8.523199e-09, 0.014244532, 0.9844903)
+bones/52/rotation = Quaternion(0.12002084, 0.120468885, 0.08495912, 0.98176587)
+bones/53/rotation = Quaternion(0.32715523, 7.1736025e-08, 0.02665083, 0.94459474)
+bones/54/rotation = Quaternion(0.1601309, -7.836545e-08, 0.013044636, 0.9870096)
+bones/56/rotation = Quaternion(0.055742163, 0.2252297, 0.9725567, 0.017263267)
+bones/57/rotation = Quaternion(-0.027539032, 0.9634457, -0.2542576, 0.07979331)
+bones/58/rotation = Quaternion(0.04098072, 0.8776858, -0.47481686, 0.0503706)
+bones/59/rotation = Quaternion(7.3498463e-06, 1, 0.00023428399, 1.9503052e-05)
+bones/61/rotation = Quaternion(-0.05552183, 0.1380783, 0.9875224, 0.05149047)
+bones/62/rotation = Quaternion(0.053760044, 0.90213823, -0.4255128, -0.04685536)
+bones/63/rotation = Quaternion(-0.058201656, 0.90990704, -0.40849623, -0.042574357)
+bones/64/rotation = Quaternion(-0.06249361, 0.9925289, 0.06827431, -0.079496734)
+
+[node name="AnimationPlayer" parent="better_zomba" index="1" unique_id=392748275]
+root_node = NodePath("../Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4")
+root_motion_local = true
+autoplay = &"zombro_animations/idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1120448240]
-transform = Transform3D(0.975, 0, 0, 0, 0.975, 0, 0, 0, 0.975, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.63745123, 0)
 shape = SubResource("CapsuleShape3D_mf1r7")
 
 [node name="HealthComponent" type="Node" parent="." unique_id=162536756]
@@ -43,7 +111,7 @@ damage = 25.0
 metadata/_custom_type_script = "uid://do62hg08jamia"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ApplyDamageComponent" unique_id=578205382]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.35888553)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06399536, 1, -0.0029461384)
 shape = SubResource("BoxShape3D_mf1r7")
 debug_color = Color(0.9287872, 0, 0.11442549, 0.41960785)
 
@@ -53,12 +121,9 @@ health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TakeDamageComponent" unique_id=1662989910]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.67700815, 0)
 shape = SubResource("CapsuleShape3D_irjb3")
 debug_color = Color(0, 0.6472521, 0.22433102, 0.41960785)
-
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1036909033]
-avoidance_enabled = true
 
 [node name="WanderTimer" type="Timer" parent="." unique_id=1638819934]
 wait_time = 5.0
@@ -77,7 +142,12 @@ monitorable = false
 shape = SubResource("SphereShape3D_lqyn0")
 
 [connection signal="died" from="HealthComponent" to="." method="_on_health_component_died"]
+[connection signal="hit_landed" from="ApplyDamageComponent" to="." method="_on_apply_damage_component_hit_landed"]
 [connection signal="hurt" from="TakeDamageComponent" to="." method="_on_take_damage_component_hurt"]
 [connection signal="timeout" from="WanderTimer" to="." method="_on_wander_timer_timeout"]
 [connection signal="timeout" from="SearchTimer" to="." method="_on_search_timer_timeout"]
 [connection signal="timeout" from="AttackWaitTime" to="." method="_on_attack_wait_time_timeout"]
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+
+[editable path="better_zomba"]

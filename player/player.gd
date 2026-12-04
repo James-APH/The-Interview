@@ -15,7 +15,6 @@ const GameEnums = preload("res://scripts/components/game_enums.gd")
 @onready var take_damage_component: TakeDamageComponent \
 	= $TakeDamageComponent
 
-
 @onready var ray: RayCast3D = %RayCast3D
 @onready var held_items: Node3D = $Camera3D/HeldItems
 @onready var label: Label = $Label
@@ -39,7 +38,6 @@ func _ready() -> void:
 	_update_held_item()
 	label.hide()
 
-
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
 		camera_controller.move(event)
@@ -55,7 +53,6 @@ func _physics_process(delta: float) -> void:
 	movement_component.tick(delta)
 	_handle_interact(delta)
 	_handle_footsteps(delta)
-
 
 func _get_item() -> Node:
 	if not ray.is_colliding():
@@ -161,13 +158,13 @@ func _on_health_component_health_changed(current_health: float) -> void:
 	pass
 
 func _on_gun_bang() -> void:
-	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.HIGH)
+	noise_component.emit_signal("noise_emitted", global_position, GameEnums.NoiseIntensity.HIGH)
+
+func _on_movement_component_step() -> void:
+	noise_component.emit_signal("noise_emitted", global_position, GameEnums.NoiseIntensity.LOW)
+
+func _on_movement_component_stomp() -> void:
+	noise_component.emit_signal("noise_emitted", global_position, GameEnums.NoiseIntensity.MEDIUM)
 
 func _on_take_damage_component_hurt() -> void:
 	print("owie")
-
-func _on_movement_component_step() -> void:
-	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.LOW)
-
-func _on_movement_component_stomp() -> void:
-	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.MEDIUM)

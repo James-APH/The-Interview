@@ -83,7 +83,7 @@ func get_prompt(player) -> String:
 	return "Press E to close" if open else "Press E to open"
 
 func can_interact(player) -> bool:
-	return true   
+	return true
 
 func interaction(player) -> void:
 	open = not open
