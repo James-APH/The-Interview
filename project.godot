@@ -121,7 +121,6 @@ pause_menu={
 [rendering]
 
 rendering_device/d3d12/max_resource_descriptors=240000
-rendering_device/driver.windows="d3d12"
 environment/volumetric_fog/volume_size=128
 environment/volumetric_fog/volume_depth=128
 
