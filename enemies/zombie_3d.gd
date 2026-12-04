@@ -32,21 +32,21 @@ enum MovementState {
 
 @export_group("Movement Speeds")
 @export_subgroup("Walk Speed")
-@export_range(0., 10., 1.) var max_walk_speed: float = 0.0
-@export_range(10., 50., 1.) var min_walk_speed: float = 0.0
+@export_range(0.5, 10.0, 0.1) var min_walk_speed: float = 2.5
+@export_range(0.5, 10.0, 0.1) var max_walk_speed: float = 5.0
 
 @export_subgroup("Wander Speed")
-@export_range(0., 5., 1.) var max_wander_speed: float = 0.0
-@export_range(5., 20., 1.) var min_wander_speed: float = 0.0
+@export_range(0.1, 5.0, 0.1) var min_wander_speed: float = 0.8
+@export_range(0.1, 5.0, 0.1) var max_wander_speed: float = 1.5
 
 
 @export_group("Sight Detection Settings")
-@export_range(0., 10., 1.) var max_sight_range: float = 0.0
-@export_range(10., 50., 1.) var min_sight_range: float = 0.0
+@export_range(1.0, 50.0, 1.0) var min_sight_range: float = 15.0
+@export_range(1.0, 50.0, 1.0) var max_sight_range: float = 25.0
 
 @export_group("Time Between Attacks")
-@export_range(0., 10., 1.) var min_time_between_attacks: float = 0.0
-@export_range(10., 50., 1.) var max_time_between_attacks: float = 0.0
+@export_range(0.1, 10.0, 0.1) var min_time_between_attacks: float = 1.0
+@export_range(0.1, 10.0, 0.1) var max_time_between_attacks: float = 2.0
 
 
 @onready var health_component: HealthComponent = $HealthComponent
@@ -54,7 +54,7 @@ enum MovementState {
 @onready var wander_timer: Timer = $WanderTimer
 @onready var search_timer: Timer = $SearchTimer
 @onready var attack_wait_time: Timer = $AttackWaitTime
-
+@onready var detection_area: Area3D = $DetectionArea
 
 var target: Node3D
 var movement_state: MovementState = MovementState.IDLE
@@ -65,15 +65,15 @@ var walking_speed: float
 var wander_speed: float
 var sight_range: float
 
-
 func _ready() -> void:
-	target = get_tree().get_first_node_in_group("player")
+	target = get_tree().get_first_node_in_group("Player")
 	walking_speed = randf_range(min_walk_speed, max_walk_speed)
 	wander_speed = randf_range(min_wander_speed, max_wander_speed)
 	sight_range = randf_range(min_sight_range, max_sight_range)
 	attack_wait_time.wait_time = randf_range(min_time_between_attacks,max_time_between_attacks)
 	health_component.connect("died", _on_died)
-
+	detection_area.body_entered.connect(_on_detection_area_body_entered)
+	detection_area.body_exited.connect(_on_detection_area_body_exited)
 
 func _physics_process(delta: float) -> void:
 	var speed: float = 0.0
@@ -83,8 +83,9 @@ func _physics_process(delta: float) -> void:
 		MovementState.MOVING:
 			speed = walking_speed
 			if see_player:
-				#_update_position_by_sight(delta: float)
-				pass
+				_update_position_by_sight(delta)
+			if nav_agent.is_navigation_finished():
+				speed = 0.0
 		MovementState.ATTACKING:
 			_on_attack(delta)
 		MovementState.WANDER:
@@ -168,3 +169,22 @@ func _on_search_timer_timeout() -> void:
 
 func _on_attack_wait_time_timeout() -> void:
 	can_attack = true
+
+
+func _on_detection_area_body_entered(body: Node3D) -> void:
+	if body.is_in_group("Player"):
+		target = body
+		see_player = true
+		movement_state = MovementState.MOVING
+
+
+func _on_detection_area_body_exited(body: Node3D) -> void:
+	if body.is_in_group("Player"):
+		see_player = false
+
+func _update_position_by_sight(_delta: float) -> void:
+	if not is_instance_valid(target):
+		see_player = false
+		return
+	if nav_agent.target_position.distance_to(target.global_position) > 0.5:
+		nav_agent.target_position = target.global_position
