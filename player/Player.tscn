@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://fm0l86ubjcul"]
 
 [ext_resource type="Script" uid="uid://chb31k35t5n6t" path="res://player/player.gd" id="1_3c3w1"]
-[ext_resource type="PackedScene" uid="uid://cgooplv8xbkqt" path="res://world/deathbox.tscn" id="2_234y4"]
+[ext_resource type="PackedScene" uid="uid://c6r66jm1j3f06" path="res://Menu/die.tscn" id="2_234y4"]
 [ext_resource type="PackedScene" uid="uid://d1uv32cx15f4j" path="res://player/components/Flashlight/flashlight.tscn" id="2_b32pr"]
 [ext_resource type="PackedScene" uid="uid://bcqqjg1tkdqfn" path="res://player/components/rifle/gun.tscn" id="3_b32pr"]
 [ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/components/rifle/reticle.png" id="3_wnvi2"]

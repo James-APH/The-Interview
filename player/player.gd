@@ -147,9 +147,10 @@ func pick_up_item(item_name: String) -> void:
 	print("Inventory: ", inventory)
 
 func _on_health_component_died() -> void:
-	var death_overlay := death_scene.instantiate()
-	get_tree().current_scene.add_child(death_overlay)
-	get_tree().paused = true
+		var death_overlay := death_scene.instantiate()
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE		
+		get_tree().current_scene.add_child(death_overlay)
+		get_tree().paused = true
 
 func _on_health_component_health_changed(current_health: float) -> void:
 	# TODO
