@@ -197,3 +197,11 @@ func _update_position_by_sight(_delta: float) -> void:
 		return
 	if nav_agent.target_position.distance_to(target.global_position) > 0.5:
 		nav_agent.target_position = target.global_position
+
+
+func _on_health_component_died() -> void:
+	pass # Replace with function body.
+
+
+func _on_take_damage_component_hurt() -> void:
+	pass # Replace with function body.

@@ -1,7 +1,7 @@
 class_name Gun
 extends Node3D
 
-const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile.tscn")
+const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile_component.tscn")
 
 signal bang
 

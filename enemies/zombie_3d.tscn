@@ -36,22 +36,22 @@ shape = SubResource("CapsuleShape3D_mf1r7")
 script = ExtResource("2_63d84")
 metadata/_custom_type_script = "uid://dvy25j8e7i04l"
 
-[node name="HitboxComponent" type="Area3D" parent="." unique_id=1241175318]
+[node name="ApplyDamageComponent" type="Area3D" parent="." unique_id=1241175318]
 script = ExtResource("3_4ap6n")
 damage = 25.0
 metadata/_custom_type_script = "uid://do62hg08jamia"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HitboxComponent" unique_id=578205382]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ApplyDamageComponent" unique_id=578205382]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.35888553)
 shape = SubResource("BoxShape3D_mf1r7")
 debug_color = Color(0.9287872, 0, 0.11442549, 0.41960785)
 
-[node name="HurtboxComponent" type="Area3D" parent="." unique_id=778707183 node_paths=PackedStringArray("health_component")]
+[node name="TakeDamageComponent" type="Area3D" parent="." unique_id=778707183 node_paths=PackedStringArray("health_component")]
 script = ExtResource("4_6ohbm")
 health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtboxComponent" unique_id=1662989910]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TakeDamageComponent" unique_id=1662989910]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_irjb3")
 debug_color = Color(0, 0.6472521, 0.22433102, 0.41960785)
@@ -75,6 +75,8 @@ monitorable = false
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=917477010]
 shape = SubResource("SphereShape3D_lqyn0")
 
+[connection signal="died" from="HealthComponent" to="." method="_on_health_component_died"]
+[connection signal="hurt" from="TakeDamageComponent" to="." method="_on_take_damage_component_hurt"]
 [connection signal="timeout" from="WanderTimer" to="." method="_on_wander_timer_timeout"]
 [connection signal="timeout" from="SearchTimer" to="." method="_on_search_timer_timeout"]
 [connection signal="timeout" from="AttackWaitTime" to="." method="_on_attack_wait_time_timeout"]
