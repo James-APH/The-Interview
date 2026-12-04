@@ -1,7 +1,10 @@
 class_name NoiseComponent extends Node
 
-signal noise_emitted(position: Vector3, loudness: float)
+const GameEnums = preload("res://scripts/components/game_enums.gd")
 
 
-func emit_noise(position: Vector3, loudness: float) -> void:
-		noise_emitted.emit(position, loudness)
+signal noise_emitted(position: Vector3, noise_intensity: GameEnums.NoiseIntensity)
+
+
+func emit_noise(position: Vector3, noise_intensity: GameEnums.NoiseIntensity) -> void:
+		noise_emitted.emit(position, noise_intensity)

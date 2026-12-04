@@ -20,9 +20,6 @@ size = Vector3(1, 2, 1)
 
 [node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
 script = ExtResource("1_faudj")
-follow_speed = null
-wander_speed = null
-min_time_between_attacks = null
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=83943951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
@@ -59,11 +56,15 @@ debug_color = Color(0, 0.6472521, 0.22433102, 0.41960785)
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1036909033]
 avoidance_enabled = true
 
-[node name="post_detect_wander" type="Timer" parent="." unique_id=1638819934]
+[node name="WanderTimer" type="Timer" parent="." unique_id=1638819934]
 wait_time = 5.0
 one_shot = true
 
-[node name="sound_travel_time" type="Timer" parent="." unique_id=1540190212]
+[node name="SearchTimer" type="Timer" parent="." unique_id=1540190212]
 one_shot = true
 
-[connection signal="timeout" from="post_detect_wander" to="." method="_on_post_detect_wander_timeout"]
+[node name="AttackWaitTime" type="Timer" parent="." unique_id=1351080768]
+
+[connection signal="timeout" from="WanderTimer" to="." method="_on_wander_timer_timeout"]
+[connection signal="timeout" from="SearchTimer" to="." method="_on_search_timer_timeout"]
+[connection signal="timeout" from="AttackWaitTime" to="." method="_on_attack_wait_time_timeout"]
