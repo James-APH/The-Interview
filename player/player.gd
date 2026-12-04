@@ -121,7 +121,7 @@ func _handle_footsteps(delta: float) -> void:
 				_distance_traveled = 0.0
 				if is_indoors:
 					footstep_player.play()
-				else: 
+				else:
 					wet_footstep_player.play()
 		else:
 			# Reset slightly so the first step plays quickly when starting to walk again
@@ -129,7 +129,7 @@ func _handle_footsteps(delta: float) -> void:
 	else:
 		# Ready a landing step when hitting the floor
 		_distance_traveled = step_distance * 0.85
-		
+
 func hide_label():
 	label.hide()
 

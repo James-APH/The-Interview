@@ -22,7 +22,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if not player:
 		return
-		
+
 	var is_indoors := _is_position_indoors(player.global_position)
 	player.is_indoors = is_indoors
 	# Only trigger the tween when the state actually changes
@@ -39,10 +39,10 @@ func _is_position_indoors(pos: Vector3) -> bool:
 func _set_indoor_audio(is_indoors: bool) -> void:
 	if _audio_tween:
 		_audio_tween.kill()
-		
+
 	var target_hz := 500.0 if is_indoors else 20500.0
 	var target_db := -8.0 if is_indoors else 0.0
-	
+
 	_audio_tween = create_tween().set_parallel(true)
 	_audio_tween.tween_property(low_pass, "cutoff_hz", target_hz, 0.4)
 	_audio_tween.tween_method(
