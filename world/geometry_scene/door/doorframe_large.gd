@@ -9,6 +9,7 @@ extends Node3D
 			update_door()
 
 @export var animation_speed: float = 2.5
+@export var fade_out_time: float = 0.25
 
 var door_tween: Tween
 
@@ -41,7 +42,12 @@ func animate_door(left_pos: float, right_pos: float, instant: bool) -> void:
 	if instant:
 		%door_large2.position.x = left_pos
 		%door_large.position.x = right_pos
+		%AudioStreamPlayer3D.stop()
 		return
+
+	# Reset volume in case a previous fade-out was interrupted mid-way
+	%AudioStreamPlayer3D.volume_db = 0.0
+	%AudioStreamPlayer3D.play()
 
 	door_tween = create_tween()
 	door_tween.set_parallel(true)
@@ -59,7 +65,16 @@ func animate_door(left_pos: float, right_pos: float, instant: bool) -> void:
 		right_pos,
 		animation_speed
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	
+
+	var fade_duration := minf(fade_out_time, animation_speed)
+	door_tween.tween_property(
+		%AudioStreamPlayer3D,
+		"volume_db",
+		-40.0,
+		fade_duration
+	).set_delay(animation_speed - fade_duration).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+
+	door_tween.finished.connect(%AudioStreamPlayer3D.stop)
 	
 #door open script
 var hold_time: float = 0.0  # how long to how E for the door to open.

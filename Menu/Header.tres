@@ -2,18 +2,14 @@
 
 [ext_resource type="FontFile" uid="uid://c7lfvij5j08iu" path="res://Menu/Crimson Horror Three.ttf" id="1_cv38k"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7olc6"]
-bg_color = Color(0.18, 0.18, 0.18, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cv38k"]
+bg_color = Color(0.080783345, 0.080783345, 0.080783345, 0.6156863)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.22, 0.22, 0.22, 0.32941177)
-corner_radius_top_left = 8
-corner_radius_top_right = 8
-corner_radius_bottom_right = 8
-corner_radius_bottom_left = 8
-shadow_color = Color(0.16, 0.16, 0.16, 1)
+border_color = Color(0.22, 0.22, 0.22, 0.078431375)
+shadow_color = Color(0.16, 0.16, 0.16, 0.34117648)
 shadow_size = 7
 
 [resource]
@@ -27,4 +23,4 @@ Label/constants/shadow_outline_size = 3
 Label/font_sizes/font_size = 28
 Label/fonts/font = ExtResource("1_cv38k")
 Label/styles/focus = null
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_7olc6")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_cv38k")

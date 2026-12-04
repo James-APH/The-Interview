@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cgooplv8xbkqt"]
+
+[ext_resource type="Script" uid="uid://b20uxd5kb3ut0" path="res://world/deathbox.gd" id="1_ebg6j"]
+[ext_resource type="PackedScene" uid="uid://c6r66jm1j3f06" path="res://Menu/die.tscn" id="2_qxb31"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bkp3o"]
+
+[node name="deathbox" type="Node3D" unique_id=1180322418]
+script = ExtResource("1_ebg6j")
+death_scene = ExtResource("2_qxb31")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1743444034]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1484350552]
+shape = SubResource("BoxShape3D_bkp3o")
+debug_color = Color(1, 0.62604624, 0.9372963, 0.41960785)
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

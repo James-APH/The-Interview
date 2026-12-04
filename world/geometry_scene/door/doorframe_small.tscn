@@ -5,22 +5,24 @@
 [ext_resource type="Script" uid="uid://drnelyeky6sup" path="res://world/geometry_scene/door/doorframe_small.gd" id="2_eaatd"]
 [ext_resource type="PackedScene" uid="uid://bveii638vn43h" path="res://world/geometry_scene/door/door_small.tscn" id="2_kyw5u"]
 [ext_resource type="PackedScene" uid="uid://baeany6kwd0o6" path="res://world/geometry_scene/door/door_small_r.tscn" id="4_ikgdi"]
+[ext_resource type="AudioStream" uid="uid://djg2c4qdl0e6w" path="res://Audio/small_metal_doors.mp3" id="6_4la61"]
 
 [node name="Doorframe_small" unique_id=207020057 instance=ExtResource("1_6ml5x")]
 script = ExtResource("2_eaatd")
+fade_out_time = null
 
 [node name="Door_small" parent="." index="0" unique_id=1918411833 instance=ExtResource("2_kyw5u")]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.039286852, 1.836476, 0.033290252)
 
-[node name="Door_small" parent="Door_small" index="0" unique_id=728463204]
+[node name="Door_small" parent="Door_small" index="0" unique_id=1606269938]
 layers = 9
 
 [node name="StaticBody3D" parent="Door_small/Door_small" index="0" unique_id=1169530575]
 collision_layer = 9
 collision_mask = 9
 
-[node name="doorframe_small" parent="." index="1" unique_id=430179222]
+[node name="doorframe_small" parent="." index="1" unique_id=913185048]
 layers = 9
 surface_material_override/0 = ExtResource("2_3dbko")
 
@@ -28,12 +30,21 @@ surface_material_override/0 = ExtResource("2_3dbko")
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0381365, 1.836476, 0.033290252)
 
-[node name="Door_small_R" parent="Door_small_R" index="0" unique_id=1050065596]
+[node name="Door_small_R" parent="Door_small_R" index="0" unique_id=224404403]
 layers = 9
 
 [node name="StaticBody3D" parent="Door_small_R/Door_small_R" index="0" unique_id=2035514910]
 collision_layer = 9
 collision_mask = 9
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." index="3" unique_id=356008566]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+stream = ExtResource("6_4la61")
+attenuation_model = 3
+volume_db = -6.663
+pitch_scale = 0.9
+bus = &"Sound"
 
 [editable path="Door_small"]
 [editable path="Door_small_R"]

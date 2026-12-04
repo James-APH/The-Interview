@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bimwb5v06fpwa"]
+
+[ext_resource type="PackedScene" uid="uid://c7cex7h7ihhg2" path="res://world/geometry_src/objects/map.fbx" id="1_kc11y"]
+[ext_resource type="Material" uid="uid://dtmr3uwj0f5eo" path="res://world/materials/warehouse_mat.tres" id="2_py5hq"]
+[ext_resource type="Texture2D" uid="uid://deaeu4mlta4r7" path="res://world/textures/map/top_view.png" id="2_w6rrt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6rrt"]
+transparency = 1
+albedo_texture = ExtResource("2_w6rrt")
+
+[node name="map" unique_id=719722820 instance=ExtResource("1_kc11y")]
+
+[node name="map" parent="." index="0" unique_id=1180199962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20204222, 0.09381533, -0.05583)
+surface_material_override/0 = SubResource("StandardMaterial3D_w6rrt")
+surface_material_override/1 = ExtResource("2_py5hq")

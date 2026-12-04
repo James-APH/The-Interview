@@ -43,6 +43,7 @@ func animate_door(left_angle: float, right_angle: float, instant: bool) -> void:
 		%Door_small_R.rotation_degrees.y = right_angle
 		return
 
+	%AudioStreamPlayer3D.play()
 	door_tween = create_tween()
 	door_tween.set_parallel(true)
 
