@@ -70,6 +70,7 @@ size = Vector3(0.05, 0.025, 0.05)
 top_level = true
 target_position = Vector3(0, 0, -0.085)
 script = ExtResource("1_rwj2n")
+impact_force = 0.01
 
 [node name="Bullet" parent="." unique_id=528320415 instance=ExtResource("2_gibs7")]
 unique_name_in_owner = true
