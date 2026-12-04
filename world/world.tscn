@@ -8837,4 +8837,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.61105, 0.010237024, 15.40
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.092764, 1.1920929e-07, 36.900578)
 
 [node name="Player" parent="." unique_id=1650951866 instance=ExtResource("171_805kq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.844006, 0.016079664, 12.623289)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.22454, 0.016079664, 12.623289)
