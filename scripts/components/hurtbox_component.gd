@@ -20,7 +20,7 @@ func _ready() -> void:
 func _on_area_entered(area: Area3D) -> void:
 	if invulnerable:
 		return
-	if not area.is_in_group("hitbox") and not area.is_in_group("enemies"):
+	if not area.is_in_group("hitbox") and not area.get_parent().is_in_group("enemies"):
 		return
 
 	if area.has_method("try_register_hit"):

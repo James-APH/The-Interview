@@ -1,6 +1,7 @@
 extends Node3D
 
-@export var player: Node3D
+@onready var player = $Player
+
 var indoor_zones: Array[Vector4] = [
 	Vector4(15.0, 10.0, 33.0, 34.0),   # building_1
 	Vector4(18.0, 0.0, 31.0, 10.0),    # building_2
@@ -50,3 +51,7 @@ func _set_indoor_audio(is_indoors: bool) -> void:
 		target_db,
 		0.4
 	)
+
+
+func _physics_process(delta: float) -> void:
+	get_tree().call_group("enemies", "update_player_location", player.global_transform.origin)

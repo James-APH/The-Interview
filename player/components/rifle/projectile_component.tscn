@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ckul4jt1tmp0y" path="res://player/components/rifle/projectile.gd" id="1_rwj2n"]
 [ext_resource type="Script" uid="uid://bv0qedb608bdf" path="res://scripts/components/projectile_component.gd" id="1_rwj2n"]
-[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://hitbox_component.gd" id="2_gf2x3"]
+[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/hitbox_component.gd" id="2_gf2x3"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_twfsx"]
 shading_mode = 2
