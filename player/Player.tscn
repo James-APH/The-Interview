@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="9_hbkom"]
 [ext_resource type="PackedScene" uid="uid://dqkj3plh0n38o" path="res://world/Weather/rain_controller.tscn" id="10_ndjxb"]
 [ext_resource type="PackedScene" uid="uid://luda0s6td22d" path="res://assets/items/rusty_jerry_can.glb" id="11_5qrx2"]
+
 [ext_resource type="AudioStream" uid="uid://kpno87wlwvq5" path="res://Audio/footsteps/Footstep01.mp3" id="14_q6miu"]
 [ext_resource type="AudioStream" uid="uid://dfv33utsk3hpa" path="res://Audio/footsteps/Footstep02.mp3" id="15_mlfor"]
 [ext_resource type="AudioStream" uid="uid://y8cx46kafi4n" path="res://Audio/footsteps/Footstep03.mp3" id="16_2m0d2"]
@@ -29,6 +30,9 @@
 [ext_resource type="AudioStream" uid="uid://damuunmkolly2" path="res://Audio/wet_footsteps/Wet_Footstep05.mp3" id="26_ddnt4"]
 [ext_resource type="AudioStream" uid="uid://pv116xhukesj" path="res://Audio/wet_footsteps/Wet_Footstep06.mp3" id="27_76mgg"]
 [ext_resource type="AudioStream" uid="uid://cjgm0tskrbgm0" path="res://Audio/wet_footsteps/Wet_Footstep07.mp3" id="28_ddnt4"]
+
+[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="13_hbkom"]
+[ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="14_d4g0h"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -47,6 +51,7 @@ size = Vector2(2, 2)
 [sub_resource type="LabelSettings" id="LabelSettings_lqyn0"]
 font_size = 29
 
+
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_a0lmo"]
 random_pitch = 1.0656005
 random_volume_offset_db = 1.5
@@ -60,18 +65,8 @@ stream_5/stream = ExtResource("19_stbqk")
 stream_6/stream = ExtResource("20_q6miu")
 stream_7/stream = ExtResource("20_y617q")
 
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_bkp3o"]
-random_pitch = 1.0656005
-random_volume_offset_db = 1.5
-streams_count = 8
-stream_0/stream = ExtResource("22_stbqk")
-stream_1/stream = ExtResource("23_y617q")
-stream_2/stream = ExtResource("24_8eyfg")
-stream_3/stream = ExtResource("25_76mgg")
-stream_4/stream = ExtResource("26_ddnt4")
-stream_5/stream = ExtResource("27_76mgg")
-stream_6/stream = ExtResource("28_ddnt4")
-stream_7/stream = ExtResource("21_8eyfg")
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
+
 
 [node name="Player" type="CharacterBody3D" unique_id=1650951866 groups=["Player"]]
 script = ExtResource("1_3c3w1")
@@ -189,7 +184,25 @@ camera = NodePath("../Camera3D")
 body = NodePath("..")
 metadata/_custom_type_script = "uid://82p6mj54rn7l"
 
+[node name="HealthComponent" type="Node" parent="." unique_id=552647678]
+script = ExtResource("14_d4g0h")
+metadata/_custom_type_script = "uid://dvy25j8e7i04l"
+
+
+[node name="HurtboxComponent" type="Area3D" parent="." unique_id=1657430294 node_paths=PackedStringArray("health_component")]
+script = ExtResource("13_hbkom")
+health_component = NodePath("../HealthComponent")
+metadata/_custom_type_script = "uid://voopokh27cw"
+
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="HurtboxComponent" unique_id=2086284690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_mf1r7")
+debug_color = Color(0.84705883, 0.2, 0.12941177, 0.41960785)
+
 [node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("10_ndjxb")]
+
+
 
 [node name="FootstepPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1077556819]
 unique_name_in_owner = true
@@ -198,9 +211,13 @@ volume_db = -21.871
 pitch_scale = 0.8
 bus = &"Sound"
 
+
 [node name="WetFootstepPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1176927829]
 unique_name_in_owner = true
 stream = SubResource("AudioStreamRandomizer_bkp3o")
 volume_db = -26.475
 pitch_scale = 0.8
 bus = &"Sound"
+
+[connection signal="died" from="HealthComponent" to="." method="_on_health_component_died"]
+[connection signal="health_changed" from="HealthComponent" to="." method="_on_health_component_health_changed"]

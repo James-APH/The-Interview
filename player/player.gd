@@ -6,6 +6,10 @@ extends CharacterBody3D
 	= $MovementComponent
 @onready var camera_controller: CameraControllerComponent \
 	= $CameraControllerComponent
+@onready var health_component: HealthComponent \
+	= $HealthComponent
+@onready var hurtbox_component: HurtboxComponent \
+	= $HurboxComponent
 
 @onready var ray: RayCast3D = %RayCast3D
 @onready var held_items: Node3D = $Camera3D/HeldItems
@@ -138,3 +142,15 @@ func pick_up_item(item_name: String):
 	inventory.append(item_name)
 	_update_held_item()
 	print("Inventory: ", inventory)
+
+
+func _on_health_component_died() -> void:
+	queue_free()
+
+
+
+func _on_health_component_health_changed(current_health: float) -> void:
+	# TODO
+	# if heal add green hue
+	# if mob damage flash screen red and make owie sound?
+	pass

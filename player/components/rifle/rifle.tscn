@@ -73,7 +73,7 @@ _data = {
 [node name="rifle" unique_id=1628218 instance=ExtResource("1_385j5")]
 script = ExtResource("2_65n4r")
 
-[node name="Node" parent="." index="0" unique_id=670702921]
+[node name="Node" parent="." index="0" unique_id=611357684]
 cast_shadow = 0
 surface_material_override/0 = SubResource("StandardMaterial3D_mf1r7")
 surface_material_override/1 = SubResource("StandardMaterial3D_irjb3")
