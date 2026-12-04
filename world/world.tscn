@@ -168,18 +168,16 @@
 [ext_resource type="PackedScene" uid="uid://cpy3tmqyx8rjx" path="res://scenes/sparkplug.tscn" id="164_38sn5"]
 [ext_resource type="PackedScene" uid="uid://dog7ihhadnpxg" path="res://scenes/item_1.tscn" id="165_aqb1p"]
 [ext_resource type="PackedScene" uid="uid://l5srhr1iklxu" path="res://world/geometry_scene/lights/hanging_light2.tscn" id="166_2pokq"]
-<<<<<<< HEAD
+
 [ext_resource type="PackedScene" uid="uid://dv2f5ow2bguub" path="res://Menu/ui.tscn" id="167_38sn5"]
 [ext_resource type="AudioStream" uid="uid://dtrdqc7gjkwoe" path="res://Audio/Rain.mp3" id="169_oxlur"]
 [ext_resource type="AudioStream" uid="uid://capqta1kh1ctf" path="res://Audio/Waves.mp3" id="170_0hr16"]
-=======
 [ext_resource type="PackedScene" uid="uid://8b2a58jqp3rc" path="res://assets/enemies/zombie.tscn" id="167_38sn5"]
->>>>>>> 43f62ae (created zombie scene)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
 "aabb": AABB(-2.5, -16, -9, 5, 32, 18),
-"attribute_data": PackedByteArray("AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/"),
+  "attribute_data": PackedByteArray("AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/"),
 "format": 34359738391,
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
@@ -516,9 +514,6 @@ script = ExtResource("1_38sn5")
   light_volumetric_fog_energy = 0.0
   shadow_blur = 2.468
   sky_mode = 1
-
-<<<<<<< HEAD
-  [node name="World" type="Node3D" parent="." unique_id=1426203502]
 
   [node name="Walls" type="Node3D" parent="World" unique_id=1275082342]
 
@@ -4135,8 +4130,6 @@ transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494,
 [node name="dock_lower04" parent="World/Stairs&Scaffolds" unique_id=1007050224 instance=ExtResource("73_ok71q")]
 transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494, 23.790539)
 
-=======
->>>>>>> 0ca205a (Added navigationRegion to the world for Mob navigation)
 [node name="GPUParticlesCollisionHeightField3D" type="GPUParticlesCollisionHeightField3D" parent="." unique_id=1439290411]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1812477, 9.623128, 62.291454)
 size = Vector3(91.59886, 23.821718, 169.20001)
