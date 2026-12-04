@@ -15,6 +15,26 @@ func _ready() -> void:
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 
+func fade_action(fade_out_duration: float = 0.25, fade_in_duration: float = 0.25) -> void:
+	if transitioning:
+		return
+
+	transitioning = true
+	fade_rect.color.a = 0.0
+	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var tween_out := create_tween()
+	tween_out.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	tween_out.tween_property(fade_rect, "color:a", 1.0, fade_out_duration)
+	await tween_out.finished
+
+	var tween_in := create_tween()
+	tween_in.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	tween_in.tween_property(fade_rect, "color:a", 0.0, fade_in_duration)
+	await tween_in.finished
+
+	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	transitioning = false
+	
 func change_scene_with_fade(target_scene: PackedScene, fade_out_duration, fade_in_duration) -> void:
 	GameSettings.isFadein = true
 	if transitioning:

@@ -15,13 +15,21 @@
 [ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="13_hbkom"]
 [ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="14_d4g0h"]
 [ext_resource type="AudioStream" uid="uid://c0slptuohelxq" path="res://Audio/wet_footsteps/Wet_Footstep01.mp3" id="15_mlfor"]
+[ext_resource type="AudioStream" uid="uid://kpno87wlwvq5" path="res://Audio/footsteps/Footstep01.mp3" id="15_y617q"]
 [ext_resource type="AudioStream" uid="uid://cvdjqxnw5hapd" path="res://Audio/wet_footsteps/Wet_Footstep02.mp3" id="16_2m0d2"]
+[ext_resource type="AudioStream" uid="uid://dfv33utsk3hpa" path="res://Audio/footsteps/Footstep02.mp3" id="16_8eyfg"]
 [ext_resource type="AudioStream" uid="uid://c1ui5ev53n70b" path="res://Audio/wet_footsteps/Wet_Footstep03.mp3" id="17_8nth8"]
+[ext_resource type="AudioStream" uid="uid://y8cx46kafi4n" path="res://Audio/footsteps/Footstep03.mp3" id="17_76mgg"]
 [ext_resource type="AudioStream" uid="uid://xmecivolfuxb" path="res://Audio/wet_footsteps/Wet_Footstep04.mp3" id="18_8tqfn"]
+[ext_resource type="AudioStream" uid="uid://bnpipht5o6dc3" path="res://Audio/footsteps/Footstep04.mp3" id="18_ddnt4"]
+[ext_resource type="AudioStream" uid="uid://deiq63o05khv5" path="res://Audio/footsteps/Footstep05.mp3" id="19_a0lmo"]
 [ext_resource type="AudioStream" uid="uid://damuunmkolly2" path="res://Audio/wet_footsteps/Wet_Footstep05.mp3" id="19_stbqk"]
+[ext_resource type="AudioStream" uid="uid://cfq2llsc80ha2" path="res://Audio/footsteps/Footstep06.mp3" id="20_ddnt4"]
 [ext_resource type="AudioStream" uid="uid://pv116xhukesj" path="res://Audio/wet_footsteps/Wet_Footstep06.mp3" id="20_y617q"]
 [ext_resource type="AudioStream" uid="uid://cjgm0tskrbgm0" path="res://Audio/wet_footsteps/Wet_Footstep07.mp3" id="21_8eyfg"]
+[ext_resource type="AudioStream" uid="uid://bewmuqgfki8q" path="res://Audio/footsteps/Footstep07.mp3" id="21_a0lmo"]
 [ext_resource type="AudioStream" uid="uid://cuh2ykfu82rm3" path="res://Audio/wet_footsteps/Wet_Footstep08.mp3" id="22_76mgg"]
+[ext_resource type="AudioStream" uid="uid://upa7ccb0cujl" path="res://Audio/footsteps/Footstep08.mp3" id="22_234y4"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -31,6 +39,19 @@ height = 1.9929276
 font_size = 29
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_234y4"]
+random_pitch = 1.0656005
+random_volume_offset_db = 1.5
+streams_count = 8
+stream_0/stream = ExtResource("15_y617q")
+stream_1/stream = ExtResource("16_8eyfg")
+stream_2/stream = ExtResource("17_76mgg")
+stream_3/stream = ExtResource("18_ddnt4")
+stream_4/stream = ExtResource("19_a0lmo")
+stream_5/stream = ExtResource("20_ddnt4")
+stream_6/stream = ExtResource("21_a0lmo")
+stream_7/stream = ExtResource("22_234y4")
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_a0lmo"]
 random_pitch = 1.0656005
@@ -172,7 +193,7 @@ debug_color = Color(0.84705883, 0.2, 0.12941177, 0.41960785)
 
 [node name="FootstepPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1077556819]
 unique_name_in_owner = true
-stream = SubResource("AudioStreamRandomizer_a0lmo")
+stream = SubResource("AudioStreamRandomizer_234y4")
 volume_db = -21.871
 pitch_scale = 0.8
 bus = &"Sound"

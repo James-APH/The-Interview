@@ -24,7 +24,7 @@ var hold_progress: float = 0.0
 var hold_locked: bool = false
 var hold_target: Node = null
 var target = null
-var is_indoors = false
+var is_indoors = true
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

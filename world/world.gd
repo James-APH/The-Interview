@@ -15,7 +15,7 @@ var _was_indoors := false
 var _audio_tween: Tween
 
 func _ready() -> void:
-	low_pass.cutoff_hz = 20500.0
+	#low_pass.cutoff_hz = 20500.0
 	$WorldEnvironment.environment.adjustment_enabled = true
 	$WorldEnvironment.environment.adjustment_brightness = GameSettings.brightness / 100.0
 

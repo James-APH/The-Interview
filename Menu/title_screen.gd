@@ -13,6 +13,7 @@ var active_submenu: CanvasLayer = null
 #This code is very similar to the pause menu
 func _ready() -> void:
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN) # Set it to full screen by default
+	Transition.fade_action(0,3)
 	menu_root.show()	
 
 
