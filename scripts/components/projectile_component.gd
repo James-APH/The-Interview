@@ -2,6 +2,7 @@ extends RayCast3D
 
 @export var ray_velocity : float = 50.0
 @export var damage: float = 0.0
+@export var impact_force: float = 0.1
 
 @onready var apply_damage_component: ApplyDamageComponent = $ApplyDamageComponent
 
@@ -17,6 +18,11 @@ func _physics_process(delta: float) -> void:
 	if not is_colliding():
 		return
 
+	var collider := get_collider()
+	if collider is RigidBody3D:
+		var push_direction := global_basis * Vector3.FORWARD
+		var hit_offset = get_collision_point() - collider.global_position
+		collider.apply_impulse(push_direction * impact_force, hit_offset)
 	%Bullet.visible = false
 	set_physics_process(false)
 	red_particles.emitting = true

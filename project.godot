@@ -43,6 +43,7 @@ window/vsync/vsync_mode=0
 [file_customization]
 
 folder_colors={
+"res://Audio/": "green",
 "res://Menu/": "gray",
 "res://Rain/": "blue",
 "res://mob/": "red",

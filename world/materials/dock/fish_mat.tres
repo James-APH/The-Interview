@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dyfqewlf181d2" path="res://world/textures/fish/lambert1_ORM.1001.png" id="4_j0vxi"]
 
 [resource]
+albedo_color = Color(0.9841911, 0.9347124, 0.9301216, 1)
 albedo_texture = ExtResource("1_ujivy")
 orm_texture = ExtResource("4_j0vxi")
 emission_energy_multiplier = 5.63

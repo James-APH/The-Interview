@@ -25,6 +25,7 @@
 [ext_resource type="PackedScene" uid="uid://bbjeecyfduv0x" path="res://player/components/rifle/gun_title.tscn" id="21_lyjyv"]
 [ext_resource type="Texture2D" uid="uid://d3x25f56oaond" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_BaseColor_alpha.png" id="24_mkxgq"]
 [ext_resource type="Texture2D" uid="uid://cco438178hewg" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_Normal.jpg" id="25_0ohf7"]
+[ext_resource type="AudioStream" uid="uid://d1keftljrxfpp" path="res://Audio/opening_theme.mp3" id="26_0g2sm"]
 
 [sub_resource type="FontVariation" id="FontVariation_yrd8h"]
 base_font = ExtResource("6_us52x")
@@ -471,7 +472,7 @@ size = Vector3(19.019138, 4.0770264, 28.888735)
 material = SubResource("ShaderMaterial_1golr")
 
 [node name="Flashlight2" parent="." unique_id=1520734193 instance=ExtResource("17_2fi5q")]
-transform = Transform3D(-0.56669223, 0.009634592, 0.82387334, -0.03513607, 0.99873924, -0.035847493, -0.82318, -0.049262166, -0.5656394, -0.41291124, 0.058213126, -7.4400945)
+transform = Transform3D(-0.56669223, 0.0096345935, 0.82387334, -0.079654135, 0.9946071, -0.066420436, -0.82007015, -0.10326485, -0.5628688, -0.41291124, 0.058213126, -7.4400945)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=303370347]
 transform = Transform3D(0.62413114, -0.3021449, 0.72053367, 0, 0.9222009, 0.38671103, -0.7813196, -0.2413584, 0.57557434, 0.24095273, 0.34832639, -7.0446615)
@@ -483,7 +484,7 @@ amount = 2000
 show_editor_bounds = false
 
 [node name="gun2" parent="." unique_id=1664410348 instance=ExtResource("21_lyjyv")]
-transform = Transform3D(0.76733553, -0.6086905, 0.20172362, -0.03744628, 0.27150935, 0.961707, -0.6401516, -0.7455055, 0.18554555, 0.05556487, 0.05308907, -7.5811577)
+transform = Transform3D(0.76733553, -0.6086905, 0.20172362, -0.03744628, 0.27150935, 0.961707, -0.6401516, -0.7455055, 0.18554555, 0.05556487, 0.05308907, -7.5885687)
 
 [node name="Decal" type="Decal" parent="." unique_id=1976492877]
 transform = Transform3D(0.23911476, 0, 0.97099125, 0, 1, 0, -0.97099125, 0, 0.23911476, -0.06014877, -0.08489078, -7.344662)
@@ -492,6 +493,12 @@ texture_albedo = ExtResource("24_mkxgq")
 texture_normal = ExtResource("25_0ohf7")
 modulate = Color(0.8696104, 0.43031234, 0.43841633, 1)
 albedo_mix = 0.47
+
+[node name="mainSong" type="AudioStreamPlayer" parent="." unique_id=42337196]
+stream = ExtResource("26_0g2sm")
+volume_db = -7.783
+autoplay = true
+bus = &"Background"
 
 [connection signal="pressed" from="Root/VBoxContainer/StartButton" to="." method="play_game"]
 [connection signal="pressed" from="Root/VBoxContainer/OptionsButton" to="." method="open_options"]

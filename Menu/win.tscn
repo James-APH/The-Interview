@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://dk7vaudpaxq27"]
+
+[ext_resource type="Script" uid="uid://bcjpmftki6qnh" path="res://Menu/win.gd" id="1_ufrsg"]
+[ext_resource type="Theme" uid="uid://bomtss2pbuax0" path="res://Menu/General_Theme.tres" id="2_d8ejm"]
+[ext_resource type="Shader" uid="uid://b7t7t887jmeun" path="res://Menu/pause_menu.gdshader" id="2_gtpvi"]
+[ext_resource type="FontFile" uid="uid://dyrlxdal21p2f" path="res://Menu/Blood Victim Zombie.ttf" id="4_e1x03"]
+[ext_resource type="Theme" uid="uid://c03g6pp5gyb3" path="res://Menu/Header.tres" id="4_po0ld"]
+[ext_resource type="AudioStream" uid="uid://dm86r5r83jkk2" path="res://Audio/party_blower.mp3" id="5_ufrsg"]
+[ext_resource type="Texture2D" uid="uid://bgmo3r8vfpjbl" path="res://Menu/clouds2.jpg" id="6_vbxid"]
+[ext_resource type="Texture2D" uid="uid://dx1d8bo8u4nv4" path="res://Menu/clouds1.jpg" id="7_cenvs"]
+[ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="8_4oewu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6pf7q"]
+shader = ExtResource("2_gtpvi")
+shader_parameter/blur_amount = 2.50000011875
+shader_parameter/darken_amount = 0.800000038
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e1x03"]
+content_margin_top = 118.0
+content_margin_bottom = 118.0
+bg_color = Color(0.07, 0.07, 0.07, 0.7019608)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.18, 0.18, 0.18, 0.6666667)
+border_blend = true
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.09411765)
+shadow_size = 34
+
+[sub_resource type="FontVariation" id="FontVariation_72nk3"]
+base_font = ExtResource("4_e1x03")
+variation_transform = Transform2D(1.56, 0, -0.045, 1, 0, 0)
+spacing_glyph = 42
+baseline_offset = 0.055
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e1x03"]
+blend_mode = 2
+
+[node name="Win" type="CanvasLayer" unique_id=901805405]
+script = ExtResource("1_ufrsg")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1956409992]
+material = SubResource("ShaderMaterial_6pf7q")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="Background" unique_id=681637985]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 209.0
+offset_right = 1918.0
+offset_bottom = 871.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 6
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/MarginContainer" unique_id=1949264905]
+layout_mode = 2
+theme_override_constants/separation = 44
+
+[node name="PanelContainer" type="PanelContainer" parent="Background/MarginContainer/VBoxContainer" unique_id=1148485388]
+layout_mode = 2
+theme = ExtResource("2_d8ejm")
+theme_override_styles/panel = SubResource("StyleBoxFlat_e1x03")
+
+[node name="PanelContainer" type="PanelContainer" parent="Background/MarginContainer/VBoxContainer/PanelContainer" unique_id=45627509]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+offset_transform_enabled = true
+theme = ExtResource("4_po0ld")
+
+[node name="Menu" type="Label" parent="Background/MarginContainer/VBoxContainer/PanelContainer/PanelContainer" unique_id=1050210325]
+custom_minimum_size = Vector2(500, 40)
+layout_mode = 2
+size_flags_vertical = 1
+offset_transform_position = Vector2(22.13, 0)
+theme = ExtResource("4_po0ld")
+theme_override_colors/font_color = Color(0.38704064, 1.3175793e-06, 0.0038252154, 1)
+theme_override_colors/font_shadow_color = Color(0.15428558, 0.013376423, 0.08034437, 1)
+theme_override_colors/font_outline_color = Color(0.21971968, 0.025292566, 0.029926112, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/shadow_offset_x = 12
+theme_override_constants/shadow_offset_y = 0
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 3
+theme_override_fonts/font = SubResource("FontVariation_72nk3")
+theme_override_font_sizes/font_size = 186
+text = "You Survived"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="Background/MarginContainer/VBoxContainer" unique_id=1940214593]
+layout_mode = 2
+size_flags_vertical = 6
+theme = ExtResource("2_d8ejm")
+
+[node name="MainMenuButton" type="Button" parent="Background/MarginContainer/VBoxContainer/PanelContainer2" unique_id=954221203]
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+theme = ExtResource("2_d8ejm")
+theme_override_colors/font_color = Color(0.63100225, 0.14315689, 0.15659854, 1)
+theme_override_colors/font_outline_color = Color(0.21971968, 0.025292566, 0.029926112, 1)
+text = "Credits"
+
+[node name="mainSong" type="AudioStreamPlayer" parent="." unique_id=563823150]
+stream = ExtResource("5_ufrsg")
+volume_db = -5.306
+bus = &"Sound"
+
+[node name="Control" type="Control" parent="mainSong" unique_id=2051553127]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 218.0
+offset_bottom = -219.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect3" type="TextureRect" parent="mainSong/Control" unique_id=1816283744]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.02745098)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = -51.910828
+offset_top = -189.0
+offset_right = 1801.0071
+offset_bottom = 1821.9758
+rotation = 0.02478388
+scale = Vector2(1.2216275, 0.652832)
+mouse_filter = 2
+texture = ExtResource("6_vbxid")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="mainSong/Control" unique_id=1964298805]
+modulate = Color(0.16862746, 0.16862746, 0.16862746, 0.13333334)
+texture_filter = 2
+material = SubResource("CanvasItemMaterial_e1x03")
+layout_mode = 0
+offset_left = -274.91077
+offset_top = -126.0
+offset_right = 2086.0
+offset_bottom = 1304.0
+mouse_filter = 2
+texture = ExtResource("7_cenvs")
+expand_mode = 1
+stretch_mode = 1
+flip_h = true
+flip_v = true
+
+[node name="TextureRect" type="TextureRect" parent="mainSong/Control" unique_id=722530266]
+modulate = Color(1.1730844, 1.1730844, 1.1730844, 0.03529412)
+texture_filter = 2
+custom_minimum_size = Vector2(800, 800)
+layout_mode = 0
+offset_left = 466.0
+offset_top = -1228.0
+offset_right = 2899.3745
+offset_bottom = 1297.5073
+rotation = 0.381599
+mouse_filter = 2
+texture = ExtResource("7_cenvs")
+expand_mode = 4
+stretch_mode = 1
+
+[node name="Vignette" type="TextureRect" parent="mainSong" unique_id=1419422033]
+modulate = Color(1, 1, 1, 0.2901961)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("8_4oewu")
+
+[connection signal="pressed" from="Background/MarginContainer/VBoxContainer/PanelContainer2/MainMenuButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="Background/MarginContainer/VBoxContainer/PanelContainer2/MainMenuButton" to="." method="go_to_main_menu"]

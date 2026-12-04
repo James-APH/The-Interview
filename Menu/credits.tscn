@@ -307,7 +307,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "UI Design"
+text = "Menu Design"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -335,7 +335,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Lead UI Designer"
+text = "Lead Menu Designer"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer3/KeyboardContainer" unique_id=13873090]
@@ -375,7 +375,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "Character Art"
+text = "3D Modeling"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -403,7 +403,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Lead Character Artist"
+text = "Lead Modeler "
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer4/KeyboardContainer" unique_id=806196585]
@@ -413,7 +413,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Sam Nezic"
+text = "Nicholas Easter"
 horizontal_alignment = 1
 
 [node name="KeyboardContainer5" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer" unique_id=853588393]
@@ -443,7 +443,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "Programming"
+text = "Sound Design"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -471,7 +471,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Lead Programmer"
+text = "Sound Designer"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer5/KeyboardContainer" unique_id=1866157416]
@@ -539,7 +539,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Lead UI Designer"
+text = "Lead Label Specialist"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer/KeyboardContainer6/KeyboardContainer" unique_id=1042858971]
@@ -549,7 +549,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Nicholas Easter"
+text = "Maksym Makarov"
 horizontal_alignment = 1
 
 [node name="KeyboardControllerContainer2" type="HBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1208594561]
@@ -584,7 +584,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "Environment Art"
+text = "Enemy Creation"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -612,7 +612,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Tileset Artist "
+text = "Character Animation"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=767003170]
@@ -622,7 +622,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Sam Nezic"
+text = "James Huston"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=1462337287]
@@ -635,7 +635,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Backdrop Artist "
+text = "Navigation Builder"
 horizontal_alignment = 1
 
 [node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer2/KeyboardContainer" unique_id=1151937867]
@@ -645,7 +645,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Nicholas Easter"
+text = "Maksym Makarov"
 horizontal_alignment = 1
 
 [node name="KeyboardContainer3" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=419156095]
@@ -675,7 +675,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "Sound  Design"
+text = "Particle Effects"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -703,7 +703,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Lead Sound Designer"
+text = "Lead VFX Artist"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=493874557]
@@ -713,7 +713,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Sam Nezic"
+text = "Nicholas Easter"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=914003550]
@@ -726,7 +726,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Secondary Designer "
+text = "Secondary VFX Artist "
 horizontal_alignment = 1
 
 [node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer3/KeyboardContainer" unique_id=1686811525]
@@ -736,7 +736,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Nicholas Easter"
+text = "James Huston"
 horizontal_alignment = 1
 
 [node name="KeyboardContainer5" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=562277182]
@@ -804,7 +804,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Sam Nezic"
+text = "Nicholas Easter"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer5/KeyboardContainer" unique_id=1136171080]
@@ -827,7 +827,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Nicholas Easter"
+text = "Maksym Makarov"
 horizontal_alignment = 1
 
 [node name="KeyboardContainer4" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2" unique_id=1900911167]
@@ -857,7 +857,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_position = Vector2(42, 0)
 theme = ExtResource("5_3r012")
-text = "Environment Art"
+text = "Player Creation"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -885,7 +885,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Tileset Artist "
+text = "Lead Player Programmer"
 horizontal_alignment = 1
 
 [node name="MLLabel2" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1190927010]
@@ -895,7 +895,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Sam Nezic"
+text = "James Huston"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=2000062969]
@@ -908,7 +908,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 theme = ExtResource("1_yh2v0")
 theme_override_font_sizes/font_size = 20
-text = "Backdrop Artist "
+text = "Secondary Programmer"
 horizontal_alignment = 1
 
 [node name="MLLabel4" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/KeyboardControllerContainer2/KeyboardContainer4/KeyboardContainer" unique_id=1412243576]
@@ -918,7 +918,7 @@ theme = ExtResource("3_51u7x")
 theme_override_colors/font_color = Color(0.38321832, 0.38321835, 0.38321832, 1)
 theme_override_colors/font_outline_color = Color(0.16350216, 0.16350219, 0.16350216, 1)
 theme_override_font_sizes/font_size = 14
-text = "Nicholas Easter"
+text = "Maksym Makarov"
 horizontal_alignment = 1
 
 [node name="VSeparator2" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=265365524]
@@ -1029,6 +1029,12 @@ size_flags_horizontal = 2
 theme = ExtResource("3_51u7x")
 text = "Spark Plug"
 
+[node name="MLLabel8" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer" unique_id=4683584]
+layout_mode = 2
+size_flags_horizontal = 2
+theme = ExtResource("3_51u7x")
+text = "Sound Effects"
+
 [node name="KeyboardContainer2" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer" unique_id=175431707]
 layout_mode = 2
 size_flags_horizontal = 6
@@ -1077,6 +1083,12 @@ size_flags_horizontal = 10
 theme = ExtResource("3_51u7x")
 text = "mr.barbados"
 
+[node name="MLKey8" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer2" unique_id=1201613074]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "Pixabay"
+
 [node name="KeyboardContainer3" type="VBoxContainer" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer" unique_id=2007770317]
 layout_mode = 2
 size_flags_horizontal = 10
@@ -1124,6 +1136,12 @@ layout_mode = 2
 size_flags_horizontal = 10
 theme = ExtResource("3_51u7x")
 text = "https://sketchfab.com/3d-models"
+
+[node name="MLKey9" type="Label" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer/MLContainer/KeyboardContainer3" unique_id=645199045]
+layout_mode = 2
+size_flags_horizontal = 10
+theme = ExtResource("3_51u7x")
+text = "https://pixabay.com/"
 
 [node name="VSeparator3" type="VSeparator" parent="Root/Panel/VBoxContainer/PanelContainer/VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" unique_id=365355450]
 layout_mode = 2

@@ -21,6 +21,8 @@ const GameEnums = preload("res://scripts/components/game_enums.gd")
 @onready var footstep_player: AudioStreamPlayer3D = %FootstepPlayer
 @onready var wet_footstep_player: AudioStreamPlayer3D = %WetFootstepPlayer
 
+
+@export var death_scene: PackedScene
 @export var step_distance := 2.2
 var _distance_traveled := 0.0
 
@@ -145,7 +147,9 @@ func pick_up_item(item_name: String) -> void:
 	print("Inventory: ", inventory)
 
 func _on_health_component_died() -> void:
-	queue_free()
+	var death_overlay := death_scene.instantiate()
+	get_tree().current_scene.add_child(death_overlay)
+	get_tree().paused = true
 
 func _on_health_component_health_changed(current_health: float) -> void:
 	# TODO
