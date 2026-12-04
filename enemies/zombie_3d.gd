@@ -37,7 +37,7 @@ enum MovementState {
 @export_group("Movement Speeds")
 @export_subgroup("Walk Speed")
 @export_range(0.5, 10.0, 0.1) var min_walk_speed: float = 2.5
-@export_range(0.5, 10.0, 0.1) var max_walk_speed: float = 5.0
+@export_range(0.5, 10.0, 0.1) var max_walk_speed: float = 4.25
 
 @export_subgroup("Wander Speed")
 @export_range(0.1, 5.0, 0.1) var min_wander_speed: float = 0.8
