@@ -170,6 +170,7 @@
 [ext_resource type="PackedScene" uid="uid://8b2a58jqp3rc" path="res://assets/enemies/zombie.tscn" id="167_38sn5"]
 [ext_resource type="AudioStream" uid="uid://dtrdqc7gjkwoe" path="res://Audio/Rain.mp3" id="169_oxlur"]
 [ext_resource type="AudioStream" uid="uid://capqta1kh1ctf" path="res://Audio/Waves.mp3" id="170_0hr16"]
+[ext_resource type="PackedScene" uid="uid://fm0l86ubjcul" path="res://player/Player.tscn" id="171_805kq"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -8834,3 +8835,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.61105, 0.010237024, 15.40
 
 [node name="OilCan" parent="." unique_id=987676510 instance=ExtResource("163_2pokq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.092764, 1.1920929e-07, 36.900578)
+
+[node name="Player" parent="." unique_id=1650951866 instance=ExtResource("171_805kq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.844006, 0.016079664, 12.623289)
