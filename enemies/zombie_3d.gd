@@ -128,6 +128,7 @@ func _physics_process(delta: float) -> void:
 			speed = wander_speed
 	move(speed)
 	move_and_slide()
+	rotate_zombie(delta)
 	if anim_player.current_animation != "zombro_animations/neck_bite":
 		if speed > 0.0:
 			anim_player.play("zombro_animations/walking")
@@ -243,7 +244,7 @@ func _on_attack_wait_time_timeout() -> void:
 #endregion attacking
 
 #region Animation Movement
-func _face_movement_direction(delta: float) -> void:
+func rotate_zombie(delta: float) -> void:
 	var vel_2d := Vector2(velocity.x, velocity.z)
 	if vel_2d.length() < 0.1:
 		return
