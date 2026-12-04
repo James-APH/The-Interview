@@ -107,6 +107,8 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	var speed: float = 0.0
+	if not is_on_floor():
+		velocity.y -= 20.0 * delta
 	match movement_state:
 		MovementState.IDLE:
 			_on_idle(delta)
@@ -120,13 +122,12 @@ func _physics_process(delta: float) -> void:
 			speed = wander_speed
 	move(speed)
 	move_and_slide()
-	if not is_on_floor():
-		velocity.y -= 20.0 * delta
 	rotate_zombie(delta)
 
 
 func _on_idle(delta: float) -> void:
-	velocity = Vector3.ZERO
+	velocity.x = 0.0
+	velocity.z = 0.0
 	if anim_player.current_animation != "zombro_animations/neck_bite":
 		anim_player.play("zombro_animations/idle")
 
