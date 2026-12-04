@@ -76,10 +76,11 @@ func _ready() -> void:
 	target = get_tree().get_first_node_in_group("Player")
 	if target:
 		target.noise_component.noise_emitted.connect(_on_sound_heard)
-
 	sight_range = randf_range(min_sight_range, max_sight_range)
 	attack_wait_time.wait_time = randf_range(1,10)
 	health_component.connect("died", _on_died)
+	walking_speed = randf_range(min_walk_speed, max_walk_speed)
+	wander_speed = randf_range(min_wander_speed, max_wander_speed)
 	detection_area.body_entered.connect(_on_detection_area_body_entered)
 	detection_area.body_exited.connect(_on_detection_area_body_exited)
 
