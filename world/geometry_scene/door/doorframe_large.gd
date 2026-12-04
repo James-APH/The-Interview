@@ -2,6 +2,13 @@
 @tool
 extends Node3D
 
+@export var locked: bool = true:
+	set(value):
+		locked = value
+		# Only hide/show in editor when toggled; runtime handles deletion in _ready()
+		if is_node_ready() and Engine.is_editor_hint() and is_instance_valid(%lock):
+			%lock.visible = locked
+			
 @export var open: bool = false:
 	set(value):
 		open = value
@@ -15,8 +22,27 @@ var door_tween: Tween
 
 func _ready() -> void:
 	update_door(true)
+	_init_lock()
 
+func _on_lock_broken() -> void:
+	locked = false
+	#uncomment the next line if you want the door to open automatically
+	# open = true
 
+func _init_lock() -> void:
+	if not is_instance_valid(%lock):
+		return
+
+	if Engine.is_editor_hint():
+		%lock.visible = locked
+		return
+
+	# At game start: if the door starts unlocked, delete the lock immediately
+	if not locked:
+		%lock.queue_free()
+	elif not %lock.lock_broken.is_connected(_on_lock_broken):
+		%lock.lock_broken.connect(_on_lock_broken)
+		
 func update_door(instant: bool = false) -> void:
 	if open:
 		open_door(instant)
@@ -80,10 +106,14 @@ func animate_door(left_pos: float, right_pos: float, instant: bool) -> void:
 var hold_time: float = 0.0  # how long to how E for the door to open.
 
 func get_prompt(player) -> String:
+	if locked:
+		return "Locked"	
 	return "Press E to close" if open else "Press E to open"
 
 func can_interact(player) -> bool:
 	return true
 
 func interaction(player) -> void:
+	if locked:
+		return	
 	open = not open

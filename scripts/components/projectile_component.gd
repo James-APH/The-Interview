@@ -19,6 +19,11 @@ func _physics_process(delta: float) -> void:
 		return
 
 	var collider := get_collider()
+	
+	# Break the lock first so freeze = false before applying impulse
+	if collider.has_method("break_lock"):
+		collider.break_lock()
+			
 	if collider is RigidBody3D:
 		var push_direction := global_basis * Vector3.FORWARD
 		var hit_offset = get_collision_point() - collider.global_position

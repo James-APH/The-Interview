@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://d3x25f56oaond" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_BaseColor_alpha.png" id="24_mkxgq"]
 [ext_resource type="Texture2D" uid="uid://cco438178hewg" path="res://world/decals/hand_smear/Hand_Smear_se0wefxp_2K_Normal.jpg" id="25_0ohf7"]
 [ext_resource type="AudioStream" uid="uid://d1keftljrxfpp" path="res://Audio/opening_theme.mp3" id="26_0g2sm"]
+[ext_resource type="AudioStream" uid="uid://7j7k2tojrh7f" path="res://Audio/Start_game.mp3" id="27_0g2sm"]
 
 [sub_resource type="FontVariation" id="FontVariation_yrd8h"]
 base_font = ExtResource("6_us52x")
@@ -495,9 +496,17 @@ modulate = Color(0.8696104, 0.43031234, 0.43841633, 1)
 albedo_mix = 0.47
 
 [node name="mainSong" type="AudioStreamPlayer" parent="." unique_id=42337196]
+process_mode = 3
 stream = ExtResource("26_0g2sm")
 volume_db = -7.783
 autoplay = true
+bus = &"Background"
+
+[node name="start_game" type="AudioStreamPlayer" parent="." unique_id=1808349571]
+unique_name_in_owner = true
+process_mode = 3
+stream = ExtResource("27_0g2sm")
+volume_db = -4.599
 bus = &"Background"
 
 [connection signal="pressed" from="Root/VBoxContainer/StartButton" to="." method="play_game"]

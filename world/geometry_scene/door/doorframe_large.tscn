@@ -6,6 +6,7 @@
 [ext_resource type="Material" uid="uid://dtmr3uwj0f5eo" path="res://world/materials/warehouse_mat.tres" id="2_umcdi"]
 [ext_resource type="PackedScene" uid="uid://cwle40gtfe0yn" path="res://world/geometry_scene/door/door_large.tscn" id="3_d5cnx"]
 [ext_resource type="AudioStream" uid="uid://bg4kfeos65tle" path="res://Audio/Metal_door.mp3" id="6_clx8m"]
+[ext_resource type="PackedScene" uid="uid://2hjws6312t1l" path="res://world/geometry_scene/door/lock.tscn" id="7_s134q"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0o7ru"]
 size = Vector3(1.7206879, 3.9904785, 0.47561646)
@@ -73,6 +74,10 @@ attenuation_model = 3
 volume_db = -3.785
 pitch_scale = 0.9
 bus = &"Sound"
+
+[node name="lock" parent="." index="4" unique_id=1999529889 instance=ExtResource("7_s134q")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9916124, 1.329183, 0.12549882)
 
 [editable path="door_large"]
 [editable path="door_large2"]
