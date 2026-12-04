@@ -12,7 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://bso8y2twdb6vd" path="res://Menu/Vignette.png" id="9_hbkom"]
 [ext_resource type="PackedScene" uid="uid://dqkj3plh0n38o" path="res://world/Weather/rain_controller.tscn" id="10_ndjxb"]
 [ext_resource type="PackedScene" uid="uid://luda0s6td22d" path="res://assets/items/rusty_jerry_can.glb" id="11_5qrx2"]
-
+[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="13_hbkom"]
+[ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="14_d4g0h"]
 [ext_resource type="AudioStream" uid="uid://kpno87wlwvq5" path="res://Audio/footsteps/Footstep01.mp3" id="14_q6miu"]
 [ext_resource type="AudioStream" uid="uid://dfv33utsk3hpa" path="res://Audio/footsteps/Footstep02.mp3" id="15_mlfor"]
 [ext_resource type="AudioStream" uid="uid://y8cx46kafi4n" path="res://Audio/footsteps/Footstep03.mp3" id="16_2m0d2"]
@@ -21,17 +22,6 @@
 [ext_resource type="AudioStream" uid="uid://cfq2llsc80ha2" path="res://Audio/footsteps/Footstep06.mp3" id="19_stbqk"]
 [ext_resource type="AudioStream" uid="uid://bewmuqgfki8q" path="res://Audio/footsteps/Footstep07.mp3" id="20_q6miu"]
 [ext_resource type="AudioStream" uid="uid://upa7ccb0cujl" path="res://Audio/footsteps/Footstep08.mp3" id="20_y617q"]
-[ext_resource type="AudioStream" uid="uid://cuh2ykfu82rm3" path="res://Audio/wet_footsteps/Wet_Footstep08.mp3" id="21_8eyfg"]
-[ext_resource type="AudioStream" uid="uid://c0slptuohelxq" path="res://Audio/wet_footsteps/Wet_Footstep01.mp3" id="22_stbqk"]
-[ext_resource type="AudioStream" uid="uid://cvdjqxnw5hapd" path="res://Audio/wet_footsteps/Wet_Footstep02.mp3" id="23_y617q"]
-[ext_resource type="AudioStream" uid="uid://c1ui5ev53n70b" path="res://Audio/wet_footsteps/Wet_Footstep03.mp3" id="24_8eyfg"]
-[ext_resource type="AudioStream" uid="uid://xmecivolfuxb" path="res://Audio/wet_footsteps/Wet_Footstep04.mp3" id="25_76mgg"]
-[ext_resource type="AudioStream" uid="uid://damuunmkolly2" path="res://Audio/wet_footsteps/Wet_Footstep05.mp3" id="26_ddnt4"]
-[ext_resource type="AudioStream" uid="uid://pv116xhukesj" path="res://Audio/wet_footsteps/Wet_Footstep06.mp3" id="27_76mgg"]
-[ext_resource type="AudioStream" uid="uid://cjgm0tskrbgm0" path="res://Audio/wet_footsteps/Wet_Footstep07.mp3" id="28_ddnt4"]
-
-[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="13_hbkom"]
-[ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="14_d4g0h"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
@@ -40,6 +30,7 @@ height = 1.9929276
 [sub_resource type="LabelSettings" id="LabelSettings_lqyn0"]
 font_size = 29
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_a0lmo"]
 random_pitch = 1.0656005
@@ -53,9 +44,6 @@ stream_4/stream = ExtResource("18_8tqfn")
 stream_5/stream = ExtResource("19_stbqk")
 stream_6/stream = ExtResource("20_q6miu")
 stream_7/stream = ExtResource("20_y617q")
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
-
 
 [node name="Player" type="CharacterBody3D" unique_id=1650951866 groups=["Player"]]
 script = ExtResource("1_3c3w1")
@@ -82,7 +70,6 @@ collide_with_areas = true
 [node name="gun" parent="Camera3D" unique_id=1664410348 instance=ExtResource("3_b32pr")]
 unique_name_in_owner = true
 transform = Transform3D(0.09180524, 0, -0.99577695, 0, 1, 0, 0.99577695, 0, 0.09180524, 0.47811848, -0.41652226, -0.379504)
-
 
 [node name="HeldItems" type="Node3D" parent="Camera3D" unique_id=1337392994]
 
@@ -171,12 +158,10 @@ metadata/_custom_type_script = "uid://82p6mj54rn7l"
 script = ExtResource("14_d4g0h")
 metadata/_custom_type_script = "uid://dvy25j8e7i04l"
 
-
 [node name="HurtboxComponent" type="Area3D" parent="." unique_id=1657430294 node_paths=PackedStringArray("health_component")]
 script = ExtResource("13_hbkom")
 health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"
-
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="HurtboxComponent" unique_id=2086284690]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
@@ -189,14 +174,6 @@ debug_color = Color(0.84705883, 0.2, 0.12941177, 0.41960785)
 unique_name_in_owner = true
 stream = SubResource("AudioStreamRandomizer_a0lmo")
 volume_db = -21.871
-pitch_scale = 0.8
-bus = &"Sound"
-
-
-[node name="WetFootstepPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1176927829]
-unique_name_in_owner = true
-stream = SubResource("AudioStreamRandomizer_bkp3o")
-volume_db = -26.475
 pitch_scale = 0.8
 bus = &"Sound"
 
