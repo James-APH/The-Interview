@@ -69,6 +69,7 @@ size = Vector3(0.05, 0.025, 0.05)
 [node name="Projectile" type="RayCast3D" unique_id=1566343744]
 top_level = true
 target_position = Vector3(0, 0, -0.085)
+hit_from_inside = true
 script = ExtResource("1_rwj2n")
 impact_force = 0.01
 
