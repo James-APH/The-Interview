@@ -8,19 +8,20 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
 radius = 0.234375
-height = 1.6005859
+height = 1.2749023
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mf1r7"]
 size = Vector3(1.9065552, 2, 2.1633606)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_irjb3"]
 radius = 0.30126953
-height = 1.5214844
+height = 1.3649902
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
 radius = 10.469771
 
 [node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
+transform = Transform3D(1.395, 0, 0, 0, 1.395, 0, 0, 0, 1.395, 0, 0, 0)
 script = ExtResource("1_faudj")
 medium_noise_search_radius = 5.0
 high_noise_search_radius = 2.0
@@ -36,67 +37,68 @@ avoidance_enabled = true
 
 [node name="better_zomba" parent="." unique_id=295828510 instance=ExtResource("3_hvrx1")]
 
-[node name="GeneralSkeleton" parent="better_zomba/Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(295828510, 1011859293) index="0" unique_id=1310029671]
-bones/1/position = Vector3(0.0023142523, 1.3863357, -0.00071789324)
-bones/1/rotation = Quaternion(0.10064352, -0.16426338, -0.015177764, 0.9811514)
-bones/2/rotation = Quaternion(0.020837199, -0.0048352242, 0.01725342, 0.9996224)
-bones/3/rotation = Quaternion(0.0650032, -0.011054646, 0.012197936, 0.9977493)
-bones/4/rotation = Quaternion(0.065106265, -0.010060649, 0.012517671, 0.9977491)
-bones/5/rotation = Quaternion(-0.051431783, 0.028126786, -0.022293393, 0.9980315)
-bones/6/rotation = Quaternion(-0.19597234, 0.1219854, -0.035199538, 0.97235566)
-bones/8/rotation = Quaternion(0.5685577, 0.42491513, 0.5244846, -0.47021836)
-bones/9/rotation = Quaternion(0.18999624, 0.8754957, -0.44239873, -0.04113698)
-bones/10/rotation = Quaternion(0.47422096, -0.5245134, 0.47422162, 0.5245132)
-bones/11/rotation = Quaternion(-0.13834974, 0.8036436, 0.18914677, 0.54702836)
-bones/12/rotation = Quaternion(-0.19812936, 0.6930295, 0.16611099, 0.67295027)
-bones/13/rotation = Quaternion(-0.0045684283, 0.012532459, 0.047993667, 0.9987586)
-bones/14/rotation = Quaternion(0.35068545, 0.059696034, 0.019562514, 0.93438405)
-bones/16/rotation = Quaternion(0.10984871, -0.088813156, 0.07910621, 0.9868068)
-bones/17/rotation = Quaternion(0.17706391, -0.0031624138, -0.023801774, 0.9839065)
-bones/18/rotation = Quaternion(0.34167498, -0.0015069246, -0.045609355, 0.9387097)
-bones/20/rotation = Quaternion(0.0018840733, -0.0083275, 0.019479232, 0.99977386)
-bones/21/rotation = Quaternion(0.45179403, -0.01035694, -0.057841092, 0.890185)
-bones/22/rotation = Quaternion(0.15419552, -0.0054713637, -0.020252854, 0.9878177)
-bones/24/rotation = Quaternion(-0.14994009, -0.0068006823, -0.10501444, 0.9830787)
-bones/25/rotation = Quaternion(0.21956459, -0.0067280377, -0.029120205, 0.97514004)
-bones/26/rotation = Quaternion(0.31330478, -0.003274724, -0.04144591, 0.94874215)
-bones/28/rotation = Quaternion(-0.034533676, 0.03692859, -0.21631585, 0.97501343)
-bones/29/rotation = Quaternion(0.23124853, -0.005433008, -0.031495392, 0.9723697)
-bones/30/rotation = Quaternion(0.45983538, -0.0025099441, -0.06207416, 0.8858285)
-bones/32/rotation = Quaternion(0.51512855, -0.46167356, -0.57101065, -0.44209403)
-bones/33/rotation = Quaternion(-0.20294866, 0.84241265, -0.4979096, -0.035196945)
-bones/34/rotation = Quaternion(0.49236092, 0.50752395, -0.49236104, 0.5075242)
-bones/35/rotation = Quaternion(0.06305964, -0.84145725, -0.025018696, 0.53604794)
-bones/36/rotation = Quaternion(-0.45293006, -0.58105224, -0.21138091, 0.64230126)
-bones/37/rotation = Quaternion(0.37614864, -0.12603551, 0.029092459, 0.9174862)
-bones/38/rotation = Quaternion(-0.19456683, 0.106285244, 0.017756375, 0.97495234)
-bones/40/rotation = Quaternion(-0.18173887, -0.009094923, 0.03135952, 0.98280466)
-bones/41/rotation = Quaternion(0.37830606, 0.0030692513, 0.050304674, 0.92430764)
-bones/42/rotation = Quaternion(0.07131521, 0.0015910713, 0.009544074, 0.99740696)
-bones/44/rotation = Quaternion(-0.12676683, 0.0029766553, 0.027537756, 0.99154574)
-bones/45/rotation = Quaternion(0.4963273, 0.009749411, 0.062090382, 0.8658574)
-bones/46/rotation = Quaternion(0.37694484, 0.005154669, 0.04930132, 0.92490834)
-bones/48/rotation = Quaternion(0.13443184, 0.011221959, 0.06920674, 0.98843944)
-bones/49/rotation = Quaternion(0.057483755, 0.006728082, 0.008327155, 0.9982891)
-bones/50/rotation = Quaternion(0.049025763, 0.0033990883, 0.0066283033, 0.99876976)
-bones/52/rotation = Quaternion(0.24953601, 0.01759651, 0.08609218, 0.96437037)
-bones/53/rotation = Quaternion(0.46589142, 0.005188538, 0.062369123, 0.8826258)
-bones/54/rotation = Quaternion(0.3657879, 0.0026099382, 0.049422823, 0.9293815)
-bones/56/rotation = Quaternion(0.14350444, 0.36429074, 0.9051766, -0.16539074)
-bones/57/rotation = Quaternion(-0.0376859, 0.9310353, -0.35775915, 0.061332922)
-bones/58/rotation = Quaternion(-0.10876899, 0.66463286, -0.7291307, 0.12165958)
-bones/59/rotation = Quaternion(-1.2674283e-06, 0.99999166, 0.004077763, -0.00034064942)
-bones/61/rotation = Quaternion(-0.13223372, 0.31588227, 0.9344871, 0.09729684)
-bones/62/rotation = Quaternion(0.04029409, 0.9279894, -0.36322066, -0.07268395)
-bones/63/rotation = Quaternion(0.09635943, 0.6348618, -0.7590837, -0.10703944)
-bones/64/rotation = Quaternion(-1.9425743e-08, 1, -5.960465e-08, 3.0054398e-08)
+[node name="GeneralSkeleton" parent="better_zomba/Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(295828510, 1656566050) index="0" unique_id=947634286]
+bones/1/position = Vector3(0.100264356, 1.4885272, 0.048172817)
+bones/1/rotation = Quaternion(0.036598396, -0.08823139, 0.0055132858, 0.99541223)
+bones/2/rotation = Quaternion(0.054805495, 0.016877444, -0.043288868, 0.99741554)
+bones/3/rotation = Quaternion(0.12957774, 0.003990893, -0.008699442, 0.9915231)
+bones/4/rotation = Quaternion(0.12950978, 0.0039605536, -0.008780424, 0.9915314)
+bones/5/rotation = Quaternion(0.17081292, 0.0009817937, -0.02338195, 0.9850256)
+bones/6/rotation = Quaternion(0.19888902, 0.012779293, -0.0075327447, 0.9799098)
+bones/8/rotation = Quaternion(0.5427767, 0.4175769, 0.6368268, -0.35422418)
+bones/9/rotation = Quaternion(0.17681892, 0.89340556, -0.41297373, -0.0037956578)
+bones/10/rotation = Quaternion(0.10099083, -0.6998578, 0.10099067, 0.6998578)
+bones/11/rotation = Quaternion(-0.022024116, 0.82048225, -0.011571519, 0.5711306)
+bones/12/rotation = Quaternion(-0.05361141, 0.74307626, 0.24166818, 0.62173957)
+bones/13/rotation = Quaternion(0.0975003, 0.12730356, -0.027429271, 0.98667896)
+bones/14/rotation = Quaternion(-0.17907065, 0.11587906, -0.13351384, 0.9678222)
+bones/16/rotation = Quaternion(0.07961206, -0.0006692742, -0.03325391, 0.99627095)
+bones/17/rotation = Quaternion(0.20015328, -4.348207e-09, -0.020511067, 0.9795499)
+bones/18/rotation = Quaternion(0.12898572, -5.6502284e-08, -0.0132180285, 0.99155843)
+bones/20/rotation = Quaternion(0.11672335, 0.0034886315, -0.07615709, 0.99023414)
+bones/21/rotation = Quaternion(0.18741655, 1.1174129e-08, -0.019205859, 0.98209274)
+bones/22/rotation = Quaternion(0.1818284, 5.7875152e-08, -0.018633183, 0.9831538)
+bones/24/rotation = Quaternion(0.11715298, 0.0033757254, -0.075234815, 0.99025434)
+bones/25/rotation = Quaternion(0.29772902, -5.3399933e-08, -0.030510306, 0.95416284)
+bones/26/rotation = Quaternion(0.15819195, -3.8498747e-08, -0.01621097, 0.98727536)
+bones/28/rotation = Quaternion(0.17776296, -0.0014296023, -0.047303397, 0.9829347)
+bones/29/rotation = Quaternion(0.24192615, -4.8221143e-08, -0.024791857, 0.969978)
+bones/30/rotation = Quaternion(0.1216631, 3.5658097e-08, -0.012467679, 0.99249315)
+bones/32/rotation = Quaternion(0.53986746, -0.43583697, -0.59966797, -0.39873266)
+bones/33/rotation = Quaternion(-0.17862567, 0.82971895, -0.51394486, -0.124579564)
+bones/34/rotation = Quaternion(0.062304668, 0.70435655, -0.062304713, 0.70435655)
+bones/35/rotation = Quaternion(0.021958875, -0.7619752, 0.00947796, 0.6471645)
+bones/36/rotation = Quaternion(-0.12570551, -0.7128463, -0.24598455, 0.6446239)
+bones/37/rotation = Quaternion(0.16058008, -0.03117618, -0.08550767, 0.98281765)
+bones/38/rotation = Quaternion(-0.16821146, 0.0037492162, 0.20255709, 0.964708)
+bones/40/rotation = Quaternion(0.120367855, 0.00814053, -0.024876453, 0.99238425)
+bones/41/rotation = Quaternion(0.25655523, 2.5869394e-08, 0.020899586, 0.96630365)
+bones/42/rotation = Quaternion(0.21306196, -1.6524695e-08, 0.017356487, 0.9768846)
+bones/44/rotation = Quaternion(0.13515174, 0.007256947, -0.0064740046, 0.99077725)
+bones/45/rotation = Quaternion(0.32994273, -9.408331e-09, 0.026877904, 0.94361836)
+bones/46/rotation = Quaternion(0.1863498, 1.5042298e-08, 0.015180487, 0.9823662)
+bones/48/rotation = Quaternion(0.12377976, 0.0025672126, 0.025761, 0.99197197)
+bones/49/rotation = Quaternion(0.3854554, -6.707977e-08, 0.03140011, 0.92219216)
+bones/50/rotation = Quaternion(0.17486025, 8.523199e-09, 0.014244532, 0.9844903)
+bones/52/rotation = Quaternion(0.12002084, 0.120468885, 0.08495912, 0.98176587)
+bones/53/rotation = Quaternion(0.32715523, 7.1736025e-08, 0.02665083, 0.94459474)
+bones/54/rotation = Quaternion(0.1601309, -7.836545e-08, 0.013044636, 0.9870096)
+bones/56/rotation = Quaternion(0.055742163, 0.2252297, 0.9725567, 0.017263267)
+bones/57/rotation = Quaternion(-0.027539032, 0.9634457, -0.2542576, 0.07979331)
+bones/58/rotation = Quaternion(0.04098072, 0.8776858, -0.47481686, 0.0503706)
+bones/59/rotation = Quaternion(7.3498463e-06, 1, 0.00023428399, 1.9503052e-05)
+bones/61/rotation = Quaternion(-0.05552183, 0.1380783, 0.9875224, 0.05149047)
+bones/62/rotation = Quaternion(0.053760044, 0.90213823, -0.4255128, -0.04685536)
+bones/63/rotation = Quaternion(-0.058201656, 0.90990704, -0.40849623, -0.042574357)
+bones/64/rotation = Quaternion(-0.06249361, 0.9925289, 0.06827431, -0.079496734)
 
-[node name="AnimationPlayer" parent="better_zomba" index="1" unique_id=75641849]
+[node name="AnimationPlayer" parent="better_zomba" index="1" unique_id=392748275]
 root_node = NodePath("../Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4")
+root_motion_local = true
 autoplay = &"zombro_animations/idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1120448240]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.80029297, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.63745123, 0)
 shape = SubResource("CapsuleShape3D_mf1r7")
 
 [node name="HealthComponent" type="Node" parent="." unique_id=162536756]
@@ -119,7 +121,7 @@ health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TakeDamageComponent" unique_id=1662989910]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7607422, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.67700815, 0)
 shape = SubResource("CapsuleShape3D_irjb3")
 debug_color = Color(0, 0.6472521, 0.22433102, 0.41960785)
 

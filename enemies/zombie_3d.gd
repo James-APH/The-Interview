@@ -5,7 +5,7 @@ const GameEnums: Resource = preload("res://scripts/components/game_enums.gd")
 
 #region animation names
 const ANIM_IDLE := "zombro_animations/idle"
-const ANIM_WALK := "zombro_animations/walking"
+const ANIM_WALK := "zombro_animations/sadwalk"
 const ANIM_BITE := "zombro_animations/neck_bite"
 const ANIM_DEATH := "zombro_animations/soccer_trip"
 #endregion
@@ -66,8 +66,7 @@ enum MovementState {
 @export_range(0.1, 10.0, 0.1) var max_time_between_attacks: float = 2.0
 
 @export_group("Zombie animation")
-@export_range(0.1, 5.0, 0.1) var walk_anim_base_speed: float = 1.5
-@export_range(0.0, 1.0, 0.05) var anim_change_time: float = 0.2
+@export_range(0.1, 5.0, 0.1) var walk_anim_base_speed: float = 1.25
 @export_range(0.0, 30.0, 0.5) var corpse_time: float = 3.0
 #endregion
 
@@ -137,7 +136,7 @@ func move(speed: float) -> void:
 	velocity.x = direction.x * speed
 	velocity.z = direction.z * speed
 	if speed > 0.0 and anim_player.current_animation != "zombro_animations/neck_bite":
-		anim_player.play("zombro_animations/walking")
+		anim_player.play("zombro_animations/sadwalk", -1, speed / walk_anim_base_speed)
 		
 #region movement_by_sound
 func _on_sound_heard(source_position: Vector3, noise_intensity: GameEnums.NoiseIntensity) -> void:
