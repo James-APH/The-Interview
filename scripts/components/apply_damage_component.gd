@@ -2,7 +2,7 @@ class_name ApplyDamageComponent extends Area3D
 
 signal hit_landed(target: Node)
 
-@export var damage: float = 10.0
+@export var damage: float = 50.0
 @export var hit_once_per_attack: bool = true
 
 var source_node: Node = null

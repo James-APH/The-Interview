@@ -37,7 +37,7 @@ avoidance_enabled = true
 
 [node name="better_zomba" parent="." unique_id=295828510 instance=ExtResource("3_hvrx1")]
 
-[node name="GeneralSkeleton" parent="better_zomba/Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(295828510, 225189911) index="0" unique_id=1163489711]
+[node name="GeneralSkeleton" parent="better_zomba/Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4" parent_id_path=PackedInt32Array(295828510, 1656566050) index="0" unique_id=947634286]
 bones/1/position = Vector3(0.100264356, 1.4885272, 0.048172817)
 bones/1/rotation = Quaternion(0.036598396, -0.08823139, 0.0055132858, 0.99541223)
 bones/2/rotation = Quaternion(0.054805495, 0.016877444, -0.043288868, 0.99741554)
@@ -92,7 +92,7 @@ bones/62/rotation = Quaternion(0.053760044, 0.90213823, -0.4255128, -0.04685536)
 bones/63/rotation = Quaternion(-0.058201656, 0.90990704, -0.40849623, -0.042574357)
 bones/64/rotation = Quaternion(-0.06249361, 0.9925289, 0.06827431, -0.079496734)
 
-[node name="AnimationPlayer" parent="better_zomba" index="1" unique_id=184742486]
+[node name="AnimationPlayer" parent="better_zomba" index="1" unique_id=392748275]
 root_node = NodePath("../Sketchfab_model/zombi_fbx/Object_2/RootNode/Object_4")
 root_motion_local = true
 autoplay = &"zombro_animations/idle"
@@ -106,6 +106,8 @@ script = ExtResource("2_63d84")
 metadata/_custom_type_script = "uid://dvy25j8e7i04l"
 
 [node name="ApplyDamageComponent" type="Area3D" parent="." unique_id=1241175318]
+collision_layer = 8
+collision_mask = 8
 script = ExtResource("3_4ap6n")
 damage = 25.0
 metadata/_custom_type_script = "uid://do62hg08jamia"
@@ -116,6 +118,8 @@ shape = SubResource("BoxShape3D_mf1r7")
 debug_color = Color(0.9287872, 0, 0.11442549, 0.41960785)
 
 [node name="TakeDamageComponent" type="Area3D" parent="." unique_id=778707183 node_paths=PackedStringArray("health_component")]
+collision_layer = 16
+collision_mask = 16
 script = ExtResource("4_6ohbm")
 health_component = NodePath("../HealthComponent")
 metadata/_custom_type_script = "uid://voopokh27cw"

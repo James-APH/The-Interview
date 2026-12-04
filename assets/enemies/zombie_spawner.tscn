@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://d4agq60o5xo2x"]
+
+[ext_resource type="Script" uid="uid://dckesdxabkjpl" path="res://enemies/zombie_spawner.gd" id="1_0p44q"]
+
+[node name="ZombieSpawner" type="Node3D" unique_id=1686975974]
+script = ExtResource("1_0p44q")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=628791415]

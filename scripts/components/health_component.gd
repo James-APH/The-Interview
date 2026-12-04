@@ -4,7 +4,7 @@ signal died
 signal health_changed(current_health: float)
 
 
-@export var maximum_health: float = 40.0
+@export var maximum_health: float = 100.0
 var health: float = 0.0
 
 func _ready() -> void:

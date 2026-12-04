@@ -197,7 +197,7 @@ func _on_health_component_died() -> void:
 	queue_free()
 
 func _on_take_damage_component_hurt() -> void:
-	pass # Replace with function body.
+	print(name, " got hurt")
 #endregion well_being
 
 #region movement_by_sight
@@ -223,6 +223,7 @@ func _on_detection_area_body_exited(body: Node3D) -> void:
 
 #region attacking
 func _on_apply_damage_component_hit_landed(target: Node) -> void:
+	print(name, " bit ", target.name, " (", target.get_parent().name, ")")
 	anim_player.play("zombro_animations/neck_bite")
 	attack_wait_time.start()
 	can_attack = false
