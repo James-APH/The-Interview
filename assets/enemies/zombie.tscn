@@ -3,6 +3,15 @@
 [ext_resource type="PackedScene" uid="uid://dib22yri0e8ph" path="res://assets/enemies/sketchfab_scene.tscn" id="1_bjack"]
 [ext_resource type="AudioStream" uid="uid://bj7hrqt72dbfs" path="res://Audio/Zombie/bite/bite01.mp3" id="2_k7rum"]
 [ext_resource type="AudioStream" uid="uid://dda45kv7e7r2a" path="res://Audio/Zombie/bite/bite02.mp3" id="3_7t16n"]
+[ext_resource type="AudioStream" uid="uid://ckorr7ym8m3ok" path="res://Audio/Zombie/ambient/ambient_zombie01.mp3" id="4_o3bcy"]
+[ext_resource type="AudioStream" uid="uid://8rugl7wd5mt0" path="res://Audio/Zombie/death/death_zombie01.mp3" id="4_tqmya"]
+[ext_resource type="AudioStream" uid="uid://tmf1er4gmfgb" path="res://Audio/Zombie/death/death_zombie02.mp3" id="5_m2lt3"]
+[ext_resource type="AudioStream" uid="uid://cd5r0hbi1qfpi" path="res://Audio/Zombie/ambient/ambient_zombie02.mp3" id="5_qj8wf"]
+[ext_resource type="AudioStream" uid="uid://d0u62sawp8jcl" path="res://Audio/Zombie/death/death_zombie03.mp3" id="6_8c5if"]
+[ext_resource type="AudioStream" uid="uid://vi8kcrya6eb2" path="res://Audio/Zombie/ambient/ambient_zombie03.mp3" id="6_vslur"]
+[ext_resource type="AudioStream" uid="uid://b28chhgdq7bv2" path="res://Audio/Zombie/death/death_zombie04.mp3" id="7_bt28m"]
+[ext_resource type="AudioStream" uid="uid://cmflw2fgrsf0k" path="res://Audio/Zombie/ambient/ambient_zombie04.mp3" id="7_sf2ik"]
+[ext_resource type="AudioStream" uid="uid://06w6gryljqa1" path="res://Audio/Zombie/ambient/ambient_zombie05.mp3" id="8_66j58"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.26660156
@@ -19,6 +28,21 @@ radius = 7.7394066
 streams_count = 2
 stream_0/stream = ExtResource("2_k7rum")
 stream_1/stream = ExtResource("3_7t16n")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_mstrg"]
+streams_count = 5
+stream_0/stream = ExtResource("4_o3bcy")
+stream_1/stream = ExtResource("5_qj8wf")
+stream_2/stream = ExtResource("6_vslur")
+stream_3/stream = ExtResource("7_sf2ik")
+stream_4/stream = ExtResource("8_66j58")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_v34vv"]
+streams_count = 4
+stream_0/stream = ExtResource("4_tqmya")
+stream_1/stream = ExtResource("5_m2lt3")
+stream_2/stream = ExtResource("6_8c5if")
+stream_3/stream = ExtResource("7_bt28m")
 
 [node name="Zombie" type="CharacterBody3D" unique_id=1844546912]
 transform = Transform3D(0.565, 0, 0, 0, 0.565, 0, 0, 0, 0.565, 0, 0, 0)
@@ -51,4 +75,16 @@ monitorable = false
 shape = SubResource("SphereShape3D_lqyn0")
 
 [node name="bite_noise" type="AudioStreamPlayer3D" parent="." unique_id=18657223]
+unique_name_in_owner = true
 stream = SubResource("AudioStreamRandomizer_jbngu")
+bus = &"Sound"
+
+[node name="ambient_noise" type="AudioStreamPlayer3D" parent="." unique_id=1358249038]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_mstrg")
+bus = &"Sound"
+
+[node name="death_noise" type="AudioStreamPlayer3D" parent="." unique_id=767706508]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_v34vv")
+bus = &"Sound"

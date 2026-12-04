@@ -2,7 +2,9 @@ class_name Zombie extends CharacterBody3D
 
 const GameEnums: Resource = preload("res://scripts/components/game_enums.gd")
 
-
+@onready var bite_noise: AudioStreamPlayer3D = %bite_noise
+@onready var ambient_noise: AudioStreamPlayer3D = %ambient_noise
+@onready var death_noise: AudioStreamPlayer3D = %death_noise
 #region animation names
 const ANIM_IDLE := "zombro_animations/idle"
 const ANIM_WALK := "zombro_animations/sadwalk"
@@ -103,7 +105,14 @@ func _ready() -> void:
 	detection_area.body_exited.connect(_on_detection_area_body_exited)
 	walking_speed = randf_range(min_walk_speed, max_walk_speed)
 	wander_speed = randf_range(min_wander_speed, max_wander_speed)
+	$AmbientTimer.wait_time = randf_range(3.0, 8.0)
+	$AmbientTimer.timeout.connect(_on_ambient_timer_timeout)
 
+func _on_ambient_timer_timeout() -> void:
+	_play_ambient_grunt()
+	$AmbientTimer.wait_time = randf_range(4.0, 10.0)
+	$AmbientTimer.start()
+	
 func _physics_process(delta: float) -> void:
 	var speed: float = 0.0
 	if not is_on_floor():
@@ -140,8 +149,9 @@ func move(speed: float) -> void:
 		
 #region movement_by_sound
 func _on_sound_heard(source_position: Vector3, noise_intensity: GameEnums.NoiseIntensity) -> void:
-	print("Zombie heard noise: ", noise_intensity)
-	print("Distance: ", global_position.distance_to(source_position))
+	_play_ambient_grunt()
+	#print("Zombie heard noise: ", noise_intensity)
+	#print("Distance: ", global_position.distance_to(source_position))
 	var search_radius: float
 	if see_player:
 		return
@@ -185,6 +195,7 @@ func _on_wander_timer_timeout() -> void:
 	movement_state = MovementState.IDLE
 
 func _on_search_timer_timeout() -> void:
+	_play_ambient_grunt()
 	movement_state = MovementState.WANDER
 	$WanderTimer.start()
 #endregion
@@ -192,6 +203,9 @@ func _on_search_timer_timeout() -> void:
 #region well_being
 func _on_health_component_died() -> void:
 	set_physics_process(false) 
+	ambient_noise.stop()
+	bite_noise.stop()
+	death_noise.play()
 	anim_player.play("zombro_animations/soccer_trip")
 	await anim_player.animation_finished
 	queue_free()
@@ -209,6 +223,7 @@ func _update_position_by_sight(_delta: float) -> void:
 		nav_agent.target_position = target.global_position
 
 func _on_detection_area_body_entered(body: Node3D) -> void:
+	#_play_ambient_grunt()
 	if not body.is_in_group("Player"):
 		return
 	target = body
@@ -223,7 +238,8 @@ func _on_detection_area_body_exited(body: Node3D) -> void:
 
 #region attacking
 func _on_apply_damage_component_hit_landed(target: Node) -> void:
-	print(name, " bit ", target.name, " (", target.get_parent().name, ")")
+	#print(name, " bit ", target.name, " (", target.get_parent().name, ")")
+	bite_noise.play()
 	anim_player.play("zombro_animations/neck_bite")
 	attack_wait_time.start()
 	can_attack = false
@@ -246,3 +262,7 @@ func rotate_zombie(delta: float) -> void:
 	var target_yaw := atan2(velocity.x, velocity.z) + deg_to_rad(model_facing_offset_degrees)
 	rotation.y = lerp_angle(rotation.y, target_yaw, turn_speed * delta)
 #endregion
+
+func _play_ambient_grunt() -> void:
+	if not ambient_noise.playing and not bite_noise.playing and not death_noise.playing:
+		ambient_noise.play()
