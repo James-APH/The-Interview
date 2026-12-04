@@ -18,7 +18,7 @@ radius = 0.30126953
 height = 1.5214844
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
-radius = 11.879175
+radius = 10.469771
 
 [node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
 script = ExtResource("1_faudj")
