@@ -5264,7 +5264,7 @@ target = NodePath("../Player")
 [node name="ZombieSpawner" parent="." unique_id=1686975974 instance=ExtResource("181_tr4h3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.302523, 0.039397955, -14)
 zombie_scene = ExtResource("172_nkjae")
-spawn_interval = 12.5
+spawn_interval = 17.5
 max_zombies = 6
 
 [node name="Marker3D" type="Marker3D" parent="ZombieSpawner" unique_id=1625513338]
