@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bv0qedb608bdf" path="res://scripts/components/projectile_component.gd" id="1_rwj2n"]
 [ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/hitbox_component.gd" id="2_gf2x3"]
+[ext_resource type="PackedScene" uid="uid://1mhf33hrxrcp" path="res://player/components/rifle/bullet.tscn" id="2_gibs7"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_t5q1l"]
 direction = Vector3(1, 0, 1)
@@ -69,6 +70,10 @@ size = Vector3(0.05, 0.025, 0.05)
 top_level = true
 target_position = Vector3(0, 0, -0.085)
 script = ExtResource("1_rwj2n")
+
+[node name="Bullet" parent="." unique_id=528320415 instance=ExtResource("2_gibs7")]
+unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 
 [node name="ORANGE" type="GPUParticles3D" parent="." unique_id=1395556570]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00028532743)
