@@ -1,9 +1,9 @@
-
 extends CanvasLayer
 
 @onready var fade_rect: ColorRect = $ColorRect
 
 var transitioning := false
+var active_tween: Tween
 
 
 func _ready() -> void:
@@ -15,6 +15,14 @@ func _ready() -> void:
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 
+func cancel_transition() -> void:
+	if active_tween != null and active_tween.is_valid():
+		active_tween.kill()
+	active_tween = null
+	transitioning = false
+	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+
+
 func fade_action(fade_out_duration: float = 0.25, fade_in_duration: float = 0.25) -> void:
 	if transitioning:
 		return
@@ -22,69 +30,66 @@ func fade_action(fade_out_duration: float = 0.25, fade_in_duration: float = 0.25
 	transitioning = true
 	fade_rect.color.a = 0.0
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var tween_out := create_tween()
-	tween_out.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	tween_out.tween_property(fade_rect, "color:a", 1.0, fade_out_duration)
-	await tween_out.finished
 
-	var tween_in := create_tween()
-	tween_in.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	tween_in.tween_property(fade_rect, "color:a", 0.0, fade_in_duration)
-	await tween_in.finished
+	active_tween = create_tween()
+	active_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	active_tween.tween_property(fade_rect, "color:a", 1.0, fade_out_duration)
+	await active_tween.finished
+
+	# Stop here if cancel_transition() killed the tween mid-await
+	if not transitioning:
+		return
+
+	active_tween = create_tween()
+	active_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	active_tween.tween_property(fade_rect, "color:a", 0.0, fade_in_duration)
+	await active_tween.finished
+
+	if not transitioning:
+		return
 
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	transitioning = false
-	
-func change_scene_with_fade(target_scene: PackedScene, fade_out_duration, fade_in_duration) -> void:
-	GameSettings.isFadein = true
-	if transitioning:
-		return
 
+
+func change_scene_with_fade(target_scene: PackedScene, fade_out_duration: float, fade_in_duration: float, interrupt: bool = false) -> void:
+	if transitioning:
+		if interrupt:
+			cancel_transition()
+		else:
+			return
+
+	GameSettings.isFadein = true
 	transitioning = true
 
 	var tree := get_tree()
 	tree.paused = true
 
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_STOP
-	fade_rect.color.a = 0.0
+	# Start from current alpha instead of snapping to 0.0 if interrupted mid-fade!
+	var start_alpha := fade_rect.color.a
+	fade_rect.color.a = start_alpha
 
-	var tween := create_tween()
-	tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	tween.tween_property(
-		fade_rect,
-		"color:a",
-		1.0,
-		fade_out_duration
-	)
+	active_tween = create_tween()
+	active_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	active_tween.tween_property(fade_rect, "color:a", 1.0, fade_out_duration)
+	await active_tween.finished
 
-	await tween.finished
-
-	# Change scenes while the persistent overlay stays black.
 	tree.paused = false
 	var error := tree.change_scene_to_packed(target_scene)
 
 	if error != OK:
-		transitioning = false
-		fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		cancel_transition()
+		GameSettings.isFadein = false
 		return
 
-	# Wait until the new scene has entered the tree.
 	await tree.scene_changed
 
-	# Reveal the new scene.
-	var fade_in := create_tween()
+	active_tween = create_tween()
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	transitioning = false	
-	fade_in.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	fade_in.tween_property(
-		fade_rect,
-		"color:a",
-		0.0,
-		fade_in_duration
-	)
+	transitioning = false
+	active_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	active_tween.tween_property(fade_rect, "color:a", 0.0, fade_in_duration)
+	await active_tween.finished
 
-	await fade_in.finished
-
-	#fade_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	#transitioning = false
-	GameSettings.isFadein = false	
+	GameSettings.isFadein = false

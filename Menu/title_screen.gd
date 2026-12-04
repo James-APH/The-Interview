@@ -21,7 +21,8 @@ func play_game() -> void:
 	if game_scene == null:
 		push_error("Game scene has not been assigned.")
 		return
-	Transition.change_scene_with_fade(game_scene,1,2)
+	
+	Transition.change_scene_with_fade(game_scene,1,2,true)
 
 
 func open_submenu(scene: PackedScene) -> void:
