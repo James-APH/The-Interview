@@ -171,6 +171,33 @@
 [ext_resource type="PackedScene" uid="uid://dv2f5ow2bguub" path="res://Menu/ui.tscn" id="167_38sn5"]
 [ext_resource type="AudioStream" uid="uid://dtrdqc7gjkwoe" path="res://Audio/Rain.mp3" id="169_oxlur"]
 [ext_resource type="AudioStream" uid="uid://capqta1kh1ctf" path="res://Audio/Waves.mp3" id="170_0hr16"]
+[ext_resource type="PackedScene" uid="uid://ctq1rmht17vjx" path="res://enemies/zombie_3d.tscn" id="172_nkjae"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_nkjae"]
+vertices = PackedVector3Array(-40.48657, 0.5, -11.196783, -36.23657, 1.25, -12.696783, -36.48657, 0.5, -13.696783, -37.48657, 1, -13.071783, -35.73657, 0.5, -13.696783, -35.73657, 0.5, -18.446783, -41.23657, 0.5, -11.446783, -41.23657, 0.5, -18.446783, -34.98657, 0.5, -13.696783, -34.73657, 0.5, -12.946783, -25.236568, 1, -12.946783, -25.236568, 0.5, -18.446783, -27.950853, 0.5, -12.946783, -25.236568, 0.5, -14.321783, 9.513432, 0.5, -15.196783, 10.013432, 0.5, -17.446783, -23.986568, 0.5, -17.446783, -23.986568, 0.5, -15.196783, 11.513432, 0.5, -14.946783, 11.513432, 0.5, -13.196783, 11.013432, 0.5, -12.946783, 15.763432, 0.5, -11.946783, 16.013432, 0.5, -12.946783, 18.013432, 0.5, -12.946783, 18.013432, 0.5, -17.446783, -1.9865685, 5.75, -7.696783, -2.4865685, 6, -7.446783, -1.9865685, 5.75, -6.946783, -4.4865685, 6, -11.446783, -1.9865685, 6, -10.946783, -1.7365685, 6, -10.946783, 7.7634315, 6, -11.196783, -1.7365685, 6, -3.946783, 33.26343, 0.5, -17.446783, 19.763432, 0.5, -12.946783, 20.013432, 0.5, -11.696783, -1.9865685, 6, -3.696783, -1.2365685, 6, -3.446783, -4.4865685, 6, -3.196783, 8.263432, 5.75, -3.196783, 5.5134315, 6, -3.446783, 16.263432, 0.5, 7.553217, 33.76343, 0.5, 0.30321693, 33.26343, 0.5, 0.053216934, 8.013432, 5.75, -3.946783, 8.513432, 6, -11.196783, 20.013432, 0.5, -10.946783, 19.763432, 0.5, -9.696783, 12.825932, 5.25, -11.384283, 18.575932, 1, -11.634283, 17.131077, 2, -11.667372, 14.248726, 4.5, -11.6379595, 11.366375, 5.75, -11.608547, 16.513432, 0.5, -9.696783, 12.825932, 5.25, -11.103033, 18.575932, 1, -10.978033, -20.736568, 1.5, -12.946783, -21.486568, 1.25, -12.946783, -21.486568, 1.25, -12.446783, -19.236568, 0.5, -11.196783, -18.986568, 0.75, -11.446783, -18.736568, 1.25, -12.946783, -18.861568, 1.5, -12.196783, -23.986568, 1, -12.946783, -24.236568, 1, -12.446783, -19.236568, 0.5, -9.696783, -15.986568, 1, -12.946783, -15.986568, 1.5, -13.446783, -20.486568, 1.5, -13.446783, -24.986568, 1, -12.446783, -24.986568, 0.5, -10.446783, -23.986568, 0.5, -10.196783, -23.986568, 0.5, -4.446783, -19.486568, 0.5, -4.446783, -19.236568, 0.5, -4.946783, -17.486568, 0.5, -4.946783, -17.236568, 0.5, -9.696783, -25.236568, 0.5, -9.946783, -34.98657, 0.5, -12.446783, -2.2365685, 1, -12.946783, -4.2365685, 1.5, -12.946783, -2.2365685, 1, -12.696783, -5.2365685, 0.5, -4.696783, -5.4865685, 0.5, -4.196783, -4.9865685, 0.5, -3.946783, -4.2365685, 0.5, -4.946783, 15.763432, 0.5, -9.946783, 1.2634315, 1, -12.946783, -5.2365685, 0.5, -6.946783, -5.2365685, 0.5, -6.196783, -4.2365685, 0.5, -5.946783, -4.2365685, 0.5, -7.196783, -2.4865685, 0.75, -10.946783, -1.9865685, 1, -11.446783, 14.763432, 0.75, 8.803217, 16.013432, 0.5, 8.303217, 7.2634315, 0.5, 9.803217, 12.013432, 0.5, 9.803217, -2.2365685, 1.5, -13.446783, 1.2634315, 1.5, -13.446783, 14.763432, 0.5, 9.803217, -4.9865685, 0.5, -1.6967831, -4.2365685, 0.5, -10.946783, 7.5134315, 0.25, 10.553217, 11.763432, 0.25, 10.553217, -2.4865685, 0.5, 9.803217, 2.73843, 0.5, -11.471783, -15.486568, 0.75, -12.946783, -15.736568, 0.5, -11.196783, -15.236568, 0.5, -10.946783, -8.736568, 0.5, -11.196783, -7.2365685, 0.5, -12.946783, -15.486568, 0.5, -4.696783, -15.736568, 0.5, -3.196783, -15.236568, 0.5, -2.446783, -8.986568, 0.5, -3.696783, -8.986568, 0.5, -5.696783, -9.486568, 0.5, -6.196783, -7.7365685, 0.5, -11.196783, -9.736568, 0.5, -9.446783, -15.236568, 0.5, -9.946783, -8.736568, 0.5, -2.446783, -5.7365685, 0.5, -4.946783, -7.7365685, 0.5, -5.696783, -7.9865685, 0.5, -4.196783, -5.7365685, 1, -5.946783, -6.4865685, 0.5, -7.446783, -6.9865685, 0.5, -6.946783, -7.7365685, 1, -6.696783, -6.2365685, 0.5, -12.946783, -7.2365685, 0.5, -9.946783, -7.9865685, 0.5, -9.696783, -8.236568, 0.5, -8.446783, -6.9865685, 0.5, -7.696783, -40.48657, 1.25, -10.446783, -39.48657, 0.5, -3.696783, -39.26157, 0.5, -9.971783, -39.48657, 1, -3.196783, -25.236568, 0.5, -2.946783, -36.23135, 0.5, -5.424015, -41.23657, 1.5, -10.446783, -41.23657, 0.5, -3.446783, -41.23657, 1.25, -6.2467823, -41.23657, 0.5, -4.8467827, -23.986568, 0.5, 0.053216934, -24.736568, 0.5, 0.30321693, -24.736568, 0.5, 0.55321693, -22.486568, 0.5, 9.803217, -22.236568, 0.5, 10.303217, -17.986568, 0.5, 10.303217, -17.736568, 0.5, 9.803217, -7.9865685, 6, -3.696783, -7.7365685, 5.75, -2.946783, -7.7365685, 5.75, -6.696783, -8.236568, 5.75, -11.196783, -7.2365685, 6, -6.946783, -7.4865685, 5.75, -11.446783, -19.236568, 0.5, -3.446783, -19.486568, 0.5, -2.946783, -19.236568, 0.5, -1.6967831, -24.736568, 0.5, 9.803217, -16.736568, 0.5, -1.6967831, -11.799068, 6, -11.446783, -16.111568, 2.5, -11.446783, -12.361568, 5.5, -11.196783, -16.486568, 0.5, 9.803217, -18.017818, 1, -2.946783, -12.142818, 5.75, -2.946783, -12.205318, 5.75, -3.603033, -25.236568, 0.5, 0.053216934, -41.23657, 0.5, 4.303217, -40.73657, 0.5, 3.803217, -40.73657, 1, 2.303217, -41.23657, 0.5, 1.5532169, -39.48657, 1.25, -2.696783, -35.211567, 0.5, -1.8717823, -40.23657, 1.25, 1.5532169, -39.73657, 1.5, 2.553217, -40.23657, 1.5, -2.696783, -37.009296, 0.5, 2.189581, -39.25653, 1.5, 0.5611782, -37.72152, 0.5, 0.57216644, -8.986568, 0.5, -1.9467831, -6.7365685, 1.5, -2.446783, -8.986568, 0.5, -0.94678307, -15.486568, 0.5, -1.6967831, -8.236568, 0.5, -0.69678307, -8.236568, 0.5, 9.803217, -5.7365685, 1, -1.4467831, -5.7365685, 0.5, -0.94678307, -7.2365685, 0.5, 9.803217, -6.9865685, 0.5, 10.303217, -2.9865685, 0.5, 10.303217, 16.263432, 0.5, 8.553217, 33.01343, 0.5, 9.803217, 35.26343, 0.5, 9.803217, 35.26343, 0.5, 0.30321693, -39.73657, 1.5, 4.303217, -41.73657, 1, 7.553217, -41.73657, 0.5, 12.053217, -25.236568, 0.5, 12.053217, -25.236568, 0.5, 10.053217, -37.100204, 0.5, 5.348671, -41.0699, 1.5, 6.469883, -40.741543, 0.5, 8.050192, -37.75653, 0.5, 3.5611782, 21.263432, 2.25, 27.053217, 21.763432, 2.5, 27.553217, 22.263432, 2.75, 27.303217, 22.263432, 2.75, 23.803217, 19.763432, 0.75, 24.053217, 15.763432, 0.5, 9.803217, 15.013432, 0.5, 9.803217, 15.263432, 0.5, 19.553217, 28.513432, 0.5, 19.553217, 32.51343, 0.5, 19.553217, 32.51343, 0.5, 10.053217, 19.513432, 0.5, 27.303217, 19.513432, 0.5, 19.803217, 19.763432, 0.5, 20.053217, 28.263432, 0.5, 20.053217, -17.486568, -0.5, 19.053217, -16.986568, -0.5, 15.803217, -17.736568, -0.25, 15.303217, -22.486568, -0.25, 15.303217, -23.236568, -0.25, 15.803217, -22.986568, -0.25, 19.053217, -17.486568, -0.25, 11.053217, -22.486568, -0.25, 14.553217, -22.319902, -0.25, 11.719883, -21.261568, -0.25, 12.528217, -23.236568, -0.25, 14.053217, -22.569902, -0.25, 11.553217, -2.4865685, -0.5, 14.803217, -2.2365685, -0.5, 11.303217, -2.9865685, 0, 11.053217, -2.9865685, -0.5, 15.053217, -7.2365685, 0, 11.053217, -7.9865685, -0.5, 11.303217, -7.7365685, -0.5, 16.053217, -4.726555, -0.5, 12.539204, -2.9865685, -0.5, 15.803217, 12.013432, -0.25, 15.303217, 12.513432, -0.25, 12.303217, 6.5134315, -0.25, 12.303217, 6.7634315, -0.25, 15.553217, 10.273445, -0.25, 12.539204, -41.73657, 0.5, 26.803217, -25.236568, 0.5, 26.803217, 6.2634315, -0.25, 16.053217, 6.2634315, -0.25, 17.303217, 6.5134315, -0.25, 19.053217, 7.2634315, -0.25, 19.303217, 12.513432, -0.25, 15.553217, 6.5134315, -0.25, 22.803217, 7.0134315, -0.25, 24.053217, 12.013432, -0.25, 24.053217, -3.7365685, -0.25, 19.553217, -3.7365685, 0.5, 21.053217, -3.4865685, -0.25, 19.553217, -3.7365685, 0.5, 20.303217, -3.6115685, 0.5, 20.303217, -2.4865685, -0.5, 19.553217, -2.4865685, -0.5, 20.553217, -2.2365685, -0.5, 20.553217, -1.9865685, -0.5, 16.053217, -8.486568, -0.5, 18.803217, -8.486568, -0.5, 19.803217, -7.7365685, -0.5, 20.553217, -4.7365685, -0.5, 20.553217, -4.7365685, -0.5, 19.553217, -22.736568, -0.25, 20.303217, -23.486568, -0.25, 23.053217, -22.736568, -0.25, 23.553217, -17.486568, -0.25, 24.053217, -22.736568, -0.25, 24.303217, -2.7365685, -0.5, 22.053217, -1.9865685, -0.5, 24.303217, -4.4865685, -0.75, 22.053217, -8.486568, -0.75, 23.053217, -8.486568, -0.75, 24.803217, -7.7365685, -0.75, 25.303217, -2.7365685, -0.5, 25.303217, 25.763432, 2.75, 24.053217, 25.763432, 2.75, 27.303217, 28.263432, 0.75, 27.553217, 28.263432, 0.75, 23.803217, -23.486568, -0.25, 26.803217, -23.486568, -0.25, 27.553217, -22.986568, -0.25, 27.803217, -23.236568, -0.25, 24.803217, -16.986568, -0.25, 27.553217, -16.986568, -0.25, 24.303217, -17.986568, -0.25, 28.053217, -23.236568, -0.5, 28.803217, -17.986568, -0.25, 29.053217, 6.2634315, -0.25, 25.553217, 6.2634315, -0.5, 27.553217, 6.7634315, -0.5, 27.803217, 12.263432, -0.5, 27.803217, 6.5134315, -0.25, 32.803215, 12.513432, -0.5, 32.803215, 12.763432, -0.5, 24.553217, 12.763432, -0.5, 31.053217, -7.4865685, -0.5, 33.803215, -8.736568, -1, 33.053215, -8.736568, -1.25, 35.553215, -6.4865685, -0.75, 33.553215, -2.9865685, -0.5, 35.553215, -4.1532364, -0.25, 34.88655, -5.9865685, -0.75, 30.803217, -8.236568, -1, 30.803217, -6.7365685, -0.75, 32.053215, -5.7365685, -0.5, 31.803217, -2.7365685, -0.25, 32.053215, -8.236568, -0.75, 26.053217, -2.7365685, -0.5, 30.553217, -24.986568, 0.75, 34.303215, -24.236568, 0.75, 34.053215, -24.236568, 0.75, 30.053217, -24.986568, 0.75, 29.803217, -41.73657, 0.5, 41.553215, -25.236568, 0.5, 41.553215, -25.236568, 0.5, 35.553215, 19.763432, 0.5, 37.803215, 19.763432, 0.5, 28.053217, 19.513432, 0.5, 37.303215, 15.513432, 0.5, 37.553215, -17.986568, -0.25, 37.053215, -17.486568, -0.25, 35.053215, -17.986568, -0.25, 33.803215, -23.736568, 0.25, 34.053215, -23.486568, -0.25, 37.053215, -22.761568, -0.25, 35.028214, -23.236568, 0, 29.803217, -22.741545, -0.5, 32.050194, 28.263432, 0.5, 37.303215, 28.263432, 0.5, 37.803215, 32.51343, 0.5, 37.803215)
+polygons = [PackedInt32Array(2, 1, 3), PackedInt32Array(3, 1, 0), PackedInt32Array(5, 4, 2), PackedInt32Array(0, 6, 3), PackedInt32Array(3, 6, 2), PackedInt32Array(2, 6, 5), PackedInt32Array(5, 6, 7), PackedInt32Array(8, 4, 5), PackedInt32Array(10, 12, 13), PackedInt32Array(13, 12, 11), PackedInt32Array(11, 12, 9), PackedInt32Array(11, 9, 8), PackedInt32Array(11, 8, 5), PackedInt32Array(17, 16, 14), PackedInt32Array(14, 16, 15), PackedInt32Array(15, 18, 14), PackedInt32Array(21, 20, 19), PackedInt32Array(21, 19, 22), PackedInt32Array(22, 19, 18), PackedInt32Array(23, 22, 24), PackedInt32Array(24, 22, 18), PackedInt32Array(24, 18, 15), PackedInt32Array(27, 26, 25), PackedInt32Array(29, 28, 30), PackedInt32Array(30, 28, 31), PackedInt32Array(25, 29, 30), PackedInt32Array(27, 25, 32), PackedInt32Array(32, 25, 30), PackedInt32Array(35, 34, 33), PackedInt32Array(36, 27, 32), PackedInt32Array(37, 36, 32), PackedInt32Array(38, 36, 37), PackedInt32Array(23, 24, 34), PackedInt32Array(34, 24, 33), PackedInt32Array(40, 39, 37), PackedInt32Array(37, 39, 38), PackedInt32Array(43, 42, 41), PackedInt32Array(39, 40, 44), PackedInt32Array(31, 45, 44), PackedInt32Array(44, 45, 39), PackedInt32Array(46, 33, 47), PackedInt32Array(47, 33, 43), PackedInt32Array(46, 35, 33), PackedInt32Array(35, 49, 50), PackedInt32Array(50, 49, 51), PackedInt32Array(51, 49, 48), PackedInt32Array(51, 48, 52), PackedInt32Array(52, 48, 45), PackedInt32Array(52, 45, 31), PackedInt32Array(52, 31, 28), PackedInt32Array(53, 47, 41), PackedInt32Array(41, 47, 43), PackedInt32Array(35, 46, 49), PackedInt32Array(49, 46, 55), PackedInt32Array(49, 55, 48), PackedInt32Array(48, 55, 54), PackedInt32Array(48, 54, 45), PackedInt32Array(58, 57, 56), PackedInt32Array(60, 59, 62), PackedInt32Array(62, 59, 61), PackedInt32Array(61, 59, 56), PackedInt32Array(56, 59, 58), PackedInt32Array(63, 58, 64), PackedInt32Array(64, 58, 59), PackedInt32Array(64, 59, 65), PackedInt32Array(66, 61, 67), PackedInt32Array(67, 61, 68), PackedInt32Array(69, 64, 70), PackedInt32Array(70, 64, 71), PackedInt32Array(71, 64, 65), PackedInt32Array(56, 68, 61), PackedInt32Array(73, 72, 74), PackedInt32Array(74, 72, 65), PackedInt32Array(65, 72, 71), PackedInt32Array(74, 65, 75), PackedInt32Array(75, 65, 76), PackedInt32Array(70, 77, 69), PackedInt32Array(69, 77, 10), PackedInt32Array(10, 77, 12), PackedInt32Array(12, 77, 9), PackedInt32Array(9, 77, 78), PackedInt32Array(81, 80, 79), PackedInt32Array(83, 82, 84), PackedInt32Array(84, 82, 85), PackedInt32Array(21, 86, 20), PackedInt32Array(20, 86, 87), PackedInt32Array(88, 91, 89), PackedInt32Array(89, 91, 90), PackedInt32Array(90, 91, 92), PackedInt32Array(93, 81, 79), PackedInt32Array(95, 94, 41), PackedInt32Array(41, 94, 97), PackedInt32Array(41, 97, 96), PackedInt32Array(79, 98, 93), PackedInt32Array(93, 98, 87), PackedInt32Array(87, 98, 99), PackedInt32Array(94, 100, 97), PackedInt32Array(101, 84, 85), PackedInt32Array(85, 90, 92), PackedInt32Array(87, 86, 53), PackedInt32Array(91, 102, 92), PackedInt32Array(93, 87, 92), PackedInt32Array(92, 87, 85), PackedInt32Array(85, 87, 101), PackedInt32Array(103, 96, 104), PackedInt32Array(104, 96, 97), PackedInt32Array(53, 106, 87), PackedInt32Array(87, 106, 101), PackedInt32Array(101, 96, 105), PackedInt32Array(96, 53, 41), PackedInt32Array(53, 96, 106), PackedInt32Array(106, 96, 101), PackedInt32Array(108, 107, 109), PackedInt32Array(109, 107, 110), PackedInt32Array(110, 107, 111), PackedInt32Array(113, 112, 114), PackedInt32Array(114, 112, 115), PackedInt32Array(115, 112, 116), PackedInt32Array(116, 112, 117), PackedInt32Array(118, 110, 111), PackedInt32Array(120, 109, 119), PackedInt32Array(119, 109, 110), PackedInt32Array(75, 76, 112), PackedInt32Array(112, 76, 120), PackedInt32Array(112, 120, 119), PackedInt32Array(112, 119, 117), PackedInt32Array(115, 121, 114), PackedInt32Array(82, 83, 122), PackedInt32Array(122, 83, 123), PackedInt32Array(123, 83, 124), PackedInt32Array(89, 125, 88), PackedInt32Array(88, 125, 126), PackedInt32Array(126, 125, 127), PackedInt32Array(128, 127, 123), PackedInt32Array(123, 127, 125), PackedInt32Array(123, 125, 122), PackedInt32Array(111, 129, 118), PackedInt32Array(118, 129, 130), PackedInt32Array(131, 130, 132), PackedInt32Array(132, 130, 133), PackedInt32Array(123, 124, 116), PackedInt32Array(116, 124, 115), PackedInt32Array(126, 127, 133), PackedInt32Array(133, 130, 126), PackedInt32Array(126, 130, 129), PackedInt32Array(135, 136, 78), PackedInt32Array(78, 136, 1), PackedInt32Array(1, 136, 0), PackedInt32Array(0, 136, 134), PackedInt32Array(134, 136, 135), PackedInt32Array(138, 139, 77), PackedInt32Array(77, 139, 78), PackedInt32Array(78, 139, 135), PackedInt32Array(135, 139, 137), PackedInt32Array(137, 139, 138), PackedInt32Array(141, 143, 135), PackedInt32Array(135, 143, 142), PackedInt32Array(135, 142, 134), PackedInt32Array(134, 142, 140), PackedInt32Array(146, 145, 144), PackedInt32Array(148, 147, 149), PackedInt32Array(149, 147, 150), PackedInt32Array(152, 151, 153), PackedInt32Array(153, 151, 154), PackedInt32Array(153, 154, 155), PackedInt32Array(155, 154, 156), PackedInt32Array(157, 158, 73), PackedInt32Array(73, 158, 72), PackedInt32Array(72, 158, 144), PackedInt32Array(144, 158, 159), PackedInt32Array(147, 160, 146), PackedInt32Array(144, 159, 146), PackedInt32Array(146, 159, 161), PackedInt32Array(146, 161, 147), PackedInt32Array(147, 161, 150), PackedInt32Array(60, 163, 59), PackedInt32Array(59, 163, 164), PackedInt32Array(164, 163, 162), PackedInt32Array(164, 162, 154), PackedInt32Array(154, 162, 156), PackedInt32Array(161, 165, 150), PackedInt32Array(158, 157, 166), PackedInt32Array(166, 157, 168), PackedInt32Array(166, 168, 167), PackedInt32Array(167, 168, 151), PackedInt32Array(167, 151, 152), PackedInt32Array(169, 145, 146), PackedInt32Array(171, 170, 172), PackedInt32Array(172, 170, 173), PackedInt32Array(174, 137, 175), PackedInt32Array(175, 137, 138), PackedInt32Array(175, 138, 169), PackedInt32Array(173, 176, 172), PackedInt32Array(172, 176, 177), PackedInt32Array(146, 179, 169), PackedInt32Array(169, 179, 175), PackedInt32Array(175, 181, 174), PackedInt32Array(174, 180, 178), PackedInt32Array(178, 180, 176), PackedInt32Array(176, 180, 177), PackedInt32Array(177, 181, 179), PackedInt32Array(179, 181, 175), PackedInt32Array(181, 180, 174), PackedInt32Array(180, 181, 177), PackedInt32Array(121, 183, 182), PackedInt32Array(114, 121, 182), PackedInt32Array(114, 182, 185), PackedInt32Array(185, 182, 184), PackedInt32Array(184, 186, 185), PackedInt32Array(185, 186, 161), PackedInt32Array(161, 186, 187), PackedInt32Array(161, 187, 165), PackedInt32Array(189, 188, 101), PackedInt32Array(191, 190, 192), PackedInt32Array(192, 190, 105), PackedInt32Array(105, 190, 189), PackedInt32Array(105, 189, 101), PackedInt32Array(187, 186, 190), PackedInt32Array(190, 186, 189), PackedInt32Array(193, 95, 41), PackedInt32Array(196, 195, 42), PackedInt32Array(42, 195, 194), PackedInt32Array(42, 194, 41), PackedInt32Array(41, 194, 193), PackedInt32Array(200, 202, 201), PackedInt32Array(202, 203, 197), PackedInt32Array(203, 204, 198), PackedInt32Array(198, 204, 199), PackedInt32Array(199, 202, 200), PackedInt32Array(202, 204, 203), PackedInt32Array(204, 202, 199), PackedInt32Array(177, 205, 197), PackedInt32Array(197, 205, 202), PackedInt32Array(202, 146, 201), PackedInt32Array(201, 146, 160), PackedInt32Array(146, 202, 179), PackedInt32Array(179, 205, 177), PackedInt32Array(205, 179, 202), PackedInt32Array(207, 206, 208), PackedInt32Array(208, 206, 209), PackedInt32Array(209, 206, 210), PackedInt32Array(213, 212, 211), PackedInt32Array(216, 215, 214), PackedInt32Array(210, 206, 217), PackedInt32Array(219, 210, 218), PackedInt32Array(218, 210, 217), PackedInt32Array(211, 193, 213), PackedInt32Array(213, 193, 218), PackedInt32Array(218, 193, 214), PackedInt32Array(214, 193, 216), PackedInt32Array(219, 218, 220), PackedInt32Array(220, 218, 214), PackedInt32Array(216, 193, 194), PackedInt32Array(225, 224, 226), PackedInt32Array(226, 224, 223), PackedInt32Array(226, 223, 222), PackedInt32Array(226, 222, 221), PackedInt32Array(224, 228, 223), PackedInt32Array(223, 230, 227), PackedInt32Array(227, 230, 149), PackedInt32Array(149, 230, 148), PackedInt32Array(148, 230, 229), PackedInt32Array(229, 230, 228), PackedInt32Array(228, 230, 223), PackedInt32Array(148, 229, 232), PackedInt32Array(232, 229, 231), PackedInt32Array(231, 229, 228), PackedInt32Array(235, 234, 233), PackedInt32Array(238, 240, 239), PackedInt32Array(239, 240, 236), PackedInt32Array(236, 240, 233), PackedInt32Array(233, 240, 235), PackedInt32Array(235, 240, 237), PackedInt32Array(237, 240, 238), PackedInt32Array(192, 235, 191), PackedInt32Array(191, 235, 237), PackedInt32Array(236, 241, 239), PackedInt32Array(244, 246, 245), PackedInt32Array(245, 246, 242), PackedInt32Array(242, 246, 243), PackedInt32Array(243, 246, 104), PackedInt32Array(104, 246, 103), PackedInt32Array(103, 246, 244), PackedInt32Array(199, 200, 247), PackedInt32Array(247, 200, 248), PackedInt32Array(250, 249, 245), PackedInt32Array(251, 250, 252), PackedInt32Array(252, 250, 245), PackedInt32Array(252, 245, 242), PackedInt32Array(252, 242, 253), PackedInt32Array(254, 252, 255), PackedInt32Array(255, 252, 256), PackedInt32Array(256, 252, 253), PackedInt32Array(258, 260, 261), PackedInt32Array(261, 260, 257), PackedInt32Array(261, 257, 259), PackedInt32Array(259, 257, 241), PackedInt32Array(263, 262, 264), PackedInt32Array(264, 262, 265), PackedInt32Array(267, 266, 268), PackedInt32Array(268, 266, 270), PackedInt32Array(268, 270, 269), PackedInt32Array(262, 259, 265), PackedInt32Array(265, 259, 241), PackedInt32Array(257, 270, 241), PackedInt32Array(241, 270, 239), PackedInt32Array(239, 270, 266), PackedInt32Array(272, 271, 273), PackedInt32Array(273, 271, 274), PackedInt32Array(274, 271, 221), PackedInt32Array(274, 275, 273), PackedInt32Array(271, 226, 221), PackedInt32Array(263, 264, 276), PackedInt32Array(276, 264, 277), PackedInt32Array(268, 269, 278), PackedInt32Array(280, 279, 281), PackedInt32Array(281, 279, 268), PackedInt32Array(281, 268, 278), PackedInt32Array(281, 278, 282), PackedInt32Array(277, 282, 276), PackedInt32Array(276, 282, 278), PackedInt32Array(283, 286, 284), PackedInt32Array(284, 286, 285), PackedInt32Array(288, 287, 289), PackedInt32Array(289, 287, 290), PackedInt32Array(289, 290, 275), PackedInt32Array(292, 291, 274), PackedInt32Array(274, 291, 293), PackedInt32Array(274, 293, 275), PackedInt32Array(275, 293, 289), PackedInt32Array(293, 295, 289), PackedInt32Array(289, 295, 294), PackedInt32Array(297, 296, 298), PackedInt32Array(298, 296, 255), PackedInt32Array(256, 299, 255), PackedInt32Array(255, 299, 298), PackedInt32Array(298, 299, 301), PackedInt32Array(298, 301, 300), PackedInt32Array(256, 302, 299), PackedInt32Array(299, 303, 301), PackedInt32Array(306, 305, 304), PackedInt32Array(304, 307, 306), PackedInt32Array(306, 307, 309), PackedInt32Array(306, 309, 308), PackedInt32Array(313, 312, 310), PackedInt32Array(310, 312, 311), PackedInt32Array(312, 313, 307), PackedInt32Array(307, 313, 309), PackedInt32Array(309, 313, 308), PackedInt32Array(308, 313, 314), PackedInt32Array(310, 311, 316), PackedInt32Array(316, 311, 315), PackedInt32Array(316, 315, 281), PackedInt32Array(316, 281, 282), PackedInt32Array(318, 317, 319), PackedInt32Array(319, 317, 320), PackedInt32Array(323, 322, 321), PackedInt32Array(317, 323, 320), PackedInt32Array(320, 323, 248), PackedInt32Array(248, 323, 247), PackedInt32Array(247, 323, 321), PackedInt32Array(326, 325, 324), PackedInt32Array(326, 324, 327), PackedInt32Array(331, 333, 332), PackedInt32Array(332, 333, 328), PackedInt32Array(328, 333, 329), PackedInt32Array(329, 333, 330), PackedInt32Array(330, 333, 331), PackedInt32Array(295, 335, 334), PackedInt32Array(334, 335, 319), PackedInt32Array(319, 335, 318), PackedInt32Array(318, 335, 331), PackedInt32Array(331, 335, 330), PackedInt32Array(330, 335, 295), PackedInt32Array(334, 294, 295), PackedInt32Array(338, 337, 336)]
+agent_height = 1.0
+agent_max_climb = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_wrgyb"]
+size = Vector3(1, 1, 1.0057068)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_sf4n2"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sf4n2"]
+size = Vector3(1, 1, 1.2943115)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ktyio"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4di0f"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wpdqf"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7bkud"]
+size = Vector3(1, 1, 0.9968872)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_sf4n2"]
 _surfaces = [{
@@ -199,26 +226,6 @@ _surfaces = [{
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_50k4n"]
 points = PackedVector3Array(2.5, 16, 9, -2.5, 16, 9, 2.5, -16, 9, 2.5, 16, -9, -2.5, 16, -9, -2.5, -16, 9, 2.5, -16, -9, -2.5, -16, -9)
-
-[sub_resource type="BoxMesh" id="BoxMesh_wrgyb"]
-size = Vector3(1, 1, 1.0057068)
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_sf4n2"]
-points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_sf4n2"]
-size = Vector3(1, 1, 1.2943115)
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ktyio"]
-points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_4di0f"]
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wpdqf"]
-points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_7bkud"]
-size = Vector3(1, 1, 0.9968872)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_hy20q"]
 render_priority = 0
@@ -457,6 +464,343 @@ shader_parameter/clear_background_fog = 0.0
 [node name="Environment" type="Node3D" unique_id=1205727231]
 script = ExtResource("1_aqb1p")
 
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=26677483]
+navigation_mesh = SubResource("NavigationMesh_nkjae")
+
+[node name="Stairs&Scaffolds" type="Node3D" parent="NavigationRegion3D" unique_id=1788783718]
+
+[node name="staircase" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1300752296 instance=ExtResource("49_civ51")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.13979, 2.3841858e-07, -11.425974)
+
+[node name="staircase2" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=167473139 instance=ExtResource("49_civ51")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -18.782, 0.006, -11.19)
+
+[node name="staircase3" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1477320576 instance=ExtResource("49_civ51")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -18.782, 0.006, -3.1506503)
+
+[node name="scaffold_tri" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=654935682 instance=ExtResource("60_c5bhp")]
+transform = Transform3D(0.8660254, 0.5, 0, -0.38701144, 0.6703235, -0.45074347, -0.3165788, 0.54833055, 0.55102515, -5.850555, 1.8185467, -3.5341992)
+
+[node name="scaffold03" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=920797883 instance=ExtResource("60_yl46b")]
+transform = Transform3D(1, 0, 0, 0, 0.97722346, -0.21221325, 0, 0.21221322, 0.9772235, -5.243022, 1.0960199, -10.801029)
+
+[node name="scaffold04" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=2011073614 instance=ExtResource("60_yl46b")]
+transform = Transform3D(0.2, 0, 0, 0, -0.031583827, -0.49924353, 0, 0.12632708, -0.124818996, -5.678159, 2.3834004, -7.701822)
+
+[node name="scaffold07" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1892060614 instance=ExtResource("60_yl46b")]
+transform = Transform3D(0.15127976, 0, -0.3366122, -0.12691563, -0.031583827, -0.37762722, -0.031730976, 0.12632707, -0.09441293, -4.729139, 1.3987277, -5.4429855)
+
+[node name="scaffold05" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=774486247 instance=ExtResource("60_yl46b")]
+transform = Transform3D(0.12806118, -0.022072444, 0.3855376, 0.14903662, -0.0129550025, -0.3393324, 0.037261575, 0.12767555, 0.03222, -9.101131, 1.5826695, -6.5520086)
+
+[node name="scaffold06" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=727340415 instance=ExtResource("60_yl46b")]
+transform = Transform3D(0.12806118, 0.006789658, 0.39437082, 0.14903663, -0.03700183, -0.31045812, 0.037261575, 0.12466289, -0.11362773, -8.869663, 1.4943426, -10.251952)
+
+[node name="dock_stairs5" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1834973794 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20.003286, 0.10999935, 25.82258)
+
+[node name="dock_stairs6" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1989335117 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 21.270042, 1.1577443, 25.82258)
+
+[node name="dock_stairs7" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=13784756 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 27.953028, 0.10999936, 25.349148)
+
+[node name="dock_stairs8" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1890184397 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 26.669296, 1.1603264, 25.349148)
+
+[node name="dock_lower01" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=520017101 instance=ExtResource("72_7kwc2")]
+transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494, 27.67576)
+
+[node name="dock_lower04" parent="NavigationRegion3D/Stairs&Scaffolds" unique_id=1007050224 instance=ExtResource("73_ok71q")]
+transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494, 23.790539)
+
+[node name="Platforms" type="Node3D" parent="NavigationRegion3D" unique_id=1694696172]
+
+[node name="upper_platform_T" parent="NavigationRegion3D/Platforms" unique_id=126797184 instance=ExtResource("50_tv3gr")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.235771, 5, -11.312407)
+
+[node name="upper_platform_T2" parent="NavigationRegion3D/Platforms" unique_id=1989893068 instance=ExtResource("50_tv3gr")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.273, 5, -11.312)
+
+[node name="upper_platform_Corner" parent="NavigationRegion3D/Platforms" unique_id=39580940 instance=ExtResource("53_344kp")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, -10.772121, 5, -3.274541)
+
+[node name="upper_platform_Corner_opposite2" parent="NavigationRegion3D/Platforms" unique_id=475922178 instance=ExtResource("53_7gntx")]
+transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, -10.777598, 5, -11.312)
+
+[node name="upper_platform2x3" parent="NavigationRegion3D/Platforms" unique_id=1857314086 instance=ExtResource("52_7gntx")]
+transform = Transform3D(-0.94234717, 0.3346368, -8.23826e-08, 0.32091194, 0.90369743, -0.28345442, -0.09485421, -0.2671125, -0.9589857, -3.136221, 0.08715153, -12.404073)
+
+[node name="upper_platform2x4" parent="NavigationRegion3D/Platforms" unique_id=1599467011 instance=ExtResource("52_7gntx")]
+transform = Transform3D(0.8826924, -0.44856915, 0.14014143, 0.468282, 0.86464924, -0.18191665, -0.039570983, 0.2262022, 0.9732766, -7.839653, -0.2395432, -2.615103)
+
+[node name="upper_platform2x5" parent="NavigationRegion3D/Platforms" unique_id=920343462 instance=ExtResource("52_7gntx")]
+transform = Transform3D(0.67466635, -0.6938561, 0.25177142, 0.737901, 0.6256556, -0.2530952, 0.018089492, 0.35653725, 0.9341063, -8.569068, 0.87583375, -8.290014)
+
+[node name="upper_platform_T_opposite" parent="NavigationRegion3D/Platforms" unique_id=1059412578 instance=ExtResource("51_c2dys")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 1.273, 5, -3.362)
+
+[node name="upper_platform4x2" parent="NavigationRegion3D/Platforms" unique_id=88797982 instance=ExtResource("51_0pefu")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.176, 4.967, -11.419)
+
+[node name="upper_platform4x3" parent="NavigationRegion3D/Platforms" unique_id=450283476 instance=ExtResource("51_0pefu")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.175944, 4.966777, -3.4786463)
+
+[node name="upper_platform2x2" parent="NavigationRegion3D/Platforms" unique_id=74116679 instance=ExtResource("52_7gntx")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 8.158084, 4.9677024, -8.336)
+
+[node name="upper_platform_broken_single" parent="NavigationRegion3D/Platforms" unique_id=1449442049 instance=ExtResource("53_j4lqa")]
+transform = Transform3D(-2.2720795e-07, 0, 1, 0, 1, 0, -1.0395824, 0, -2.1855693e-07, -1.8029872, 5.003002, -6.3300486)
+
+[node name="upper_platform_broken_single2" parent="NavigationRegion3D/Platforms" unique_id=856602562 instance=ExtResource("53_j4lqa")]
+transform = Transform3D(3.180911e-07, 0, -1, 0, 1, 0, 1.0395824, 0, 3.059797e-07, -7.802987, 5.003002, -8.330049)
+
+[node name="upper_platform_Corner_opposite" parent="NavigationRegion3D/Platforms" unique_id=523299035 instance=ExtResource("53_7gntx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.154203, 4.999786, -6.336157)
+
+[node name="Dock" type="Node3D" parent="NavigationRegion3D" unique_id=1104138544]
+
+[node name="dock_main01" parent="NavigationRegion3D/Dock" unique_id=1427265577 instance=ExtResource("12_pdpkf")]
+transform = Transform3D(-4.371139e-08, 0, 0.9652165, 0, 1, 0, -1, 0, -4.2190955e-08, 9.447975, -4.2044225, 12.925045)
+
+[node name="dock_main02" parent="NavigationRegion3D/Dock" unique_id=1940472545 instance=ExtResource("13_ie4ph")]
+transform = Transform3D(-0.046368636, 0, 0.9989244, 0, 1, 0, -0.9989244, 0, -0.046368636, 9.447975, -4.237457, 17.079905)
+
+[node name="dock_main03" parent="NavigationRegion3D/Dock" unique_id=1501521294 instance=ExtResource("14_bvmin")]
+transform = Transform3D(-8.149553e-05, -0.0072696884, 0.90925556, 0.011203308, 0.99991083, 0.0066105947, -0.99993724, 0.011203604, -3.974338e-08, 9.447975, -4.325334, 21.69135)
+
+[node name="dock_main04" parent="NavigationRegion3D/Dock" unique_id=341933934 instance=ExtResource("15_sr1ho")]
+transform = Transform3D(0.0757657, 0, 0.9971256, 0, 1, 0, -0.9971256, 0, 0.0757657, 9.447975, -4.3960056, 26.223475)
+
+[node name="dock_main05" parent="NavigationRegion3D/Dock" unique_id=1581986209 instance=ExtResource("16_bvmin")]
+transform = Transform3D(-4.3701913e-08, 0.02082198, 0.9997832, 9.101576e-10, 0.9997832, -0.02082198, -1, 0, -4.371139e-08, 9.447975, -4.3057647, 30.811495)
+
+[node name="dock_stairs" parent="NavigationRegion3D/Dock" unique_id=863793928 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, 9.90569, -0.94916254, 10.994451)
+
+[node name="dock_main06" parent="NavigationRegion3D/Dock" unique_id=800784310 instance=ExtResource("12_pdpkf")]
+transform = Transform3D(-4.87545e-08, -0.10523839, 0.9938975, 0.08110923, 0.9871309, 0.105405726, -1.1187243, 0.07156853, 0.0076420354, -5.3855033, -4.71367, 33.38726)
+
+[node name="dock_main07" parent="NavigationRegion3D/Dock" unique_id=442932611 instance=ExtResource("13_ie4ph")]
+transform = Transform3D(-4.903722e-08, 0, 0.937012, 0, 1, 0, -1.1218408, 0, -4.0958096e-08, -5.1769414, -4.413946, 12.914996)
+
+[node name="dock_main08" parent="NavigationRegion3D/Dock" unique_id=488436224 instance=ExtResource("14_bvmin")]
+transform = Transform3D(-4.903722e-08, 0, 1.0458329, 0, 1, 0, -1.1218408, 0, -4.5714806e-08, -5.1769414, -4.5415196, 18.088306)
+
+[node name="dock_main09" parent="NavigationRegion3D/Dock" unique_id=284861156 instance=ExtResource("15_sr1ho")]
+transform = Transform3D(0.043360624, -0.019055942, 0.996547, 0.0008264276, 0.99981844, 0.018993594, -1.1209507, 0, 0.038562436, -5.1769414, -4.6549706, 23.094873)
+
+[node name="dock_main10" parent="NavigationRegion3D/Dock" unique_id=2084921772 instance=ExtResource("16_bvmin")]
+transform = Transform3D(-0.056754593, -0.08421361, 0.89554626, 0.015255594, 1.000155, 0.076189965, -1.1262219, 0.017791755, -0.04409791, -5.1769414, -4.6265883, 28.319656)
+
+[node name="dock_stairs2" parent="NavigationRegion3D/Dock" unique_id=2007327574 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -4.7192264, -0.95521235, 10.994451)
+
+[node name="dock_main11" parent="NavigationRegion3D/Dock" unique_id=354248177 instance=ExtResource("12_pdpkf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.697645, -4.228898, 35.223682)
+
+[node name="dock_main12" parent="NavigationRegion3D/Dock" unique_id=1410525572 instance=ExtResource("13_ie4ph")]
+transform = Transform3D(-4.3657145e-08, 0.04980403, 0.99875903, 2.1770035e-09, 0.99875903, -0.04980403, -1, 0, -4.371139e-08, -20.273123, -4.3044605, 17.079905)
+
+[node name="dock_main13" parent="NavigationRegion3D/Dock" unique_id=1853698049 instance=ExtResource("14_bvmin")]
+transform = Transform3D(-4.3706358e-08, -0.015171523, 0.9998849, -6.6316835e-10, 0.9998849, 0.015171523, -1, 0, -4.371139e-08, -20.273123, -4.2451277, 21.69135)
+
+[node name="dock_main16" parent="NavigationRegion3D/Dock" unique_id=1320812241 instance=ExtResource("14_bvmin")]
+transform = Transform3D(-4.371139e-08, 0, 0.9213436, 0, 1, 0, -1, 0, -4.027321e-08, -20.273123, -4.2492356, 12.821286)
+
+[node name="dock_main14" parent="NavigationRegion3D/Dock" unique_id=1292736541 instance=ExtResource("15_sr1ho")]
+transform = Transform3D(-4.3702737e-08, 0.01989731, 0.99980205, 8.6973906e-10, 0.99980205, -0.01989731, -1, 0, -4.371139e-08, -20.273123, -4.2647676, 26.154165)
+
+[node name="dock_main15" parent="NavigationRegion3D/Dock" unique_id=1996038829 instance=ExtResource("16_bvmin")]
+transform = Transform3D(-4.3661377e-08, -0.048073098, 0.8885713, -2.0902926e-09, 1.0041358, 0.04254044, -1, 4.5215467e-18, -3.8885172e-08, -20.387615, -4.281558, 30.811495)
+
+[node name="dock_stairs3" parent="NavigationRegion3D/Dock" unique_id=1276505050 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -19.815407, -0.94741535, 10.897172)
+
+[node name="dock_stairs4" parent="NavigationRegion3D/Dock" unique_id=1092686173 instance=ExtResource("13_5pvp5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1933012, -23.532473, -0.780175, 31.75819)
+
+[node name="Mug" parent="NavigationRegion3D/Dock" unique_id=514435136 instance=ExtResource("123_xgf38")]
+transform = Transform3D(1.882688, -0.09869101, 0.66764194, 0.18074188, 1.9799608, -0.21699685, -0.65024465, 0.26460412, 1.872743, -3.6239326, -0.16737327, 20.281872)
+
+[node name="Concrete" type="Node3D" parent="NavigationRegion3D" unique_id=371194341]
+
+[node name="dock_concrete" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=122537227]
+transform = Transform3D(45.55461, 0, 0, 0, 32, 0, 0, 0, 10, -4.98732, -16, 4.9807224)
+material_override = ExtResource("1_wpdqf")
+mesh = SubResource("BoxMesh_wrgyb")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/dock_concrete" unique_id=1048645093]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/dock_concrete/StaticBody3D" unique_id=1961550410]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999998, 0, 0, 0.01633346)
+shape = SubResource("ConvexPolygonShape3D_sf4n2")
+
+[node name="storage_concrete" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=881614645]
+transform = Transform3D(58, 0, 0, 0, 32, 0, 0, 0, 14, 4.536127, -16, -8.867979)
+material_override = ExtResource("48_hy20q")
+mesh = SubResource("BoxMesh_sf4n2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/storage_concrete" unique_id=1124240195]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/storage_concrete/StaticBody3D" unique_id=884723468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0.15660754)
+shape = SubResource("ConvexPolygonShape3D_ktyio")
+
+[node name="storage_concrete4" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=1660021648]
+transform = Transform3D(16.230118, 0, 0, 0, 9.536743e-07, -5.505372, 0, 31.999994, 9.3755936e-08, -5.456589, 4.7929044, -14.003286)
+mesh = SubResource("PlaneMesh_4di0f")
+surface_material_override/0 = ExtResource("4_di2q3")
+
+[node name="storage_concrete2" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=1031674928]
+transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 26.763588, -16, 5.162899)
+material_override = ExtResource("48_hy20q")
+mesh = SubResource("BoxMesh_sf4n2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/storage_concrete2" unique_id=1266034354]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/storage_concrete2/StaticBody3D" unique_id=2125168383]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.3311057, 0, 0, -0.012500346)
+shape = SubResource("ConvexPolygonShape3D_wpdqf")
+
+[node name="storage_concrete6" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=1564533744]
+transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 23.974792, -16, 14.989637)
+material_override = ExtResource("48_hy20q")
+mesh = SubResource("BoxMesh_sf4n2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/storage_concrete6" unique_id=918924301]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/storage_concrete6/StaticBody3D" unique_id=488028574]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.281856, 0, 0, -0.037216544)
+shape = SubResource("ConvexPolygonShape3D_wpdqf")
+
+[node name="storage_concrete3" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=842226398]
+transform = Transform3D(16.89358, 0, 0, 0, 32, 0, 0, 0, 20.686138, -33.240456, -16, -5.5596294)
+material_override = ExtResource("1_wpdqf")
+mesh = SubResource("BoxMesh_sf4n2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/storage_concrete3" unique_id=1166234196]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/storage_concrete3/StaticBody3D" unique_id=2111338230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.14287746)
+shape = SubResource("ConvexPolygonShape3D_wpdqf")
+
+[node name="storage_concrete5" type="MeshInstance3D" parent="NavigationRegion3D/Concrete" unique_id=921264003]
+transform = Transform3D(17.277811, 0, 0, 0, 32, 0, 0, 0, 34.213955, -33.597664, -16, 25.0701)
+material_override = ExtResource("48_hy20q")
+mesh = SubResource("BoxMesh_7bkud")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Concrete/storage_concrete5" unique_id=1854082353]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Concrete/storage_concrete5/StaticBody3D" unique_id=2026215519]
+shape = SubResource("ConvexPolygonShape3D_wpdqf")
+
+[node name="Concrete_block" parent="NavigationRegion3D/Concrete" unique_id=834641616 instance=ExtResource("26_oenle")]
+transform = Transform3D(2.0565455, 0, 0, 0, 1, 0, 0, 0, 1, -17.81701, -0.9428828, 9.31338)
+
+[node name="Concrete_block10" parent="NavigationRegion3D/Concrete" unique_id=1443243460 instance=ExtResource("26_oenle")]
+transform = Transform3D(-6.016539e-08, 0, 1, 0, 1, 0, -1.3764237, 0, -4.371139e-08, -25.637573, -0.9428828, 35.55989)
+
+[node name="Concrete_block2" parent="NavigationRegion3D/Concrete" unique_id=1553787786 instance=ExtResource("26_oenle")]
+transform = Transform3D(2.0144057, 0, 0, 0, 1, 0, 0, 0, 1, -2.8196254, -0.9428828, 9.31338)
+
+[node name="Concrete_block11" parent="NavigationRegion3D/Concrete" unique_id=1462397728 instance=ExtResource("26_oenle")]
+transform = Transform3D(7.134, 0, 0, 0, 1.363, 0, 0, 0, 1, -24.684137, -0.1280761, -14.680192)
+
+[node name="Concrete_block5" parent="NavigationRegion3D/Concrete" unique_id=1950671187 instance=ExtResource("26_oenle")]
+transform = Transform3D(1.6026419, 0, 0, 0, 1, 0, 0, 0, 1, 19.922968, -0.9428828, 19.131165)
+
+[node name="Concrete_block8" parent="NavigationRegion3D/Concrete" unique_id=1610378687 instance=ExtResource("26_oenle")]
+transform = Transform3D(-1.5744843e-07, 0, 1, 0, 1, 0, -3.602, 0, -4.371139e-08, 19.153, -0.943, 37.15452)
+
+[node name="Concrete_block9" parent="NavigationRegion3D/Concrete" unique_id=871255721 instance=ExtResource("26_oenle")]
+transform = Transform3D(4.7683716e-07, 0, -0.99999994, 0, 0.9999999, 0, 3.6019998, 0, 1.3411045e-07, 28.76724, -0.943, 19.148664)
+
+[node name="Concrete_block6" parent="NavigationRegion3D/Concrete" unique_id=1675934644 instance=ExtResource("26_oenle")]
+transform = Transform3D(0.8074325, 0, 0, 0, 1, 0, 0, 0, 1, 15.132317, -0.9428828, 37.13719)
+
+[node name="Concrete_block_Corner" parent="NavigationRegion3D/Concrete" unique_id=1593009338 instance=ExtResource("27_n8g2h")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.170403, -0.9428828, 37.13719)
+
+[node name="Concrete_block_Corner2" parent="NavigationRegion3D/Concrete" unique_id=90132130 instance=ExtResource("27_n8g2h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.763903, -0.9428828, 37.13719)
+
+[node name="Concrete_block7" parent="NavigationRegion3D/Concrete" unique_id=569084694 instance=ExtResource("26_oenle")]
+transform = Transform3D(0.82375884, 0, 0, 0, 1, 0, 0, 0, 1, 28.766922, -0.9428828, 37.13719)
+
+[node name="Concrete_block3" parent="NavigationRegion3D/Concrete" unique_id=623070483 instance=ExtResource("26_oenle")]
+transform = Transform3D(0.6199486, 0, 0, 0, 1, 0, 0, 0, 1, 11.866449, -0.9428828, 9.31338)
+
+[node name="Concrete_block_Corner3" parent="NavigationRegion3D/Concrete" unique_id=70535119 instance=ExtResource("27_n8g2h")]
+transform = Transform3D(-1, 0, -6.3674136e-08, 0, 1, 0, 8.742278e-08, 0, -0.72834724, 14.961519, -0.9428828, 10.003687)
+
+[node name="Concrete_block4" parent="NavigationRegion3D/Concrete" unique_id=509818664 instance=ExtResource("26_oenle")]
+transform = Transform3D(0.4882944, 0, 0, 0, 1, 0, 0, 0, 1, -24.986126, -0.9428828, 9.31338)
+
+[node name="rubble01" parent="NavigationRegion3D/Concrete" unique_id=1654155359 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.9926176, 0, 0.30707204, 0, 3, 0, -0.21033359, 0, 4.3690085, -24.796516, 0.007468048, -13.086365)
+
+[node name="rubble06" parent="NavigationRegion3D/Concrete" unique_id=232413773 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(0.06854056, 0.32438022, 4.367198, -0.0038619598, 5.7569737, -0.24607243, -5.2804365, 0, 0.056866582, -41.632977, 0.11611444, -10.847911)
+
+[node name="rubble08" parent="NavigationRegion3D/Concrete" unique_id=1645515542 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.366941, 0.33407438, 3.8394458, -0.0038611714, 6.5905414, -0.24200271, -4.7195253, 0.1621534, 1.9257609, -39.468903, 0.11611444, 2.5082617)
+
+[node name="rubble09" parent="NavigationRegion3D/Concrete" unique_id=1308596260 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(0.24901901, 0.37596107, 4.283121, -0.0038610992, 6.6763163, -0.24158397, -5.2738175, 0.012864233, 0.20241763, -39.813877, 0.11611444, -1.4058825)
+
+[node name="rubble07" parent="NavigationRegion3D/Concrete" unique_id=1704687713 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(0.068531066, 0.35626554, 4.3181643, -0.0038614252, 6.3228617, -0.24330962, -5.2797055, 0, 0.056228105, -40.678295, 0.05321008, -3.0664096)
+
+[node name="rubble13" parent="NavigationRegion3D/Concrete" unique_id=1954259958 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.76821, -0.37385905, 3.7288637, 0.085491605, 4.356228, 0.3979017, -4.4969263, -0.14732286, 2.302973, -36.612587, -0.21031898, -4.393068)
+
+[node name="rubble05" parent="NavigationRegion3D/Concrete" unique_id=1111084883 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.9926176, 0, 0.30707204, 0, 5.0917926, 0, -0.21033359, 0, 4.3690085, -35.477158, -0.055130776, -13.086365)
+
+[node name="rubble02" parent="NavigationRegion3D/Concrete" unique_id=1339892272 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.9423637, 0, 0.8543941, 0, 4.4903746, 0, -0.58523005, 0, 4.295642, -22.54617, 0.007468048, -13.086365)
+
+[node name="rubble03" parent="NavigationRegion3D/Concrete" unique_id=356144531 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.9423637, 0, 0.8543941, 0, 6.4076285, 0, -0.58523005, 0, 4.295642, -20.336151, -0.02329379, -13.086365)
+
+[node name="rubble10" parent="NavigationRegion3D/Concrete" unique_id=200195876 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(3.3380601, 0, 2.2482278, 0, 6.4076285, 0, -2.3243806, 0, 3.2286973, -16.105377, -0.02329379, -14.768402)
+
+[node name="rubble04" parent="NavigationRegion3D/Concrete" unique_id=1645983928 instance=ExtResource("46_ojyhv")]
+transform = Transform3D(2.9423637, 0, 0.8543941, 0, 6.4076285, 0, -0.58523005, 0, 4.295642, -18.49439, -0.02329379, -13.901418)
+
+[node name="rubble12" parent="NavigationRegion3D/Concrete" unique_id=1869557239 instance=ExtResource("108_2lfu3")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.8284832, 0.085950375, -14.142822)
+
+[node name="Sack02" parent="NavigationRegion3D/Concrete" unique_id=1133696191 instance=ExtResource("12_6tyro")]
+transform = Transform3D(0.74705, 0.29884663, 0.9566123, 0, 1.1931336, -0.37273613, -1.0022057, 0.222762, 0.7130643, 15.423241, 0.022812378, 8.598318)
+
+[node name="Sack04" parent="NavigationRegion3D/Concrete" unique_id=1025818047 instance=ExtResource("11_ojyhv")]
+transform = Transform3D(0.3418997, 0.3477099, 1.1509573, -0.03644964, 1.1990349, -0.3514068, -1.2017803, 0.062555075, 0.33809876, 15.131358, 0.022812387, 8.989894)
+
+[node name="Crate03" parent="NavigationRegion3D/Concrete" unique_id=1745410261 instance=ExtResource("96_ivsmw")]
+transform = Transform3D(0, 0, -1.25, -0.13456178, 1.2427361, 0, 1.2427361, 0.13456178, 0, -3.5456915, -0.9878182, 20.6105)
+
+[node name="Crate02" parent="NavigationRegion3D/Concrete" unique_id=1657633869 instance=ExtResource("85_w2hnd")]
+transform = Transform3D(0.47730312, 0, -0.87873876, -0.11425106, 0.99151176, -0.062057562, 0.8712798, 0.1300171, 0.47325164, -3.596148, -0.2567371, 21.050642)
+
+[node name="Bucket" parent="NavigationRegion3D/Concrete" unique_id=337675171 instance=ExtResource("88_h4ifa")]
+transform = Transform3D(1.8733062, -0.35026026, 0.60666454, 0.28075546, 1.962252, 0.26597562, -0.64179474, -0.16396464, 1.8871182, -4.0877776, -1.0926586, 34.749756)
+
+[node name="LobsterTrap" parent="NavigationRegion3D/Concrete" unique_id=1694346310 instance=ExtResource("14_y0and")]
+transform = Transform3D(1.1681025, -0.1024873, -0.43305078, 0.109253146, 1.2452164, 0, 0.4313936, -0.037849724, 1.17259, -6.943023, -1.416845, 34.838142)
+
+[node name="Stool" parent="NavigationRegion3D/Concrete" unique_id=1625249153 instance=ExtResource("57_yg0fi")]
+transform = Transform3D(-0.13291289, -0.1631194, 1.1814086, -0.028981002, 1.1888134, 0.16088127, -1.1922643, -0.01071265, -0.13561334, -7.539818, -1.4382399, 33.60699)
+
+[node name="Tire" parent="NavigationRegion3D/Concrete" unique_id=154663956 instance=ExtResource("120_d6vfv")]
+transform = Transform3D(0.68417925, -0.67663735, -1.1506784, -1.4901161e-08, 1.2930154, -0.76033634, 1.3348778, 0.3468042, 0.58976954, -7.411126, -0.6558288, 32.401554)
+
+[node name="Zombie3D" parent="." unique_id=1377254301 node_paths=PackedStringArray("target") instance=ExtResource("172_nkjae")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.37335205, 0.6105957, 3.5959473)
+target = NodePath("../Player")
+
 [node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="." unique_id=775138855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.503376, -16, 29)
 material_override = ExtResource("48_hy20q")
@@ -504,6 +848,15 @@ shadow_blur = 2.468
 sky_mode = 1
 
 [node name="World" type="Node3D" parent="." unique_id=1426203502]
+
+[node name="Flies" parent="World" unique_id=1361774927 instance=ExtResource("85_805kq")]
+transform = Transform3D(-0.090545714, 0, 11.073287, 0, 6.0595164, 0, -26.159872, 0, -0.038328767, -33.35829, 1.185225, 25.322504)
+fly_count = 2000
+flies_per_cubic_meter = 500.0
+show_editor_bounds = false
+
+[node name="Floaty" parent="World" unique_id=730672548 instance=ExtResource("124_1lit5")]
+transform = Transform3D(1.1652591, 0, 0.94454825, 0, 1.5, 0, -0.94454825, 0, 1.1652591, -20.764795, -0.58868945, 36.438366)
 
 [node name="Walls" type="Node3D" parent="World" unique_id=1275082342]
 
@@ -3196,180 +3549,6 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 30.9
 [node name="square_window2" parent="World/Glass" unique_id=481478545 instance=ExtResource("33_bpavc")]
 transform = Transform3D(-5.270344e-08, 0, -1, 0, 1.2904122, 0, 1.2057142, 0, -4.371139e-08, -23, 5.093, -9.5757065)
 
-[node name="Concrete" type="Node3D" parent="World" unique_id=371194341]
-
-[node name="dock_concrete" type="MeshInstance3D" parent="World/Concrete" unique_id=122537227]
-transform = Transform3D(45.55461, 0, 0, 0, 32, 0, 0, 0, 10, -4.98732, -16, 4.9807224)
-material_override = ExtResource("1_wpdqf")
-mesh = SubResource("BoxMesh_wrgyb")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/dock_concrete" unique_id=1048645093]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/dock_concrete/StaticBody3D" unique_id=1961550410]
-transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999998, 0, 0, 0.01633346)
-shape = SubResource("ConvexPolygonShape3D_sf4n2")
-
-[node name="storage_concrete" type="MeshInstance3D" parent="World/Concrete" unique_id=881614645]
-transform = Transform3D(58, 0, 0, 0, 32, 0, 0, 0, 14, 4.536127, -16, -8.867979)
-material_override = ExtResource("48_hy20q")
-mesh = SubResource("BoxMesh_sf4n2")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/storage_concrete" unique_id=1124240195]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/storage_concrete/StaticBody3D" unique_id=884723468]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0.15660754)
-shape = SubResource("ConvexPolygonShape3D_ktyio")
-
-[node name="storage_concrete4" type="MeshInstance3D" parent="World/Concrete" unique_id=1660021648]
-transform = Transform3D(16.230118, 0, 0, 0, 9.536743e-07, -5.505372, 0, 31.999994, 9.3755936e-08, -5.456589, 4.7929044, -14.003286)
-mesh = SubResource("PlaneMesh_4di0f")
-surface_material_override/0 = ExtResource("4_di2q3")
-
-[node name="storage_concrete2" type="MeshInstance3D" parent="World/Concrete" unique_id=1031674928]
-transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 26.763588, -16, 5.162899)
-material_override = ExtResource("48_hy20q")
-mesh = SubResource("BoxMesh_sf4n2")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/storage_concrete2" unique_id=1266034354]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/storage_concrete2/StaticBody3D" unique_id=2125168383]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.3311057, 0, 0, -0.012500346)
-shape = SubResource("ConvexPolygonShape3D_wpdqf")
-
-[node name="storage_concrete6" type="MeshInstance3D" parent="World/Concrete" unique_id=1564533744]
-transform = Transform3D(17.990343, 0, 0, 0, 32, 0, 0, 0, 7.7253804, 23.974792, -16, 14.989637)
-material_override = ExtResource("48_hy20q")
-mesh = SubResource("BoxMesh_sf4n2")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/storage_concrete6" unique_id=918924301]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/storage_concrete6/StaticBody3D" unique_id=488028574]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.281856, 0, 0, -0.037216544)
-shape = SubResource("ConvexPolygonShape3D_wpdqf")
-
-[node name="storage_concrete3" type="MeshInstance3D" parent="World/Concrete" unique_id=842226398]
-transform = Transform3D(16.89358, 0, 0, 0, 32, 0, 0, 0, 20.686138, -33.240456, -16, -5.5596294)
-material_override = ExtResource("1_wpdqf")
-mesh = SubResource("BoxMesh_sf4n2")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/storage_concrete3" unique_id=1166234196]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/storage_concrete3/StaticBody3D" unique_id=2111338230]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.14287746)
-shape = SubResource("ConvexPolygonShape3D_wpdqf")
-
-[node name="storage_concrete5" type="MeshInstance3D" parent="World/Concrete" unique_id=921264003]
-transform = Transform3D(17.277811, 0, 0, 0, 32, 0, 0, 0, 34.213955, -33.597664, -16, 25.0701)
-material_override = ExtResource("48_hy20q")
-mesh = SubResource("BoxMesh_7bkud")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="World/Concrete/storage_concrete5" unique_id=1854082353]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Concrete/storage_concrete5/StaticBody3D" unique_id=2026215519]
-shape = SubResource("ConvexPolygonShape3D_wpdqf")
-
-[node name="Concrete_block" parent="World/Concrete" unique_id=834641616 instance=ExtResource("26_oenle")]
-transform = Transform3D(2.0565455, 0, 0, 0, 1, 0, 0, 0, 1, -17.81701, -0.9428828, 9.31338)
-
-[node name="Concrete_block10" parent="World/Concrete" unique_id=1443243460 instance=ExtResource("26_oenle")]
-transform = Transform3D(-6.016539e-08, 0, 1, 0, 1, 0, -1.3764237, 0, -4.371139e-08, -25.637573, -0.9428828, 35.55989)
-
-[node name="Concrete_block2" parent="World/Concrete" unique_id=1553787786 instance=ExtResource("26_oenle")]
-transform = Transform3D(2.0144057, 0, 0, 0, 1, 0, 0, 0, 1, -2.8196254, -0.9428828, 9.31338)
-
-[node name="Concrete_block11" parent="World/Concrete" unique_id=1462397728 instance=ExtResource("26_oenle")]
-transform = Transform3D(7.134, 0, 0, 0, 1.363, 0, 0, 0, 1, -24.684137, -0.1280761, -14.680192)
-
-[node name="Concrete_block5" parent="World/Concrete" unique_id=1950671187 instance=ExtResource("26_oenle")]
-transform = Transform3D(1.6026419, 0, 0, 0, 1, 0, 0, 0, 1, 19.922968, -0.9428828, 19.131165)
-
-[node name="Concrete_block8" parent="World/Concrete" unique_id=1610378687 instance=ExtResource("26_oenle")]
-transform = Transform3D(-1.5744843e-07, 0, 1, 0, 1, 0, -3.602, 0, -4.371139e-08, 19.153, -0.943, 37.15452)
-
-[node name="Concrete_block9" parent="World/Concrete" unique_id=871255721 instance=ExtResource("26_oenle")]
-transform = Transform3D(4.7683716e-07, 0, -0.99999994, 0, 0.9999999, 0, 3.6019998, 0, 1.3411045e-07, 28.76724, -0.943, 19.148664)
-
-[node name="Concrete_block6" parent="World/Concrete" unique_id=1675934644 instance=ExtResource("26_oenle")]
-transform = Transform3D(0.8074325, 0, 0, 0, 1, 0, 0, 0, 1, 15.132317, -0.9428828, 37.13719)
-
-[node name="Concrete_block_Corner" parent="World/Concrete" unique_id=1593009338 instance=ExtResource("27_n8g2h")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.170403, -0.9428828, 37.13719)
-
-[node name="Concrete_block_Corner2" parent="World/Concrete" unique_id=90132130 instance=ExtResource("27_n8g2h")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.763903, -0.9428828, 37.13719)
-
-[node name="Concrete_block7" parent="World/Concrete" unique_id=569084694 instance=ExtResource("26_oenle")]
-transform = Transform3D(0.82375884, 0, 0, 0, 1, 0, 0, 0, 1, 28.766922, -0.9428828, 37.13719)
-
-[node name="Concrete_block3" parent="World/Concrete" unique_id=623070483 instance=ExtResource("26_oenle")]
-transform = Transform3D(0.6199486, 0, 0, 0, 1, 0, 0, 0, 1, 11.866449, -0.9428828, 9.31338)
-
-[node name="Concrete_block_Corner3" parent="World/Concrete" unique_id=70535119 instance=ExtResource("27_n8g2h")]
-transform = Transform3D(-1, 0, -6.3674136e-08, 0, 1, 0, 8.742278e-08, 0, -0.72834724, 14.961519, -0.9428828, 10.003687)
-
-[node name="Concrete_block4" parent="World/Concrete" unique_id=509818664 instance=ExtResource("26_oenle")]
-transform = Transform3D(0.4882944, 0, 0, 0, 1, 0, 0, 0, 1, -24.986126, -0.9428828, 9.31338)
-
-[node name="rubble01" parent="World/Concrete" unique_id=1654155359 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.9926176, 0, 0.30707204, 0, 3, 0, -0.21033359, 0, 4.3690085, -24.796516, 0.007468048, -13.086365)
-
-[node name="rubble06" parent="World/Concrete" unique_id=232413773 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(0.06854056, 0.32438022, 4.367198, -0.0038619598, 5.7569737, -0.24607243, -5.2804365, 0, 0.056866582, -41.632977, 0.11611444, -10.847911)
-
-[node name="rubble08" parent="World/Concrete" unique_id=1645515542 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.366941, 0.33407438, 3.8394458, -0.0038611714, 6.5905414, -0.24200271, -4.7195253, 0.1621534, 1.9257609, -39.468903, 0.11611444, 2.5082617)
-
-[node name="rubble09" parent="World/Concrete" unique_id=1308596260 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(0.24901901, 0.37596107, 4.283121, -0.0038610992, 6.6763163, -0.24158397, -5.2738175, 0.012864233, 0.20241763, -39.813877, 0.11611444, -1.4058825)
-
-[node name="rubble07" parent="World/Concrete" unique_id=1704687713 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(0.068531066, 0.35626554, 4.3181643, -0.0038614252, 6.3228617, -0.24330962, -5.2797055, 0, 0.056228105, -40.678295, 0.05321008, -3.0664096)
-
-[node name="rubble13" parent="World/Concrete" unique_id=1954259958 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.76821, -0.37385905, 3.7288637, 0.085491605, 4.356228, 0.3979017, -4.4969263, -0.14732286, 2.302973, -36.612587, -0.21031898, -4.393068)
-
-[node name="rubble05" parent="World/Concrete" unique_id=1111084883 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.9926176, 0, 0.30707204, 0, 5.0917926, 0, -0.21033359, 0, 4.3690085, -35.477158, -0.055130776, -13.086365)
-
-[node name="rubble02" parent="World/Concrete" unique_id=1339892272 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.9423637, 0, 0.8543941, 0, 4.4903746, 0, -0.58523005, 0, 4.295642, -22.54617, 0.007468048, -13.086365)
-
-[node name="rubble03" parent="World/Concrete" unique_id=356144531 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.9423637, 0, 0.8543941, 0, 6.4076285, 0, -0.58523005, 0, 4.295642, -20.336151, -0.02329379, -13.086365)
-
-[node name="rubble10" parent="World/Concrete" unique_id=200195876 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(3.3380601, 0, 2.2482278, 0, 6.4076285, 0, -2.3243806, 0, 3.2286973, -16.105377, -0.02329379, -14.768402)
-
-[node name="rubble04" parent="World/Concrete" unique_id=1645983928 instance=ExtResource("46_ojyhv")]
-transform = Transform3D(2.9423637, 0, 0.8543941, 0, 6.4076285, 0, -0.58523005, 0, 4.295642, -18.49439, -0.02329379, -13.901418)
-
-[node name="rubble12" parent="World/Concrete" unique_id=1869557239 instance=ExtResource("108_2lfu3")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.8284832, 0.085950375, -14.142822)
-
-[node name="Sack02" parent="World/Concrete" unique_id=1133696191 instance=ExtResource("12_6tyro")]
-transform = Transform3D(0.74705, 0.29884663, 0.9566123, 0, 1.1931336, -0.37273613, -1.0022057, 0.222762, 0.7130643, 15.423241, 0.022812378, 8.598318)
-
-[node name="Sack04" parent="World/Concrete" unique_id=1025818047 instance=ExtResource("11_ojyhv")]
-transform = Transform3D(0.3418997, 0.3477099, 1.1509573, -0.03644964, 1.1990349, -0.3514068, -1.2017803, 0.062555075, 0.33809876, 15.131358, 0.022812387, 8.989894)
-
-[node name="Crate03" parent="World/Concrete" unique_id=1745410261 instance=ExtResource("96_ivsmw")]
-transform = Transform3D(0, 0, -1.25, -0.13456178, 1.2427361, 0, 1.2427361, 0.13456178, 0, -3.5456915, -0.9878182, 20.6105)
-
-[node name="Crate02" parent="World/Concrete" unique_id=1657633869 instance=ExtResource("85_w2hnd")]
-transform = Transform3D(0.47730312, 0, -0.87873876, -0.11425106, 0.99151176, -0.062057562, 0.8712798, 0.1300171, 0.47325164, -3.596148, -0.2567371, 21.050642)
-
-[node name="Bucket" parent="World/Concrete" unique_id=337675171 instance=ExtResource("88_h4ifa")]
-transform = Transform3D(1.8733062, -0.35026026, 0.60666454, 0.28075546, 1.962252, 0.26597562, -0.64179474, -0.16396464, 1.8871182, -4.0877776, -1.0926586, 34.749756)
-
-[node name="LobsterTrap" parent="World/Concrete" unique_id=1694346310 instance=ExtResource("14_y0and")]
-transform = Transform3D(1.1681025, -0.1024873, -0.43305078, 0.109253146, 1.2452164, 0, 0.4313936, -0.037849724, 1.17259, -6.943023, -1.416845, 34.838142)
-
-[node name="Stool" parent="World/Concrete" unique_id=1625249153 instance=ExtResource("57_yg0fi")]
-transform = Transform3D(-0.13291289, -0.1631194, 1.1814086, -0.028981002, 1.1888134, 0.16088127, -1.1922643, -0.01071265, -0.13561334, -7.539818, -1.4382399, 33.60699)
-
-[node name="Tire" parent="World/Concrete" unique_id=154663956 instance=ExtResource("120_d6vfv")]
-transform = Transform3D(0.68417925, -0.67663735, -1.1506784, -1.4901161e-08, 1.2930154, -0.76033634, 1.3348778, 0.3468042, 0.58976954, -7.411126, -0.6558288, 32.401554)
-
 [node name="Doorframes" type="Node3D" parent="World" unique_id=1290739248]
 
 [node name="Doorframe_small3" parent="World/Doorframes" unique_id=2014168716 instance=ExtResource("28_h7qof")]
@@ -3526,80 +3705,6 @@ transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 15.62075, 1.1825804, 36
 [node name="Hook02" parent="World/Doorframes" unique_id=1995820432 instance=ExtResource("75_2x1k7")]
 transform = Transform3D(1.5, 0, 0, 0, 1.4470091, 0.39517725, 0, -0.39517725, 1.4470091, 3.3032174, 2.374716, 0.0027140975)
 
-[node name="Dock" type="Node3D" parent="World" unique_id=1104138544]
-
-[node name="dock_main01" parent="World/Dock" unique_id=1427265577 instance=ExtResource("12_pdpkf")]
-transform = Transform3D(-4.371139e-08, 0, 0.9652165, 0, 1, 0, -1, 0, -4.2190955e-08, 9.447975, -4.2044225, 12.925045)
-
-[node name="dock_main02" parent="World/Dock" unique_id=1940472545 instance=ExtResource("13_ie4ph")]
-transform = Transform3D(-0.046368636, 0, 0.9989244, 0, 1, 0, -0.9989244, 0, -0.046368636, 9.447975, -4.237457, 17.079905)
-
-[node name="dock_main03" parent="World/Dock" unique_id=1501521294 instance=ExtResource("14_bvmin")]
-transform = Transform3D(-8.149553e-05, -0.0072696884, 0.90925556, 0.011203308, 0.99991083, 0.0066105947, -0.99993724, 0.011203604, -3.974338e-08, 9.447975, -4.325334, 21.69135)
-
-[node name="dock_main04" parent="World/Dock" unique_id=341933934 instance=ExtResource("15_sr1ho")]
-transform = Transform3D(0.0757657, 0, 0.9971256, 0, 1, 0, -0.9971256, 0, 0.0757657, 9.447975, -4.3960056, 26.223475)
-
-[node name="dock_main05" parent="World/Dock" unique_id=1581986209 instance=ExtResource("16_bvmin")]
-transform = Transform3D(-4.3701913e-08, 0.02082198, 0.9997832, 9.101576e-10, 0.9997832, -0.02082198, -1, 0, -4.371139e-08, 9.447975, -4.3057647, 30.811495)
-
-[node name="dock_stairs" parent="World/Dock" unique_id=863793928 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, 9.90569, -0.94916254, 10.994451)
-
-[node name="dock_main06" parent="World/Dock" unique_id=800784310 instance=ExtResource("12_pdpkf")]
-transform = Transform3D(-4.87545e-08, -0.10523839, 0.9938975, 0.08110923, 0.9871309, 0.105405726, -1.1187243, 0.07156853, 0.0076420354, -5.3855033, -4.71367, 33.38726)
-
-[node name="dock_main07" parent="World/Dock" unique_id=442932611 instance=ExtResource("13_ie4ph")]
-transform = Transform3D(-4.903722e-08, 0, 0.937012, 0, 1, 0, -1.1218408, 0, -4.0958096e-08, -5.1769414, -4.413946, 12.914996)
-
-[node name="dock_main08" parent="World/Dock" unique_id=488436224 instance=ExtResource("14_bvmin")]
-transform = Transform3D(-4.903722e-08, 0, 1.0458329, 0, 1, 0, -1.1218408, 0, -4.5714806e-08, -5.1769414, -4.5415196, 18.088306)
-
-[node name="dock_main09" parent="World/Dock" unique_id=284861156 instance=ExtResource("15_sr1ho")]
-transform = Transform3D(0.043360624, -0.019055942, 0.996547, 0.0008264276, 0.99981844, 0.018993594, -1.1209507, 0, 0.038562436, -5.1769414, -4.6549706, 23.094873)
-
-[node name="dock_main10" parent="World/Dock" unique_id=2084921772 instance=ExtResource("16_bvmin")]
-transform = Transform3D(-0.056754593, -0.08421361, 0.89554626, 0.015255594, 1.000155, 0.076189965, -1.1262219, 0.017791755, -0.04409791, -5.1769414, -4.6265883, 28.319656)
-
-[node name="dock_stairs2" parent="World/Dock" unique_id=2007327574 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -4.7192264, -0.95521235, 10.994451)
-
-[node name="dock_main11" parent="World/Dock" unique_id=354248177 instance=ExtResource("12_pdpkf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.697645, -4.228898, 35.223682)
-
-[node name="dock_main12" parent="World/Dock" unique_id=1410525572 instance=ExtResource("13_ie4ph")]
-transform = Transform3D(-4.3657145e-08, 0.04980403, 0.99875903, 2.1770035e-09, 0.99875903, -0.04980403, -1, 0, -4.371139e-08, -20.273123, -4.3044605, 17.079905)
-
-[node name="dock_main13" parent="World/Dock" unique_id=1853698049 instance=ExtResource("14_bvmin")]
-transform = Transform3D(-4.3706358e-08, -0.015171523, 0.9998849, -6.6316835e-10, 0.9998849, 0.015171523, -1, 0, -4.371139e-08, -20.273123, -4.2451277, 21.69135)
-
-[node name="dock_main16" parent="World/Dock" unique_id=1320812241 instance=ExtResource("14_bvmin")]
-transform = Transform3D(-4.371139e-08, 0, 0.9213436, 0, 1, 0, -1, 0, -4.027321e-08, -20.273123, -4.2492356, 12.821286)
-
-[node name="dock_main14" parent="World/Dock" unique_id=1292736541 instance=ExtResource("15_sr1ho")]
-transform = Transform3D(-4.3702737e-08, 0.01989731, 0.99980205, 8.6973906e-10, 0.99980205, -0.01989731, -1, 0, -4.371139e-08, -20.273123, -4.2647676, 26.154165)
-
-[node name="dock_main15" parent="World/Dock" unique_id=1996038829 instance=ExtResource("16_bvmin")]
-transform = Transform3D(-4.3661377e-08, -0.048073098, 0.8885713, -2.0902926e-09, 1.0041358, 0.04254044, -1, 4.5215467e-18, -3.8885172e-08, -20.387615, -4.281558, 30.811495)
-
-[node name="dock_stairs3" parent="World/Dock" unique_id=1276505050 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-4.371139e-08, 0, -1.1933012, 0, 1, 0, 1, 0, -5.2160853e-08, -19.815407, -0.94741535, 10.897172)
-
-[node name="dock_stairs4" parent="World/Dock" unique_id=1092686173 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1933012, -23.532473, -0.780175, 31.75819)
-
-[node name="Floaty" parent="World/Dock" unique_id=730672548 instance=ExtResource("124_1lit5")]
-transform = Transform3D(1.1652591, 0, 0.94454825, 0, 1.5, 0, -0.94454825, 0, 1.1652591, -20.764795, -0.58868945, 36.438366)
-
-[node name="Mug" parent="World/Dock" unique_id=514435136 instance=ExtResource("123_xgf38")]
-transform = Transform3D(1.882688, -0.09869101, 0.66764194, 0.18074188, 1.9799608, -0.21699685, -0.65024465, 0.26460412, 1.872743, -3.6239326, -0.16737327, 20.281872)
-
-[node name="Flies" parent="World/Dock" unique_id=1361774927 instance=ExtResource("85_805kq")]
-transform = Transform3D(-0.090545714, 0, 11.073287, 0, 6.0595164, 0, -26.159872, 0, -0.038328767, -33.35829, 1.185225, 25.322504)
-fly_count = 2000
-flies_per_cubic_meter = 500.0
-show_editor_bounds = false
-
 [node name="Fence" type="Node3D" parent="World" unique_id=400520782]
 
 [node name="metal_fence_start2" parent="World/Fence" unique_id=801439030 instance=ExtResource("18_fxd8x")]
@@ -3691,50 +3796,6 @@ transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.17, -7.8899455, 0.05804288
 
 [node name="metal_fence_end3" parent="World/Fence" unique_id=1634340126 instance=ExtResource("20_6cev3")]
 transform = Transform3D(1.1331227, 0, 0, 0, 1.2, 0, 0, 0, 1.17, -22.761345, 0.058042884, 9.965734)
-
-[node name="Platforms" type="Node3D" parent="World" unique_id=1694696172]
-
-[node name="upper_platform_T" parent="World/Platforms" unique_id=126797184 instance=ExtResource("50_tv3gr")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.235771, 5, -11.312407)
-
-[node name="upper_platform_T2" parent="World/Platforms" unique_id=1989893068 instance=ExtResource("50_tv3gr")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.273, 5, -11.312)
-
-[node name="upper_platform_Corner" parent="World/Platforms" unique_id=39580940 instance=ExtResource("53_344kp")]
-transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, -10.772121, 5, -3.274541)
-
-[node name="upper_platform_Corner_opposite2" parent="World/Platforms" unique_id=475922178 instance=ExtResource("53_7gntx")]
-transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, -10.777598, 5, -11.312)
-
-[node name="upper_platform2x3" parent="World/Platforms" unique_id=1857314086 instance=ExtResource("52_7gntx")]
-transform = Transform3D(-0.94234717, 0.3346368, -8.23826e-08, 0.32091194, 0.90369743, -0.28345442, -0.09485421, -0.2671125, -0.9589857, -3.136221, 0.08715153, -12.404073)
-
-[node name="upper_platform2x4" parent="World/Platforms" unique_id=1599467011 instance=ExtResource("52_7gntx")]
-transform = Transform3D(0.8826924, -0.44856915, 0.14014143, 0.468282, 0.86464924, -0.18191665, -0.039570983, 0.2262022, 0.9732766, -7.839653, -0.2395432, -2.615103)
-
-[node name="upper_platform2x5" parent="World/Platforms" unique_id=920343462 instance=ExtResource("52_7gntx")]
-transform = Transform3D(0.67466635, -0.6938561, 0.25177142, 0.737901, 0.6256556, -0.2530952, 0.018089492, 0.35653725, 0.9341063, -8.569068, 0.87583375, -8.290014)
-
-[node name="upper_platform_T_opposite" parent="World/Platforms" unique_id=1059412578 instance=ExtResource("51_c2dys")]
-transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 1.273, 5, -3.362)
-
-[node name="upper_platform4x2" parent="World/Platforms" unique_id=88797982 instance=ExtResource("51_0pefu")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.176, 4.967, -11.419)
-
-[node name="upper_platform4x3" parent="World/Platforms" unique_id=450283476 instance=ExtResource("51_0pefu")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.175944, 4.966777, -3.4786463)
-
-[node name="upper_platform2x2" parent="World/Platforms" unique_id=74116679 instance=ExtResource("52_7gntx")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 8.158084, 4.9677024, -8.336)
-
-[node name="upper_platform_broken_single" parent="World/Platforms" unique_id=1449442049 instance=ExtResource("53_j4lqa")]
-transform = Transform3D(-2.2720795e-07, 0, 1, 0, 1, 0, -1.0395824, 0, -2.1855693e-07, -1.8029872, 5.003002, -6.3300486)
-
-[node name="upper_platform_broken_single2" parent="World/Platforms" unique_id=856602562 instance=ExtResource("53_j4lqa")]
-transform = Transform3D(3.180911e-07, 0, -1, 0, 1, 0, 1.0395824, 0, 3.059797e-07, -7.802987, 5.003002, -8.330049)
-
-[node name="upper_platform_Corner_opposite" parent="World/Platforms" unique_id=523299035 instance=ExtResource("53_7gntx")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.154203, 4.999786, -6.336157)
 
 [node name="Pipes" type="Node3D" parent="World" unique_id=769414738]
 
@@ -4070,53 +4131,6 @@ transform = Transform3D(-0.27079678, 0, 0.96263653, 0, 1.0662748, 0, -0.96263653
 
 [node name="Metal_Barrel03" parent="World/Decorations" unique_id=1292058761 instance=ExtResource("104_cc7u2")]
 transform = Transform3D(-0.8874494, 0.44042492, 0.20450729, -0.1145747, 0.24745835, -0.965926, -0.4464372, -0.939006, -0.15863192, -34.64163, -0.103218265, -2.9195025)
-
-[node name="Stairs&Scaffolds" type="Node3D" parent="World" unique_id=1788783718]
-
-[node name="staircase" parent="World/Stairs&Scaffolds" unique_id=1300752296 instance=ExtResource("49_civ51")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.13979, 2.3841858e-07, -11.425974)
-
-[node name="staircase2" parent="World/Stairs&Scaffolds" unique_id=167473139 instance=ExtResource("49_civ51")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -18.782, 0.006, -11.19)
-
-[node name="staircase3" parent="World/Stairs&Scaffolds" unique_id=1477320576 instance=ExtResource("49_civ51")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -18.782, 0.006, -3.1506503)
-
-[node name="scaffold_tri" parent="World/Stairs&Scaffolds" unique_id=654935682 instance=ExtResource("60_c5bhp")]
-transform = Transform3D(0.8660254, 0.5, 0, -0.38701144, 0.6703235, -0.45074347, -0.3165788, 0.54833055, 0.55102515, -5.850555, 1.8185467, -3.5341992)
-
-[node name="scaffold03" parent="World/Stairs&Scaffolds" unique_id=920797883 instance=ExtResource("60_yl46b")]
-transform = Transform3D(1, 0, 0, 0, 0.97722346, -0.21221325, 0, 0.21221322, 0.9772235, -5.243022, 1.0960199, -10.801029)
-
-[node name="scaffold04" parent="World/Stairs&Scaffolds" unique_id=2011073614 instance=ExtResource("60_yl46b")]
-transform = Transform3D(0.2, 0, 0, 0, -0.031583827, -0.49924353, 0, 0.12632708, -0.124818996, -5.678159, 2.3834004, -7.701822)
-
-[node name="scaffold07" parent="World/Stairs&Scaffolds" unique_id=1892060614 instance=ExtResource("60_yl46b")]
-transform = Transform3D(0.15127976, 0, -0.3366122, -0.12691563, -0.031583827, -0.37762722, -0.031730976, 0.12632707, -0.09441293, -4.729139, 1.3987277, -5.4429855)
-
-[node name="scaffold05" parent="World/Stairs&Scaffolds" unique_id=774486247 instance=ExtResource("60_yl46b")]
-transform = Transform3D(0.12806118, -0.022072444, 0.3855376, 0.14903662, -0.0129550025, -0.3393324, 0.037261575, 0.12767555, 0.03222, -9.101131, 1.5826695, -6.5520086)
-
-[node name="scaffold06" parent="World/Stairs&Scaffolds" unique_id=727340415 instance=ExtResource("60_yl46b")]
-transform = Transform3D(0.12806118, 0.006789658, 0.39437082, 0.14903663, -0.03700183, -0.31045812, 0.037261575, 0.12466289, -0.11362773, -8.869663, 1.4943426, -10.251952)
-
-[node name="dock_stairs5" parent="World/Stairs&Scaffolds" unique_id=1834973794 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20.003286, 0.10999935, 25.82258)
-
-[node name="dock_stairs6" parent="World/Stairs&Scaffolds" unique_id=1989335117 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 21.270042, 1.1577443, 25.82258)
-
-[node name="dock_stairs7" parent="World/Stairs&Scaffolds" unique_id=13784756 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 27.953028, 0.10999936, 25.349148)
-
-[node name="dock_stairs8" parent="World/Stairs&Scaffolds" unique_id=1890184397 instance=ExtResource("13_5pvp5")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 26.669296, 1.1603264, 25.349148)
-
-[node name="dock_lower01" parent="World/Stairs&Scaffolds" unique_id=520017101 instance=ExtResource("72_7kwc2")]
-transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494, 27.67576)
-
-[node name="dock_lower04" parent="World/Stairs&Scaffolds" unique_id=1007050224 instance=ExtResource("73_ok71q")]
-transform = Transform3D(1.196298, 0, 0, 0, 1, 0, 0, 0, 1, 21.761646, -4.9605494, 23.790539)
 
 [node name="GPUParticlesCollisionHeightField3D" type="GPUParticlesCollisionHeightField3D" parent="." unique_id=1439290411]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1812477, 9.623128, 62.291454)
