@@ -4218,6 +4218,7 @@ environment = SubResource("Environment_bkp3o")
 
 [node name="Player" parent="." unique_id=1650951866 instance=ExtResource("2_wpdqg")]
 transform = Transform3D(0.35219064, 0, -0.9359283, 0, 1, 0, 0.9359283, 0, 0.35219064, 27.17521, 0, 15.373794)
+death_scene = ExtResource("174_vxgmy")
 
 [node name="rope_fence06" parent="." unique_id=1513050147 instance=ExtResource("76_1u5dl")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.044227, 0, 1, 0, -4.371139e-08, -18.107986, -0.7223851, 18.766773)
@@ -5265,15 +5266,23 @@ target = NodePath("../Player")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.302523, 0.039397955, -14)
 zombie_scene = ExtResource("172_nkjae")
 spawn_interval = 17.5
-max_zombies = 6
+max_zombies = 12
 
 [node name="Marker3D" type="Marker3D" parent="ZombieSpawner" unique_id=1625513338]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9399576, 0.572417, 4.1895266)
 
 [node name="ZombieSpawner2" parent="." unique_id=1444013758 instance=ExtResource("181_tr4h3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.657609, -1.4305115e-06, 5.160054)
+zombie_scene = ExtResource("172_nkjae")
 spawn_interval = 14.5
-max_zombies = 8
+max_zombies = 13
 
 [node name="Marker3D" type="Marker3D" parent="ZombieSpawner2" unique_id=1479469294]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024093628, 0.41753876, 0)
+
+[node name="ZombieSpawner3" parent="." unique_id=1851905938 instance=ExtResource("181_tr4h3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.499924, 0.47854948, 29.236887)
+zombie_scene = ExtResource("172_nkjae")
+spawn_interval = 15.0
+
+[node name="Marker3D" type="Marker3D" parent="ZombieSpawner3" unique_id=2123091292]
