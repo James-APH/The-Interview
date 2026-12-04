@@ -511,6 +511,9 @@ shader_parameter/height_falloff = 1.5
 shader_parameter/wind_velocity = Vector3(0.08, 0.005, 0.02)
 shader_parameter/clear_background_fog = 0.0
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ly8y"]
+size = Vector3(60, 1, 60)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_qxb31"]
 size = Vector3(1, 1, 27)
 
@@ -5238,7 +5241,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.643005, 0.010237024, 15.4
 
 [node name="deathbox" parent="." unique_id=1180322418 instance=ExtResource("174_vxgmy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51868725, -2.111377, 22.66669)
-collision_shape = SubResource("BoxShape3D_qxb31")
+collision_shape = SubResource("BoxShape3D_6ly8y")
 
 [node name="deathbox3" parent="." unique_id=1794061876 instance=ExtResource("174_vxgmy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.842129, -0.48852444, 24.179075)
