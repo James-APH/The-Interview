@@ -5228,8 +5228,9 @@ autoplay = true
 bus = &"Rain"
 parameters/looping = true
 
-[node name="Zombie3D" parent="." unique_id=1377254301 instance=ExtResource("172_nkjae")]
+[node name="Zombie3D" parent="." unique_id=1377254301 node_paths=PackedStringArray("target") instance=ExtResource("172_nkjae")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.942353, -1.4305115e-06, 4.545407)
+target = NodePath("../Player")
 
 [node name="OilCan" parent="." unique_id=1800446058 instance=ExtResource("163_2pokq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.282642, 9.536743e-07, 36.80512)
