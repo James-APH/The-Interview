@@ -3396,10 +3396,6 @@ transform = Transform3D(-0.9999596, 0, 1.5892613e-08, 0, 0.9999596, 0, -1.589261
 transform = Transform3D(2.7818132e-08, 0, -1, 0, 1, 0, 1, 0, 2.7818132e-08, -24.652538, 0, -10)
 open = true
 
-[node name="World_Doorframes#Doorframe_small" parent="." unique_id=207020057 instance=ExtResource("28_h7qof")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.064806, 0, 10)
-open = true
-
 [node name="World_Doorframes#Doorframe_small2" parent="." unique_id=345654833 instance=ExtResource("28_h7qof")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 21.850996, 0, 0)
 open = true
@@ -7036,10 +7032,6 @@ transform = Transform3D(0.68417925, -0.67663735, -1.1506784, -1.4901161e-08, 1.2
 transform = Transform3D(0.9680021, 0.25094223, 0, -0.25094223, 0.9680021, 0, 0, 0, 1, -4.4409328, 0.05629565, -1.5857489)
 
 [node name="Doorframes" type="Node3D" parent="NavigationRegion3D/World" unique_id=1318479055]
-
-[node name="Doorframe_small3" parent="NavigationRegion3D/World/Doorframes" unique_id=1977450100 instance=ExtResource("28_h7qof")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -25, 0.07146549, 33.075462)
-open = true
 
 [node name="Doorframe_large" parent="NavigationRegion3D/World/Doorframes" unique_id=534391152 instance=ExtResource("5_wpdqf")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 17.994041, 0, 0.986024)

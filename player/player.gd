@@ -108,9 +108,11 @@ func _update_held_item():
 			model.visible = false
 	if current == "":
 		%gun.visible = true
+		%gun.process_mode = Node.PROCESS_MODE_INHERIT
 	else:
 		%gun.visible = false
-
+		%gun.process_mode = Node.PROCESS_MODE_DISABLED
+		
 func _handle_footsteps(delta: float) -> void:
 	# Only count distance when on the ground and moving
 	if is_on_floor():
