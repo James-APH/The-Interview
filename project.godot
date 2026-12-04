@@ -110,6 +110,7 @@ pause_menu={
 
 [layer_names]
 
+3d_physics/layer_1="Player"
 3d_physics/layer_2="items"
 3d_physics/layer_3="Mobs"
 3d_physics/layer_4="door"

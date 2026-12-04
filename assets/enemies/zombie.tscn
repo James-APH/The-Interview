@@ -10,6 +10,9 @@ height = 1.642334
 radius = 0.40771484
 height = 1.6606445
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
+radius = 7.7394066
+
 [node name="Zombie" type="CharacterBody3D" unique_id=1844546912]
 transform = Transform3D(0.565, 0, 0, 0, 0.565, 0, 0, 0, 0.565, 0, 0, 0)
 
@@ -32,3 +35,10 @@ collision_mask = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0013843047, 0.70617086, 0.30395985)
 shape = SubResource("CapsuleShape3D_nygc3")
 debug_color = Color(0.99753445, 0, 0.17380878, 0.41960785)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=2142319732]
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=744460190]
+shape = SubResource("SphereShape3D_lqyn0")
