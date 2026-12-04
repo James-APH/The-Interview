@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://chb31k35t5n6t" path="res://player/player.gd" id="1_3c3w1"]
 [ext_resource type="PackedScene" uid="uid://d1uv32cx15f4j" path="res://player/components/Flashlight/flashlight.tscn" id="2_b32pr"]
-[ext_resource type="Shader" uid="uid://d0q8u8lpkifkr" path="res://player/overlay.gdshader" id="3_83hs8"]
 [ext_resource type="PackedScene" uid="uid://bcqqjg1tkdqfn" path="res://player/components/rifle/gun.tscn" id="3_b32pr"]
 [ext_resource type="Texture2D" uid="uid://fi027yxvk83m" path="res://player/components/rifle/reticle.png" id="3_wnvi2"]
 [ext_resource type="PackedScene" uid="uid://cey8dba2jkitc" path="res://assets/items/spark_plug.glb" id="5_aqcbf"]
@@ -37,16 +36,6 @@
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lqyn0"]
 radius = 0.4981079
 height = 1.9929276
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mhpjh"]
-render_priority = 0
-shader = ExtResource("3_83hs8")
-shader_parameter/pixel_size = 1.0
-shader_parameter/levels = 50.0
-
-[sub_resource type="QuadMesh" id="QuadMesh_mf1r7"]
-material = SubResource("ShaderMaterial_mhpjh")
-size = Vector2(2, 2)
 
 [sub_resource type="LabelSettings" id="LabelSettings_lqyn0"]
 font_size = 29
@@ -94,12 +83,6 @@ collide_with_areas = true
 unique_name_in_owner = true
 transform = Transform3D(0.09180524, 0, -0.99577695, 0, 1, 0, 0.99577695, 0, 0.09180524, 0.47811848, -0.41652226, -0.379504)
 
-[node name="ShaderView" type="MeshInstance3D" parent="Camera3D" unique_id=1043238676]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36707819)
-visible = false
-cast_shadow = 0
-extra_cull_margin = 500.0
-mesh = SubResource("QuadMesh_mf1r7")
 
 [node name="HeldItems" type="Node3D" parent="Camera3D" unique_id=1337392994]
 
@@ -201,8 +184,6 @@ shape = SubResource("CapsuleShape3D_mf1r7")
 debug_color = Color(0.84705883, 0.2, 0.12941177, 0.41960785)
 
 [node name="Rain_Controller" parent="." unique_id=120487015 instance=ExtResource("10_ndjxb")]
-
-
 
 [node name="FootstepPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1077556819]
 unique_name_in_owner = true

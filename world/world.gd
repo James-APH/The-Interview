@@ -52,6 +52,6 @@ func _set_indoor_audio(is_indoors: bool) -> void:
 		0.4
 	)
 
-
-func _physics_process(delta: float) -> void:
-	get_tree().call_group("enemies", "update_player_location", player.global_transform.origin)
+#
+#func _physics_process(delta: float) -> void:
+	#get_tree().call_group("enemies", "update_player_location", player.global_transform.origin)
