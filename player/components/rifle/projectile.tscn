@@ -1,8 +1,7 @@
-[gd_scene format=3 uid="uid://w557tqv4i6mt"]
+[gd_scene format=3 uid="uid://chgtnnh678vov"]
 
-[ext_resource type="Script" uid="uid://bv0qedb608bdf" path="res://scripts/components/projectile_component.gd" id="1_rwj2n"]
-[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/hitbox_component.gd" id="2_gf2x3"]
-[ext_resource type="PackedScene" uid="uid://1mhf33hrxrcp" path="res://player/components/rifle/bullet.tscn" id="2_gibs7"]
+[ext_resource type="Script" uid="uid://ckul4jt1tmp0y" path="res://player/components/rifle/projectile.gd" id="1_rwj2n"]
+[ext_resource type="PackedScene" uid="uid://1mhf33hrxrcp" path="res://player/components/rifle/bullet.tscn" id="2_63g4u"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_t5q1l"]
 direction = Vector3(1, 0, 1)
@@ -63,17 +62,14 @@ material = SubResource("StandardMaterial3D_t5q1l")
 radius = 0.02
 height = 0.04
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_mf1r7"]
-size = Vector3(0.05, 0.025, 0.05)
-
 [node name="Projectile" type="RayCast3D" unique_id=1566343744]
 top_level = true
 target_position = Vector3(0, 0, -0.085)
 script = ExtResource("1_rwj2n")
 
-[node name="Bullet" parent="." unique_id=528320415 instance=ExtResource("2_gibs7")]
+[node name="Bullet" parent="." unique_id=528320415 instance=ExtResource("2_63g4u")]
 unique_name_in_owner = true
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+transform = Transform3D(-5.4639237e-08, 0, -1.25, 0, 1.25, 0, 1.25, 0, -5.4639237e-08, 0, 0, -0.020534515)
 
 [node name="ORANGE" type="GPUParticles3D" parent="." unique_id=1395556570]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00028532743)
@@ -107,12 +103,4 @@ wait_time = 10.0
 one_shot = true
 autostart = true
 
-[node name="HitboxComponent" type="Area3D" parent="." unique_id=983035881]
-script = ExtResource("2_gf2x3")
-metadata/_custom_type_script = "uid://do62hg08jamia"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HitboxComponent" unique_id=862942565]
-shape = SubResource("BoxShape3D_mf1r7")
-
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
-[connection signal="hit_landed" from="HitboxComponent" to="." method="_on_hitbox_component_hit_landed"]

@@ -12,7 +12,7 @@ script = ExtResource("2_2d3fx")
 kickback_distance = 1.0
 recoil_pitch_degrees = -20.0
 
-[node name="gun" parent="." index="0" unique_id=769528507]
+[node name="gun" parent="." index="0" unique_id=1922423382]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035722673, -0.012964599, 0.0125628635)
 surface_material_override/0 = ExtResource("2_0wfuj")

@@ -1,7 +1,7 @@
 class_name Gun
 extends Node3D
 
-const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile_component.tscn")
+const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile.tscn")
 @onready var timer: Timer = $Timer
 @export var camera: Camera3D
 @export var max_aim_distance: float = 1000.0
