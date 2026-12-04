@@ -230,6 +230,7 @@ func _on_apply_damage_component_hit_landed(target: Node) -> void:
 
 func _on_attack_wait_time_timeout() -> void:
 	can_attack = true
+	apply_damage_component.reset_hits()
 	if see_player:
 		movement_state = MovementState.MOVING
 	else:
