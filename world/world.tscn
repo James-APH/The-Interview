@@ -4218,7 +4218,6 @@ environment = SubResource("Environment_bkp3o")
 
 [node name="Player" parent="." unique_id=1650951866 instance=ExtResource("2_wpdqg")]
 transform = Transform3D(0.35219064, 0, -0.9359283, 0, 1, 0, 0.9359283, 0, 0.35219064, 27.17521, 0, 15.373794)
-death_scene = ExtResource("174_vxgmy")
 
 [node name="rope_fence06" parent="." unique_id=1513050147 instance=ExtResource("76_1u5dl")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.044227, 0, 1, 0, -4.371139e-08, -18.107986, -0.7223851, 18.766773)
