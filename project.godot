@@ -28,6 +28,7 @@ Transition="*uid://bxtd278g2tmxh"
 
 [debug]
 
+settings/profiler/max_timestamp_query_elements=512
 gdscript/warnings/untyped_declaration=1
 
 [display]
