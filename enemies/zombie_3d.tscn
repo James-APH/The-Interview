@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://ctq1rmht17vjx"]
 
 [ext_resource type="Script" uid="uid://cqdqd3e77fcke" path="res://enemies/zombie_3d.gd" id="1_faudj"]
-[ext_resource type="PackedScene" uid="uid://dib22yri0e8ph" path="res://assets/enemies/sketchfab_scene.tscn" id="2_4ap6n"]
 [ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="2_63d84"]
 [ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/apply_damage_component.gd" id="3_4ap6n"]
+[ext_resource type="PackedScene" uid="uid://dhrxbk80wf0f0" path="res://assets/enemies/new_zombro/zombro.tscn" id="3_hvrx1"]
 [ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/take_damage_component.gd" id="4_6ohbm"]
+[ext_resource type="AnimationLibrary" uid="uid://cyaryyoq1t0x7" path="res://assets/enemies/zombie_animations/zombro_animations.res" id="6_4ap6n"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf1r7"]
 radius = 0.234375
@@ -20,13 +21,7 @@ height = 1.5214844
 [sub_resource type="SphereShape3D" id="SphereShape3D_lqyn0"]
 radius = 6.0615735
 
-[sub_resource type="Animation" id="Animation_63d84"]
-resource_name = "idle"
-
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4ap6n"]
-_data = {
-&"idle": SubResource("Animation_63d84")
-}
 
 [node name="Zombie3D" type="CharacterBody3D" unique_id=1377254301 groups=["enemies"]]
 script = ExtResource("1_faudj")
@@ -42,8 +37,7 @@ high_noise_wander_time = 5.0
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1036909033]
 avoidance_enabled = true
 
-[node name="Zombie" parent="." unique_id=1168060109 instance=ExtResource("2_4ap6n")]
-transform = Transform3D(0.13, 0, 0, 0, 0.13, 0, 0, 0, 0.13, 0, 0, 0)
+[node name="better_zomba" parent="." unique_id=295828510 instance=ExtResource("3_hvrx1")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1120448240]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.80029297, 0)
@@ -91,6 +85,7 @@ shape = SubResource("SphereShape3D_lqyn0")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=20760381]
 libraries/ = SubResource("AnimationLibrary_4ap6n")
+libraries/zombro_animations = ExtResource("6_4ap6n")
 
 [connection signal="died" from="HealthComponent" to="." method="_on_health_component_died"]
 [connection signal="hit_landed" from="ApplyDamageComponent" to="." method="_on_apply_damage_component_hit_landed"]
