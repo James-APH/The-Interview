@@ -90,7 +90,6 @@ var can_attack: bool = true
 var walking_speed: float
 var wander_speed: float
 var sight_range: float
-var is_dead: bool = false
 #endregion
 
 func _ready() -> void:
@@ -108,13 +107,6 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	var speed: float = 0.0
-	if not is_on_floor():
-		velocity.y -= 20.0 * delta
-	if is_dead:
-		velocity.x = 0.0
-		velocity.z = 0.0
-		move_and_slide()
-		return
 	match movement_state:
 		MovementState.IDLE:
 			_on_idle(delta)
@@ -128,23 +120,24 @@ func _physics_process(delta: float) -> void:
 			speed = wander_speed
 	move(speed)
 	move_and_slide()
+	if not is_on_floor():
+		velocity.y -= 20.0 * delta
 	rotate_zombie(delta)
-	if anim_player.current_animation != "zombro_animations/neck_bite":
-		if speed > 0.0:
-			anim_player.play("zombro_animations/walking")
-		else:
-			anim_player.play("zombro_animations/idle")
+
 
 func _on_idle(delta: float) -> void:
 	velocity = Vector3.ZERO
-	# TODO play idle animation
+	if anim_player.current_animation != "zombro_animations/neck_bite":
+		anim_player.play("zombro_animations/idle")
 
 func move(speed: float) -> void:
 	var next_position := nav_agent.get_next_path_position()
 	var direction := global_position.direction_to(next_position)
 	velocity.x = direction.x * speed
 	velocity.z = direction.z * speed
-
+	if speed > 0.0 and anim_player.current_animation != "zombro_animations/neck_bite":
+		anim_player.play("zombro_animations/walking")
+		
 #region movement_by_sound
 func _on_sound_heard(source_position: Vector3, noise_intensity: GameEnums.NoiseIntensity) -> void:
 	print("Zombie heard noise: ", noise_intensity)
@@ -250,5 +243,4 @@ func rotate_zombie(delta: float) -> void:
 		return
 	var target_yaw := atan2(velocity.x, velocity.z) + deg_to_rad(model_facing_offset_degrees)
 	rotation.y = lerp_angle(rotation.y, target_yaw, turn_speed * delta)
-
 #endregion
