@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cqdqd3e77fcke" path="res://enemies/zombie_3d.gd" id="1_faudj"]
 [ext_resource type="Script" uid="uid://dvy25j8e7i04l" path="res://scripts/components/health_component.gd" id="2_63d84"]
-[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/hitbox_component.gd" id="3_4ap6n"]
-[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/hurtbox_component.gd" id="4_6ohbm"]
+[ext_resource type="Script" uid="uid://do62hg08jamia" path="res://scripts/components/apply_damage_component.gd" id="3_4ap6n"]
+[ext_resource type="Script" uid="uid://voopokh27cw" path="res://scripts/components/take_damage_component.gd" id="4_6ohbm"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_irjb3"]
 albedo_color = Color(0.84150964, 0, 0.17889658, 1)

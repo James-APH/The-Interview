@@ -1,7 +1,13 @@
 class_name Gun
 extends Node3D
 
+<<<<<<< HEAD
 const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile.tscn")
+=======
+signal bang
+
+const PROJECTILE: PackedScene = preload("res://player/components/rifle/projectile_component.tscn")
+>>>>>>> ce4a5e1 (merge changes)
 @onready var timer: Timer = $Timer
 @export var camera: Camera3D
 @export var max_aim_distance: float = 1000.0
@@ -41,6 +47,7 @@ func shoot() -> void:
 	#add the projectile
 	var attack := PROJECTILE.instantiate()
 	get_tree().current_scene.add_child(attack)
+	bang.emit()
 
 	#move it to the correct location
 	attack.global_position = spawn_pos

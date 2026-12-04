@@ -1,5 +1,7 @@
 extends CharacterBody3D
 
+const GameEnums = preload("res://scripts/components/game_enums.gd")
+
 @onready var input_component: InputComponent \
 	= $InputComponent
 @onready var movement_component: MovementComponent \
@@ -8,14 +10,20 @@ extends CharacterBody3D
 	= $CameraControllerComponent
 @onready var health_component: HealthComponent \
 	= $HealthComponent
-@onready var hurtbox_component: HurtboxComponent \
-	= $HurboxComponent
+@onready var noise_component: NoiseComponent \
+	= $NoiseComponent
+@onready var take_damage_component: TakeDamageComponent \
+	= $TakeDamageComponent
+
 
 @onready var ray: RayCast3D = %RayCast3D
 @onready var held_items: Node3D = $Camera3D/HeldItems
 @onready var label: Label = $Label
 @onready var footstep_player: AudioStreamPlayer3D = %FootstepPlayer
 @onready var wet_footstep_player: AudioStreamPlayer3D = %WetFootstepPlayer
+
+
+
 @export var step_distance := 2.2
 var _distance_traveled := 0.0
 
@@ -61,7 +69,6 @@ func _get_item() -> Node:
 		depth += 1
 	return null
 
-
 func _handle_interact(delta: float) -> void:
 	var target = _get_item()
 	if target == null or target.get_prompt(self) == "":
@@ -69,7 +76,6 @@ func _handle_interact(delta: float) -> void:
 		hold_progress = 0.0
 		hold_target = null
 		return
-
 	label.show()
 	label.text = target.get_prompt(self)
 
@@ -96,8 +102,7 @@ func _handle_interact(delta: float) -> void:
 		hold_target = null
 		hold_locked = true
 
-
-func _update_held_item():
+func _update_held_item() -> void:
 	var current = ""
 	if not inventory.is_empty():
 		current = inventory.back()
@@ -132,28 +137,35 @@ func _handle_footsteps(delta: float) -> void:
 		# Ready a landing step when hitting the floor
 		_distance_traveled = step_distance * 0.85
 
-func hide_label():
+func hide_label() -> void:
 	label.hide()
 
-
-func remove_item(item_name: String):
+func remove_item(item_name: String) -> void:
 	inventory.erase(item_name)
 	_update_held_item()
 
-
-func pick_up_item(item_name: String):
+func pick_up_item(item_name: String) -> void:
 	inventory.append(item_name)
 	_update_held_item()
 	print("Inventory: ", inventory)
 
-
 func _on_health_component_died() -> void:
 	queue_free()
-
-
 
 func _on_health_component_health_changed(current_health: float) -> void:
 	# TODO
 	# if heal add green hue
 	# if mob damage flash screen red and make owie sound?
 	pass
+
+func _on_gun_bang() -> void:
+	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.HIGH)
+
+func _on_take_damage_component_hurt() -> void:
+	print("owie")
+
+func _on_movement_component_step() -> void:
+	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.LOW)
+
+func _on_movement_component_stomp() -> void:
+	noise_component.emit_signal("noise_emitted", self.global_position, GameEnums.NoiseIntensity.MEDIUM)

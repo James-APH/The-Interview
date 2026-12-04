@@ -8,7 +8,7 @@ points = PackedVector3Array(0.0153261535, 0.012457427, 0, 0.0153261535, 0.011845
 
 [node name="Bullet" unique_id=528320415 instance=ExtResource("1_2uo5e")]
 
-[node name="Bullet" parent="." index="0" unique_id=872598752]
+[node name="Bullet" parent="." index="0" unique_id=1472376492]
 surface_material_override/0 = ExtResource("2_abl8p")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bullet" index="0" unique_id=1765728562]

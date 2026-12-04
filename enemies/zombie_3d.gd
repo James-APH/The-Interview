@@ -2,13 +2,17 @@ class_name Zombie extends CharacterBody3D
 
 const GameEnums: Resource = preload("res://scripts/components/game_enums.gd")
 
+
+#region movement types
 enum MovementState {
 	IDLE,
 	MOVING,
 	ATTACKING,
 	WANDER,
 }
+#endregion
 
+#region exports
 @export_group("Sound Detection")
 @export_subgroup("Noise Travel Detection Distance")
 @export_range(0., 10., 1.) var low_noise_travel_distance: float = 0.0
@@ -47,30 +51,34 @@ enum MovementState {
 @export_group("Time Between Attacks")
 @export_range(0.1, 10.0, 0.1) var min_time_between_attacks: float = 1.0
 @export_range(0.1, 10.0, 0.1) var max_time_between_attacks: float = 2.0
+#endregion
 
-
+#region onready
 @onready var health_component: HealthComponent = $HealthComponent
 @onready var nav_agent: NavigationAgent3D = $NavigationAgent3D
 @onready var wander_timer: Timer = $WanderTimer
 @onready var search_timer: Timer = $SearchTimer
 @onready var attack_wait_time: Timer = $AttackWaitTime
 @onready var detection_area: Area3D = $DetectionArea
+#endregion
 
+#region globals
 var target: Node3D
 var movement_state: MovementState = MovementState.IDLE
 var see_player: bool = false
 var can_attack: bool = true
-
 var walking_speed: float
 var wander_speed: float
 var sight_range: float
+#endregion
 
 func _ready() -> void:
 	target = get_tree().get_first_node_in_group("Player")
-	walking_speed = randf_range(min_walk_speed, max_walk_speed)
-	wander_speed = randf_range(min_wander_speed, max_wander_speed)
+	if target:
+		target.noise_component.noise_emitted.connect(_on_sound_heard)
+
 	sight_range = randf_range(min_sight_range, max_sight_range)
-	attack_wait_time.wait_time = randf_range(min_time_between_attacks,max_time_between_attacks)
+	attack_wait_time.wait_time = randf_range(1,10)
 	health_component.connect("died", _on_died)
 	detection_area.body_entered.connect(_on_detection_area_body_entered)
 	detection_area.body_exited.connect(_on_detection_area_body_exited)
@@ -137,8 +145,9 @@ func get_random_investigation_position(source_position: Vector3, radius: float) 
 
 
 func _on_idle(delta: float) -> void:
+	velocity = Vector3.ZERO
 	# TODO play idle animation
-	pass
+
 
 
 func _on_attack(delta: float) -> void:
